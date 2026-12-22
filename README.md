@@ -6,7 +6,7 @@ Your team adds new dependencies every day, and now your AI coding agents do too,
 
 > **22 Dec 2026, 09:20 UTC, live feed:** 606,616 releases checked · 133 flags confirmed by a public advisory or takedown · where OSV gives an exact time, a median **1.2 h before the advisory became public** · since the current publication rule went live (18 Dec 13:44 UTC) **101 of 102** decided flags confirmed, 1 withdrawn, 19 still open · first live npm leads: three backdoored WhatsApp libraries flagged **6 to 9.7 h before their advisories** · every proof re-checkable in your browser. (The demo video was recorded with the 20 Dec numbers; live numbers are always in [feed.json](https://github.com/lb2002/first-seen-ledger/blob/main/feed.json) `stats`.)
 
-Why this matters: advisory-based scanners only tell you about *known* bad versions. Malicious packages are different: they are published, installed and steal secrets within minutes of upload, while no advisory exists yet. In First Seen's live data the public advisory follows hours later; some malware never gets one at all (`f0-errors` 3.1.0 has been on npm since 30 May 2025 with no OSV entry). First Seen reads the actual code of every new dependency, lets Claude judge it with line-level evidence that code verifies, and blocks the merge if it is malware.
+Why this matters: advisory-based scanners only tell you about *known* bad versions. Malicious packages are different: they are published, installed and steal secrets within minutes of upload, while no advisory exists yet. In First Seen's live data the public advisory follows hours later; some packages never get an advisory at all: since May 2025, npm's `f0-errors` 3.1.0 has sent the installing machine's hostname, username, home directory and DNS servers to a hardcoded ngrok address (it looks like a dependency-confusion probe), with no OSV entry. First Seen reads the actual code of every new dependency, lets Claude judge it with line-level evidence that code verifies, and blocks the merge if it is malware.
 
 ## At a glance
 
@@ -14,12 +14,12 @@ Why this matters: advisory-based scanners only tell you about *known* bad versio
 - **It blocks where teams merge.** A native Bitbucket merge check (no Pipelines) fails the pull request and cites the malicious code lines. Jira shows the result on the issue, and Rovo and coding agents (MCP) ask First Seen before they install anything.
 - **You don't have to trust our clock.** Every flag since 17 Dec 17:00 UTC is signed by DigiCert and Sectigo (RFC 3161) within minutes (median about 2.5 min, 19 Dec) and later anchored in Bitcoin, before the package is named (older finds: Bitcoin only, or monitor clock; the finds page says which). See the [finds page](https://lb2002.github.io/first-seen-ledger/), or [re-check every proof in your browser](https://lb2002.github.io/first-seen-ledger/verify.html?run) (about 1–2 minutes for all proofs).
 - **We can't cherry-pick our hits.** A timestamp proves *when*, so a skeptic asks: did you commit to many guesses and reveal only the winners? No. Every flag is published as a salted, timestamped commitment batch the moment it is stamped, *before* anyone knows whether it will be confirmed, and the feed counts every outcome: confirmed, still open, and the 204 flags we later withdrew as false positives (most of them from before the publication rule). Releases we flag but hold back get sealed records that are timestamped the same way (1,594 open on 19 Dec), so even a held-back release shows when it was first recorded. Our precision is as checkable as our lead time.
-- **Try it now:** `npx first-seen npm:f0-errors@3.1.0` (real malware with no advisory: **Block** with the cited lines), or install the two apps ([judge steps](#install-and-try-it-judges), about 10 minutes).
+- **Try it now:** `npx first-seen npm:f0-errors@3.1.0` (an install-time data-exfiltration probe with no advisory: **Block** with the cited lines), or install the two apps ([judge steps](#install-and-try-it-judges), about 10 minutes).
 
 ## Try it in 30 seconds
 
 ```bash
-npx first-seen npm:f0-errors@3.1.0              # real malware, not in any advisory: BLOCK with the cited code lines
+npx first-seen npm:f0-errors@3.1.0              # sends host data to an ngrok address on install, no advisory: BLOCK with the cited lines
 npx first-seen package-lock.json                # every dependency, only findings are listed
 npx first-seen --sarif package-lock.json        # checks the lockfile and writes first-seen.sarif for GitHub code scanning / other SARIF dashboards
 npx first-seen npm install left-pad             # in a project folder: checks the package and its new dependencies, then installs
