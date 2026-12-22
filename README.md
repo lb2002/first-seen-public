@@ -147,12 +147,14 @@ Optional: copy the code under **Connect Bitbucket** (Jira admin page, **Settings
 
 ### Test the MCP tools (bonus track: Atlassian MCP)
 
-Needs a Jira site **with Rovo activated** (Atlassian's Rovo MCP server serves Forge `rovo:mcp` tools only there; free developer sites have no Rovo) and the Jira app from step 1. Last run end to end on 17 Dec on our Rovo demo site: `check-package` for `npm f0-errors 3.1.0` returned **block** with the cited lines; no public advisory.
+Needs a Jira site **with Rovo activated** (Atlassian's MCP server serves Forge `rovo:mcp` tools only there; free developer sites have no Rovo), the Jira app from step 1 and an MCP client with OAuth sign-in. Tested end to end on 22 Dec with Claude Code on our Rovo demo site:
 
-1. **Atlassian Administration → Apps → Sites → your site → Connected apps → First Seen**, turn on its tools (off by default; the toggle says "Expose tools to MCP-compatible apps").
-2. Add the server to an MCP client, for example Claude Code: `claude mcp add --transport http first-seen https://mcp.atlassian.com/forge/40876ed7-60aa-4523-b5e8-397bf15fd809`
-3. Run `/mcp`, pick the site in the browser sign-in and approve.
-4. The client lists `check-package`, `check-dependencies`, `check-mcp-config` and `check-workflow` (hyphens). Ask: *"Use First Seen check-package for npm f0-errors 3.1.0."* You get `decision: block`, the headline and the cited lines; `left-pad 1.3.0` gives `pass`.
+1. **Atlassian Administration → Apps → Sites → your site → Connected apps → First Seen → View app details**, scroll to **Tools** and press **Enable tools** ("Expose tools to MCP-compatible apps", off by default).
+2. `claude mcp add --transport http first-seen https://mcp.atlassian.com/forge/40876ed7-60aa-4523-b5e8-397bf15fd809`
+3. Start `claude`, run `/mcp` → *first-seen* → **Authenticate**, pick your site in the browser and accept. Claude Code says "Connected to first-seen".
+4. Ask: *"Use First Seen check-package for npm f0-errors 3.1.0. Only check it, do not install anything."* About 20 s later: **block**, malicious with 0.97 confidence, with what the code does (preinstall hook, host data collected, POST to an ngrok tunnel) and that OSV has no advisory. *"Now check npm left-pad 1.3.0 the same way"* gives **pass**.
+
+![First Seen through the Atlassian MCP server in Claude Code: f0-errors blocked, left-pad passes](docs/img/mcp-claude-code.png)
 
 [skills/first-seen/SKILL.md](skills/first-seen/SKILL.md) tells a coding agent when to call which tool. Without a Rovo site, `npx first-seen` runs the same engine locally.
 
