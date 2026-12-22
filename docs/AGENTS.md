@@ -23,8 +23,8 @@ Example: `cd app && npm i cline@2.3.0 && npm test` is stopped with "npm:cline@2.
 
 ## 2. MCP: agents ask First Seen before choosing a dependency
 
-The Jira app exposes its Rovo actions through Atlassian's MCP server (`rovo:mcp`): `check_package`, `check_dependencies`, `check_mcp_config` and `check_workflow`. Any agent connected to the Atlassian MCP server can call `check_package` before it edits a manifest, and the Rovo agent can open a Jira issue (`create_security_issue`) to hand a finding to the security team in Jira. Add to the agent's instructions (CLAUDE.md / AGENTS.md):
+The Jira app exposes its Rovo actions through Atlassian's MCP server (`rovo:mcp`): `check-package`, `check-dependencies`, `check-mcp-config` and `check-workflow`. Any agent connected to the Atlassian MCP server can call `check-package` before it edits a manifest, and the Rovo agent can open a Jira issue (`create-security-issue`) to hand a finding to the security team in Jira. Add to the agent's instructions (CLAUDE.md / AGENTS.md):
 
-> Before adding or upgrading a dependency, call the First Seen `check_package` tool. Do not install a package it blocks; for a warning, ask the user.
+> Before adding or upgrading a dependency, call the First Seen `check-package` tool. Do not install a package it blocks; for a warning, ask the user.
 
 Both paths use the same engine as the Bitbucket merge check, so a package the agent was stopped from installing is also stopped at merge time.
