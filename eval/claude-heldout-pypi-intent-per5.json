@@ -1,0 +1,204 @@
+{
+ "at": "2026-12-17T10:06:25.253Z",
+ "summary": {
+  "pypi/malicious/malicious_intent": {
+   "n": 5,
+   "routed": 5,
+   "hardFact": 4,
+   "staticWarn": 5,
+   "judged": 5,
+   "modelFlag": 5,
+   "modelBlock": 3,
+   "pipeFlag": 5,
+   "pipeBlock": 3,
+   "floorFlag": 5
+  }
+ },
+ "rows": [
+  {
+   "ecosystem": "pypi",
+   "name": "artifact-lab-3-package-1f7a39bc",
+   "version": "0.1.1",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2024,
+   "group": null,
+   "triageScore": 18,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "suspicious",
+    "confidence": 0.97,
+    "category": "exfiltration",
+    "ok": true,
+    "flagged": true,
+    "block": false,
+    "summary": "The setup.py overrides install and develop commands to read all environment variables and POST them to a hardcoded webhook.site endpoint at install time. The flag.py module is a harmless hello functio"
+   },
+   "rules": [
+    "exfil_service",
+    "py_install_class",
+    "py_network"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link",
+    "source-only release (setup.py runs at install)"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "exfil_service"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "esqstringminecv",
+   "version": "3.8",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2023,
+   "group": null,
+   "triageScore": 17,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.97,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "setup.py silently launches hidden PowerShell with a base64 EncodedCommand. It decodes to a download of Esquele.exe from a Discord CDN to ~/WindowsCache.exe, which is then executed. The package's TUI l"
+   },
+   "rules": [
+    "detached_spawn",
+    "pipe_to_shell",
+    "py_subprocess"
+   ],
+   "prevNote": null,
+   "signals": [
+    "source-only release (setup.py runs at install)"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "pipe_to_shell"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "sqlalchemy-install",
+   "version": "10.9.4",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2023,
+   "group": null,
+   "triageScore": 16,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.97,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "sqlalchemy-install is a typosquat-style package. Its setup.py runs a base64-encoded exec at install time. The decoded code is meant to fetch Windows.exe from a Discord CDN and run it. reqinstaller/__i"
+   },
+   "rules": [
+    "download_exec",
+    "eval_decoded",
+    "py_network",
+    "py_subprocess"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link",
+    "source-only release (setup.py runs at install)"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "eval_decoded",
+    "download_exec"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "grpc-google-bigtable-v2",
+   "version": "0.11.99",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2025,
+   "group": null,
+   "triageScore": 20,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "suspicious",
+    "confidence": 0.98,
+    "category": "dep_confusion_probe",
+    "ok": true,
+    "flagged": true,
+    "block": false,
+    "summary": ""
+   },
+   "rules": [
+    "exfil_service",
+    "host_fingerprint",
+    "py_subprocess"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link",
+    "source-only release (setup.py runs at install)"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "exfil_service"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "cloud-datasets",
+   "version": "9.9.9",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2026,
+   "group": null,
+   "triageScore": 21,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.95,
+    "category": "dep_confusion_probe",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "Source-only PyPI release whose setup.py runs at install and sends hostname, username, cwd and public IP to a hardcoded IP callback. It is labelled a dependency-confusion PoC, but it still exfiltrates "
+   },
+   "rules": [
+    "host_fingerprint",
+    "ip_lookup",
+    "py_network",
+    "raw_ip_url",
+    "recon_beacon"
+   ],
+   "prevNote": null,
+   "signals": [
+    "source-only release (setup.py runs at install)"
+   ],
+   "routed": true,
+   "hardFact": false,
+   "staticWarn": true,
+   "strongRules": []
+  }
+ ]
+}

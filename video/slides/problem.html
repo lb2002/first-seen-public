@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><title>First Seen: the window</title>
+<style>
+html,body{margin:0;height:100%;background:#0b1220;color:#e8edf5;font-family:"Segoe UI",system-ui,sans-serif}
+.wrap{height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:56px}
+.axis{position:relative;width:1400px;height:200px}
+.line{position:absolute;top:96px;left:0;right:0;height:6px;background:#3a4660;border-radius:3px}
+.bar{position:absolute;top:84px;left:180px;height:30px;width:0;background:#e5484d;border-radius:6px;transition:width 2.2s cubic-bezier(.3,.7,.3,1)}
+.go .bar{width:1040px}
+.dot{position:absolute;top:80px;width:38px;height:38px;border-radius:50%;background:#e8edf5}
+.l{left:160px}.r{left:1200px}
+.lab{position:absolute;top:140px;font-size:34px;font-weight:600;transform:translateX(-50%);white-space:nowrap}
+.lab.l2{left:180px}.lab.r2{left:1220px}
+.days{position:absolute;top:0;left:700px;transform:translateX(-50%);font-size:64px;font-weight:700;color:#ff6b6f;opacity:0;transition:opacity .8s 1.8s}
+.go .days{opacity:1}
+.src{font-size:26px;color:#9aa7bd}
+.icons{display:flex;gap:90px;font-size:30px;opacity:0;transition:opacity .8s 3s}
+.go .icons{opacity:1}
+.icons div{display:flex;flex-direction:column;align-items:center;gap:12px}
+.icons span{font-size:64px}
+</style></head><body><div class="wrap" id="w">
+<div class="axis"><div class="line"></div><div class="bar"></div><div class="dot l"></div><div class="dot r"></div>
+<div class="days">hours, or never</div>
+<div class="lab l2">Malware published</div><div class="lab r2">Public advisory</div></div>
+<div class="src">First Seen live data: public advisory a median 1.5 h after our flag &middot; f0-errors 3.1.0: on npm since May 2025, no advisory</div>
+<div class="icons"><div><span>📦</span>npm / PyPI package</div><div><span>🔌</span>MCP server</div><div><span>🤖</span>AI coding agent</div></div>
+</div><script>setTimeout(()=>document.getElementById('w').classList.add('go'),400)</script></body></html>

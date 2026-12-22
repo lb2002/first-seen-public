@@ -1,0 +1,14 @@
+{
+  "name": "first-seen-video",
+  "private": true,
+  "type": "module",
+  "description": "Scene runner for the First Seen demo video (Playwright drives Chrome, Linus only speaks).",
+  "scripts": {
+    "login": "node scenes.mjs --login",
+    "record": "node scenes.mjs",
+    "list": "node scenes.mjs --list"
+  },
+  "dependencies": {
+    "playwright": "^1.57.0"
+  }
+}

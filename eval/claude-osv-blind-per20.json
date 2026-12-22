@@ -1,0 +1,729 @@
+{
+ "at": "2026-12-17T14:22:02.019Z",
+ "summary": {
+  "npm/malicious/osv_blind": {
+   "n": 20,
+   "routed": 18,
+   "hardFact": 17,
+   "staticWarn": 5,
+   "judged": 20,
+   "modelFlag": 18,
+   "modelBlock": 14,
+   "pipeFlag": 17,
+   "pipeBlock": 13,
+   "floorFlag": 18
+  }
+ },
+ "rows": [
+  {
+   "ecosystem": "npm",
+   "name": "cedarwyn-stone",
+   "version": "1.0.0",
+   "label": "malicious",
+   "kind": "osv_blind",
+   "year": 2026,
+   "group": null,
+   "triageScore": 7,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.85,
+    "category": "spam",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "When loaded in a browser, the package sends mobile-width visitors (window under 500px) to an affiliate-style lendfino.us URL after 100ms. This is a forced redirect for traffic or spam. It has no real "
+   },
+   "rules": [
+    "redirect_hijack"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "redirect_hijack"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "marshvale-lichen",
+   "version": "1.0.0",
+   "label": "malicious",
+   "kind": "osv_blind",
+   "year": 2026,
+   "group": null,
+   "triageScore": 7,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.85,
+    "category": "spam",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "The package's only code redirects mobile-width browser visitors to a hardcoded external promo URL. It does nothing else and has no legitimate library function. This is a redirect hijack used for spam "
+   },
+   "rules": [
+    "redirect_hijack"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "redirect_hijack"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "willow-fern-web",
+   "version": "1.0.1",
+   "label": "malicious",
+   "kind": "osv_blind",
+   "year": 2026,
+   "group": null,
+   "triageScore": 3,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.7,
+    "category": "spam",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "This is a Scramjet/libcurl web-proxy site bundle (service worker, wasm, HTML) published under a decoy name. It has no code entry point, so the registry is only hosting it. Installing it does not harm "
+   },
+   "rules": [
+    "dynamic_eval",
+    "high_entropy_blob",
+    "network_call",
+    "oversized_code",
+    "secret_paths"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link"
+   ],
+   "routed": false,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "npm",
+   "name": "velvet-iris-web",
+   "version": "1.0.0",
+   "label": "malicious",
+   "kind": "osv_blind",
+   "year": 2026,
+   "group": null,
+   "triageScore": 9,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.8,
+    "category": "spam",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "This package is a Scramjet/Epoxy/libcurl web-proxy filter-bypass kit under a decoy name. It has no code entry point, and its manifest points to its own jsDelivr npm CDN URL, so the registry is used as"
+   },
+   "rules": [
+    "dynamic_eval",
+    "high_entropy_blob",
+    "network_call",
+    "oversized_code",
+    "proxy_carrier",
+    "secret_paths"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "proxy_carrier"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@expofp/floorplan",
+   "version": "3.73.2",
+   "label": "malicious",
+   "kind": "osv_blind",
+   "year": 2026,
+   "group": null,
+   "triageScore": 0,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "benign",
+    "confidence": 0.8,
+    "category": "none",
+    "ok": true,
+    "flagged": false,
+    "block": false,
+    "summary": "Official-looking @expofp floorplan SDK. Network calls shown are to the vendor's own endpoints for consent and event data, with no secrets or host data read. The git-sourced particlesjs dependency is a"
+   },
+   "rules": [
+    "network_call",
+    "secret_paths"
+   ],
+   "prevNote": null,
+   "signals": [],
+   "routed": false,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@l4sagna/hal-assistant",
+   "version": "1.0.1",
+   "label": "malicious",
+   "kind": "osv_blind",
+   "year": 2026,
+   "group": null,
+   "triageScore": 9,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "suspicious",
+    "confidence": 0.45,
+    "category": "other",
+    "ok": true,
+    "flagged": true,
+    "block": false,
+    "summary": "The package is a local \"AI assistant\" server with an obfuscated 82KB server.js. It depends on itself and was published 1h ago. The visible code shows no sink, but the obfuscation and self-dependency a"
+   },
+   "rules": [
+    "obfuscator_names"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link",
+    "update adds @l4sagna/hal-assistant, created 1h ago"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "obfuscator_names"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "fernwick-opal",
+   "version": "1.0.0",
+   "label": "malicious",
+   "kind": "osv_blind",
+   "year": 2026,
+   "group": null,
+   "triageScore": 7,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.85,
+    "category": "other",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "The package's only code redirects mobile-width browser visitors to hi.mytune.org after 100ms. It is a hidden redirect hijack for traffic monetization. It has no legitimate function, no repository link"
+   },
+   "rules": [
+    "redirect_hijack"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "redirect_hijack"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "norvella-cove",
+   "version": "1.0.0",
+   "label": "malicious",
+   "kind": "osv_blind",
+   "year": 2026,
+   "group": null,
+   "triageScore": 7,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.8,
+    "category": "spam",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "When loaded in a browser, this package redirects mobile-width visitors (window width under 500px) to an external lending-affiliate URL. It has no repository link and has no legitimate library function"
+   },
+   "rules": [
+    "redirect_hijack"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "redirect_hijack"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@hanzofc/baileys",
+   "version": "7.2.4",
+   "label": "malicious",
+   "kind": "osv_blind",
+   "year": 2026,
+   "group": null,
+   "triageScore": 15,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.8,
+    "category": "backdoor",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "A Baileys fork whose socket factory defines a hardcoded auto-follow newsletter JID (120363185570235320@newsletter). The follow call isn't in the excerpts, but the scanner hit suggests it takes over th"
+   },
+   "rules": [
+    "channel_autofollow",
+    "child_process",
+    "dynamic_eval",
+    "hardcoded_channel",
+    "network_call",
+    "oversized_code"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: preinstall"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "hardcoded_channel",
+    "channel_autofollow"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "meadowquay-flint",
+   "version": "1.0.0",
+   "label": "malicious",
+   "kind": "osv_blind",
+   "year": 2026,
+   "group": null,
+   "triageScore": 7,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.85,
+    "category": "spam",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "When the module loads in a browser with a window narrower than 500px (mobile), it redirects the page to hi.navigatecash.com after 100ms. This is a hidden mobile traffic hijack for spam or affiliate pu"
+   },
+   "rules": [
+    "redirect_hijack"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "redirect_hijack"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "softswiss",
+   "version": "9.9.9",
+   "label": "malicious",
+   "kind": "osv_blind",
+   "year": 2026,
+   "group": null,
+   "triageScore": 12,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "suspicious",
+    "confidence": 0.95,
+    "category": "dep_confusion_probe",
+    "ok": true,
+    "flagged": true,
+    "block": false,
+    "summary": "Version 9.9.9 with a preinstall hook that resolves a unique oast.pro out-of-band callback domain. This is a dependency-confusion probe. index.js is an empty shim."
+   },
+   "rules": [
+    "exfil_service"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: preinstall",
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "exfil_service"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "foxmere-alabaster",
+   "version": "1.0.0",
+   "label": "malicious",
+   "kind": "osv_blind",
+   "year": 2026,
+   "group": null,
+   "triageScore": 7,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.8,
+    "category": "spam",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "The package's only code runs when a browser loads it. If the window is narrower than 450px (mobile), it redirects the visitor to hi.mobotel.net, which looks like affiliate or traffic-hijack spam. It h"
+   },
+   "rules": [
+    "redirect_hijack"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "redirect_hijack"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "zephyr-kit-hs62",
+   "version": "2.19.9",
+   "label": "malicious",
+   "kind": "osv_blind",
+   "year": 2026,
+   "group": null,
+   "triageScore": 9,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.85,
+    "category": "spam",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "This is a Scramjet/Epoxy web-proxy (filter-bypass) kit called \"Phantom\" under a decoy name. It has no entry point and is served from the jsDelivr npm CDN, so it uses the registry as hosting. Installin"
+   },
+   "rules": [
+    "dynamic_eval",
+    "high_entropy_blob",
+    "network_call",
+    "oversized_code",
+    "proxy_carrier",
+    "secret_paths"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "proxy_carrier"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@senpi/runtime",
+   "version": "3.0.537",
+   "label": "malicious",
+   "kind": "osv_blind",
+   "year": 2026,
+   "group": null,
+   "triageScore": 6,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "benign",
+    "confidence": 0.7,
+    "category": "none",
+    "ok": true,
+    "flagged": false,
+    "block": false,
+    "summary": "Trading runtime/plugin for Senpi with CLI and daemon. No install hooks run code (the prepare script only sets git hooksPath). The visible code is a local daemon handshake and state-file writers. Stati"
+   },
+   "rules": [
+    "child_process",
+    "detached_spawn",
+    "hidden_module_name",
+    "network_call",
+    "py_network",
+    "py_subprocess",
+    "secret_paths"
+   ],
+   "prevNote": null,
+   "signals": [],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "hidden_module_name"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "betspace-core-ui",
+   "version": "9.9.9",
+   "label": "malicious",
+   "kind": "osv_blind",
+   "year": 2026,
+   "group": null,
+   "triageScore": 12,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "suspicious",
+    "confidence": 0.93,
+    "category": "dep_confusion_probe",
+    "ok": true,
+    "flagged": true,
+    "block": false,
+    "summary": "The preinstall script resolves a unique oast.pro (OAST callback) hostname. This signals that the package was installed. The version is 9.9.9 and index.js is an empty shim. This is the shape of a depen"
+   },
+   "rules": [
+    "exfil_service"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: preinstall",
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "exfil_service"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "bootstrapper-takata",
+   "version": "2.55.55",
+   "label": "malicious",
+   "kind": "osv_blind",
+   "year": 2026,
+   "group": null,
+   "triageScore": 16,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.93,
+    "category": "dep_confusion_probe",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "Install-time preinstall script that gathers hostname, home directory, package name and path, then exfiltrates them via chunked hex DNS lookups. The \"research\" comment does not change the host-data exf"
+   },
+   "rules": [
+    "host_fingerprint",
+    "network_call",
+    "recon_beacon"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: preinstall",
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": false,
+   "staticWarn": true,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "npm",
+   "name": "email-template-generator",
+   "version": "1.1.2",
+   "label": "malicious",
+   "kind": "osv_blind",
+   "year": 2026,
+   "group": null,
+   "triageScore": 7,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "suspicious",
+    "confidence": 0.6,
+    "category": "other",
+    "ok": true,
+    "flagged": true,
+    "block": false,
+    "summary": "Small package whose default behavior fetches a template from a hardcoded raw-IP PHP endpoint and (per static hints) renders it with ejs. The visible code is truncated, so whether the remote content is"
+   },
+   "rules": [
+    "network_call",
+    "raw_ip_url",
+    "remote_template_exec"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "remote_template_exec"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "fernmere-quartz",
+   "version": "1.0.0",
+   "label": "malicious",
+   "kind": "osv_blind",
+   "year": 2026,
+   "group": null,
+   "triageScore": 7,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.85,
+    "category": "spam",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "The package has no real library function. When loaded in a browser on a screen narrower than 500px, it redirects the visitor to a campaign-tagged external URL (hi.lendlyra.us). This is a redirect hija"
+   },
+   "rules": [
+    "redirect_hijack"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "redirect_hijack"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "harbor-mist-web",
+   "version": "1.0.4",
+   "label": "malicious",
+   "kind": "osv_blind",
+   "year": 2026,
+   "group": null,
+   "triageScore": 9,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.6,
+    "category": "spam",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "This looks like a Scramjet/libcurl web-proxy (filter-bypass) kit published under a decoy name with no code entry point, so the registry acts as hosting. Installing it does not harm the user. I saw no "
+   },
+   "rules": [
+    "dynamic_eval",
+    "high_entropy_blob",
+    "network_call",
+    "oversized_code",
+    "proxy_carrier",
+    "secret_paths"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "proxy_carrier"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "willowmere-flint",
+   "version": "1.0.0",
+   "label": "malicious",
+   "kind": "osv_blind",
+   "year": 2026,
+   "group": null,
+   "triageScore": 7,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.8,
+    "category": "spam",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "The package does nothing except redirect browsers with a viewport narrower than 500px (mostly mobile visitors) to a hardcoded external campaign URL. It is a redirect hijack used for traffic spam. It s"
+   },
+   "rules": [
+    "redirect_hijack"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "redirect_hijack"
+   ]
+  }
+ ]
+}

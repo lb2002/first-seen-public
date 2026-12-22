@@ -1,0 +1,244 @@
+{
+ "at": "2026-12-17T10:07:40.759Z",
+ "summary": {
+  "openvsx/malicious/compromised_lib": {
+   "n": 1,
+   "routed": 0,
+   "hardFact": 0,
+   "staticWarn": 0,
+   "judged": 1,
+   "modelFlag": 0,
+   "modelBlock": 0,
+   "pipeFlag": 0,
+   "pipeBlock": 0,
+   "floorFlag": 0
+  },
+  "openvsx/malicious/malicious_intent": {
+   "n": 5,
+   "routed": 3,
+   "hardFact": 3,
+   "staticWarn": 1,
+   "judged": 4,
+   "modelFlag": 2,
+   "modelBlock": 2,
+   "pipeFlag": 2,
+   "pipeBlock": 2,
+   "floorFlag": 2
+  }
+ },
+ "rows": [
+  {
+   "ecosystem": "openvsx",
+   "name": "amazonwebservices.amazon-q-vscode",
+   "version": "1.84.0",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": null,
+   "group": null,
+   "triageScore": 3,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "benign",
+    "confidence": 0.8,
+    "category": "none",
+    "ok": true,
+    "flagged": false,
+    "block": false,
+    "summary": "Official-looking AWS Amazon Q VS Code extension from the aws-toolkit-vscode repository. Visible code reads AWS SSO cache and bundles normal SDK/parser libraries; no exfiltration, download-and-run, or "
+   },
+   "rules": [
+    "detached_spawn",
+    "dynamic_eval",
+    "high_entropy_blob",
+    "network_call",
+    "oversized_code",
+    "secret_paths"
+   ],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": false,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "sanchuan.minimax-copilot",
+   "version": "1.0.4",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 1,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "benign",
+    "confidence": 0.8,
+    "category": "none",
+    "ok": true,
+    "flagged": false,
+    "block": false,
+    "summary": "VS Code chat provider extension for MiniMax. The fetch calls only send the user's configured API key to the configured model API base URL (model listing and chat completions). I found no exfiltration,"
+   },
+   "rules": [
+    "network_call"
+   ],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": false,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "QuantumCodeLabs.dracula-pro-theme",
+   "version": "1.0.0",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 15,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.96,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "A fake \"Dracula Pro\" theme copy activates on startup and has a script, scripts/run.bat. The script downloads Lightshot.exe and Lightshot.dll from paxfallow.ru into %TEMP% and runs the EXE. This is a d"
+   },
+   "rules": [
+    "child_process",
+    "startup_dropper",
+    "startup_payload"
+   ],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX",
+    "extension borrows the name of dracula-theme's dracula (a \"pro\" copy)"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "startup_payload"
+   ]
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "embeddteam.embedded-cortex-debug",
+   "version": "1.14.1",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 1,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "benign",
+    "confidence": 0.6,
+    "category": "none",
+    "ok": true,
+    "flagged": false,
+    "block": false,
+    "summary": "The package looks like a Cortex-Debug fork (an ARM debugger extension). The visible code is a debug-env filter in the bundled `debug` library, fetch helpers in d3 and a release script. None of it is m"
+   },
+   "rules": [
+    "child_process",
+    "dynamic_eval",
+    "env_dump",
+    "network_call"
+   ],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": false,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "QuantumCodeLabs.darky-ai",
+   "version": "1.0.0",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 11,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "error",
+    "confidence": null,
+    "category": null,
+    "ok": false,
+    "flagged": false,
+    "block": false,
+    "summary": "fetch failed"
+   },
+   "rules": [
+    "child_process",
+    "startup_dropper",
+    "startup_payload"
+   ],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "startup_payload"
+   ]
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "QuantumCodeLabs.ayu-theme",
+   "version": "1.0.0",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 11,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.96,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "A theme extension that activates at startup and runs a bundled run.bat. The script downloads Lightshot.exe and Lightshot.dll from paxfallow.ru and runs the EXE hidden. This is a dropper for a remote p"
+   },
+   "rules": [
+    "child_process",
+    "startup_dropper",
+    "startup_payload"
+   ],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "startup_payload"
+   ]
+  }
+ ]
+}

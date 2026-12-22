@@ -1,0 +1,11 @@
+50/51
+
+set                                           n    routed  hardFact  staticWarn
+npm/malicious/compromised_lib                10     90.0%     90.0%       70.0%   judged=10 model:flag 90.0% block 70.0% | pipeline:flag 90.0% block 70.0% +floor 90.0%
+npm/malicious/malicious_intent               10     90.0%     70.0%       60.0%   judged=9 model:flag 100.0% block 88.9% | pipeline:flag 80.0% block 70.0% +floor 80.0%
+openvsx/malicious/compromised_lib             1      0.0%      0.0%        0.0%   judged=1 model:flag 0.0% block 0.0% | pipeline:flag 0.0% block 0.0% +floor 0.0%
+openvsx/malicious/malicious_intent           10     80.0%     60.0%       40.0%   judged=10 model:flag 70.0% block 60.0% | pipeline:flag 70.0% block 60.0% +floor 70.0%
+pypi/malicious/compromised_lib               10     90.0%     80.0%       40.0%   judged=10 model:flag 100.0% block 100.0% | pipeline:flag 90.0% block 90.0% +floor 90.0%
+pypi/malicious/malicious_intent              10    100.0%     50.0%       80.0%   judged=0 model:flag - block - | pipeline:flag 0.0% block 0.0% +floor 0.0%
+malicious from 2026 (newest): n=12 model flag 91.7% | pipeline flag 83.3% +floor 83.3%
+errors: 0 []

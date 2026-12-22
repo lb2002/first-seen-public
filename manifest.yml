@@ -1,0 +1,221 @@
+# First Seen (Jira + Rovo + MCP): catches new malware in npm, PyPI, crates.io, RubyGems, Open VSX, Hugging Face models, MCP servers and GitHub Actions before public advisories exist.
+# The Bitbucket merge check is a separate Forge app in bitbucket/ (Forge does not allow workspace and site scopes in one app).
+modules:
+  jira:issuePanel:
+    - key: first-seen-issue-panel
+      resource: issue-panel
+      resolver:
+        function: panel-resolver
+      render: native
+      title: First Seen
+      icon: resource:icons;first-seen.svg
+  jira:adminPage:
+    - key: first-seen-admin
+      resource: admin-page
+      resolver:
+        function: admin-resolver
+      render: native
+      title: First Seen
+  rovo:agent:
+    - key: first-seen-agent
+      name: First Seen
+      description: Checks npm, PyPI, crates.io, RubyGems, Open VSX and Hugging Face packages, MCP servers and GitHub Actions for new malware, with cited code.
+      icon: resource:icons;first-seen.svg
+      prompt: resource:prompts;agent.md
+      conversationStarters:
+        - Is the npm package left-pad 1.3.0 safe to install?
+        - Check this MCP config before I add it to my agent
+        - What has First Seen blocked recently?
+      actions:
+        - check-package
+        - check-mcp-config
+        - check-workflow
+        - check-dependencies
+        - recent-findings
+        - create-security-issue
+  rovo:mcp:
+    - key: first-seen-mcp
+      name: First Seen
+      tools:
+        - check-package
+        - check-mcp-config
+        - check-workflow
+        - check-dependencies
+  action:
+    - key: check-package
+      name: check_package
+      function: rovo-check-package
+      actionVerb: GET
+      description: "Call BEFORE installing or upgrading a package (npm, pip, cargo, gem, VS Code extension, Hugging Face model). Reads that exact version's code to catch new malware before any advisory. Returns pass, warn or block with cited lines."
+      inputs:
+        ecosystem:
+          title: Ecosystem
+          type: string
+          required: true
+          description: npm, pypi, crates, rubygems, openvsx (VS Code extension namespace.name) or huggingface (AI model org/model)
+        name:
+          title: Package name
+          type: string
+          required: true
+          description: Exact package name, e.g. left-pad or @scope/name, requests, serde, nokogiri, or an extension id like ms-python.python
+        version:
+          title: Version
+          type: string
+          required: false
+          description: Exact version. Leave empty for the latest release.
+    - key: check-mcp-config
+      name: check_mcp_config
+      function: rovo-check-mcp
+      actionVerb: GET
+      description: Call BEFORE adding or starting an MCP server. Checks an MCP server configuration (mcp.json, claude_desktop_config.json) - every npx or uvx package by reading its code, plus unpinned versions, shell commands and secrets in the config.
+      inputs:
+        config:
+          title: MCP config JSON
+          type: string
+          required: true
+          description: The JSON content of mcp.json or claude_desktop_config.json
+    - key: check-workflow
+      name: check_workflow
+      function: rovo-check-workflow
+      actionVerb: GET
+      description: Call BEFORE adding a uses step to a GitHub Actions workflow. Checks the workflow YAML for compromised, look-alike or unpinned actions.
+      inputs:
+        workflow:
+          title: Workflow YAML
+          type: string
+          required: true
+          description: The YAML content of the workflow file
+    - key: check-dependencies
+      name: check_dependencies
+      function: rovo-check-deps
+      actionVerb: GET
+      description: Check every dependency in a pasted package.json, package-lock.json, requirements.txt, pyproject.toml, Cargo.toml, Cargo.lock, Gemfile, Gemfile.lock or .vscode/extensions.json for new malware. Use before merging or installing.
+      inputs:
+        filename:
+          title: File name
+          type: string
+          required: true
+          description: package.json, package-lock.json, requirements.txt, pyproject.toml, Cargo.toml, Cargo.lock, Gemfile, Gemfile.lock or .vscode/extensions.json
+        content:
+          title: File content
+          type: string
+          required: true
+          description: The full text of the file
+    - key: recent-findings
+      name: recent_findings
+      function: rovo-recent
+      actionVerb: GET
+      description: List packages First Seen recently blocked or warned about on this site, and which were later confirmed by OSV.
+      inputs:
+        limit:
+          title: Limit
+          type: integer
+          required: false
+          description: How many findings to return (default 10)
+    - key: create-security-issue
+      name: create_security_issue
+      function: rovo-create-issue
+      actionVerb: CREATE
+      description: Create a Jira issue for a malicious package finding so the security team can follow up.
+      inputs:
+        projectKey:
+          title: Project key
+          type: string
+          required: false
+          description: Jira project key. Leave empty to use the default project from the First Seen admin page.
+        ecosystem:
+          title: Ecosystem
+          type: string
+          required: true
+          description: npm, pypi, crates, rubygems, openvsx (VS Code extension namespace.name) or huggingface (AI model org/model)
+        name:
+          title: Package name
+          type: string
+          required: true
+          description: Package name
+        version:
+          title: Version
+          type: string
+          required: false
+          description: Package version
+  consumer:
+    - key: scan-consumer
+      queue: scan-queue
+      function: scan-worker
+  scheduledTrigger:
+    - key: confirm-findings
+      function: confirm
+      interval: hour
+  webtrigger:
+    - key: scan-api
+      function: webtrigger
+  llm:
+    - key: first-seen-llm
+      model:
+        - claude
+  function:
+    - key: panel-resolver
+      handler: forge/resolvers.panelHandler
+    - key: admin-resolver
+      handler: forge/resolvers.adminHandler
+    - key: rovo-check-package
+      handler: forge/actions.checkPackage
+    - key: rovo-check-mcp
+      handler: forge/actions.checkMcp
+    - key: rovo-check-workflow
+      handler: forge/actions.checkWorkflow
+    - key: rovo-check-deps
+      handler: forge/actions.checkDependencies
+    - key: rovo-recent
+      handler: forge/actions.recent
+    - key: rovo-create-issue
+      handler: forge/actions.createIssue
+    - key: scan-worker
+      handler: forge/worker.run
+      timeoutSeconds: 900
+    - key: confirm
+      handler: forge/confirm.run
+    - key: webtrigger
+      handler: forge/webtrigger.run
+resources:
+  - key: issue-panel
+    path: src/frontend/issue-panel.jsx
+  - key: admin-page
+    path: src/frontend/admin.jsx
+  - key: icons
+    path: static/icons
+  - key: prompts
+    path: static/prompts
+permissions:
+  scopes:
+    - read:jira-work
+    - write:jira-work
+    - storage:app
+  external:
+    fetch:
+      backend:
+        - address: https://registry.npmjs.org
+        - address: https://pypi.org
+        - address: https://files.pythonhosted.org
+        - address: https://api.osv.dev
+        - address: https://raw.githubusercontent.com
+        - address: https://crates.io
+        - address: https://static.crates.io
+        - address: https://rubygems.org
+        - address: https://open-vsx.org
+        - address: https://openvsx.eclipsecontent.org
+        - address: https://huggingface.co
+        - address: https://*.huggingface.co
+        - address: https://*.hf.co
+app:
+  # Required from 5 Jan 2027 for apps with rovo:mcp / rovo:skill: helps agents find the right tools.
+  rovo:
+    tag: fseen
+    description: Checks npm, PyPI and other packages for new malware before you install or merge them
+    keywords:
+      - malware-check
+      - dependencies
+      - supply-chain
+  runtime:
+    name: nodejs24.x
+  id: ari:cloud:ecosystem::app/40876ed7-60aa-4523-b5e8-397bf15fd809

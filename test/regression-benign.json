@@ -1,0 +1,185 @@
+{
+ "note": "Live false positives of the monitor on 16 Dec 2026 (local model). Must not enter the ledger.",
+ "items": [
+  {
+   "ecosystem": "npm",
+   "name": "storybook",
+   "version": "11.0.7"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@storybook/react",
+   "version": "11.0.7"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@carbon/themes",
+   "version": "11.88.0"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@swishapp/react",
+   "version": "0.163.1-unstable.20261216160516.ge5fb51b"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@swishapp/react",
+   "version": "0.163.1-unstable.20261216151342.g9855fe3"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@powerhousedao/codegen",
+   "version": "6.3.0-dev.26"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@powerhousedao/codegen",
+   "version": "6.2.4"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@controleonline/ui-ppc",
+   "version": "1.0.71"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@controleonline/ui-ppc",
+   "version": "1.0.72"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@accounter/server",
+   "version": "0.3.0-alpha-20261216160349-ce8f4ed4d70815e0c7abb0cfab7158a19b4f5638"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@accounter/server",
+   "version": "0.3.0-alpha-20261216155957-5d7f1d6d69fc195d146a188ef6c3229c172f215a"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@burdenoff/microfe-vibecontrols",
+   "version": "2026.1216.1"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "iterate",
+   "version": "0.4.1-main.20261216T153800Z-3e8b007"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "iterate",
+   "version": "0.4.1-main.20261216T135908Z-1258348"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@astryxdesign/cli",
+   "version": "0.7.27-canary.g7099cbf"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@astryxdesign/cli",
+   "version": "0.7.27-canary.g9f8959a"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@lblod/say-roadsign-regulation-plugin",
+   "version": "3.3.0"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@lblod/say-roadsign-regulation-plugin",
+   "version": "3.2.0-dev.07d2444e424195228fe7733edd8e66f5d6dd4caf"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@neurodyn/react-ar",
+   "version": "0.4.2-canary-20261216151839"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@central-icons-solid/square-outlined-radius-0-stroke-2",
+   "version": "1.2.107"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@central-icons-solid/round-outlined-radius-1-stroke-2",
+   "version": "1.2.107"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@central-icons-solid/round-filled-radius-1-stroke-1",
+   "version": "1.2.107"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@central-icons-solid/round-filled-radius-0-stroke-1.5",
+   "version": "1.2.107"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@central-icons-solid/square-filled-radius-0-stroke-1.5",
+   "version": "1.2.107"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@central-icons-solid/round-filled-radius-3-stroke-2",
+   "version": "1.2.107"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@central-icons-solid/round-outlined-radius-3-stroke-2",
+   "version": "1.2.107"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@central-icons-solid/round-filled-radius-2-stroke-1",
+   "version": "1.2.107"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@central-icons-solid/round-outlined-radius-0-stroke-1.5",
+   "version": "1.2.107"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@central-icons-solid/round-outlined-radius-0-stroke-1",
+   "version": "1.2.107"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@central-icons-solid/square-outlined-radius-0-stroke-1.5",
+   "version": "1.2.107"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "toolgraph-sec",
+   "version": "7.3.0"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "string-and-object-tools",
+   "version": "0.1.0"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "pledgestack",
+   "version": "0.3.0"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@rivet-dev/mcp",
+   "version": "0.0.0-main.553b4f7"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@happy0/blind-pairing-persisted",
+   "version": "0.0.5-beta"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "aetherframe",
+   "version": "1.0.0"
+  }
+ ]
+}

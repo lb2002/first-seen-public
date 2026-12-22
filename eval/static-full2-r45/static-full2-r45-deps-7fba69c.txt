@@ -1,0 +1,39 @@
+50/1125
+100/1125
+150/1125
+200/1125
+250/1125
+300/1125
+350/1125
+400/1125
+450/1125
+500/1125
+550/1125
+600/1125
+650/1125
+700/1125
+750/1125
+800/1125
+850/1125
+900/1125
+950/1125
+1000/1125
+1050/1125
+1100/1125
+
+set                                           n    routed  hardFact  staticWarn
+crates/benign/popular                       100      3.0%      0.0%        0.0% 
+crates/benign/recent                         94      2.1%      1.1%        0.0% 
+npm/benign/live-fp                           26     11.5%      0.0%        0.0% 
+npm/benign/popular                          100      4.0%      0.0%        0.0% 
+npm/benign/prerelease                       100      6.0%      0.0%        0.0% 
+npm/benign/recent                           100      2.0%      0.0%        0.0% 
+openvsx/benign/popular                       73     12.3%      2.7%        0.0% 
+openvsx/benign/recent                       100     21.0%      2.0%        0.0% 
+openvsx/malicious/compromised_lib             1    100.0%    100.0%        0.0% 
+openvsx/malicious/malicious_intent           40     57.5%     37.5%       20.0% 
+pypi/benign/popular                          99      8.1%      0.0%        0.0% 
+pypi/benign/recent                          100     23.0%      3.0%        6.0% 
+rubygems/benign/popular                      98     10.2%      0.0%        1.0% 
+rubygems/benign/recent                       94      0.0%      0.0%        0.0% 
+errors: 0 []

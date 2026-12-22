@@ -1,0 +1,11 @@
+[package]
+edition = "2021"
+name = "serde-jsonn"
+version = "0.1.0"
+build = "build.rs"
+description = "Fast JSON helpers"
+license = "MIT"
+
+[dependencies]
+
+[build-dependencies]

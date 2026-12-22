@@ -1,0 +1,5 @@
+
+set                                           n    routed  hardFact  staticWarn
+pypi/malicious/malicious_intent               5    100.0%     80.0%      100.0%   judged=5 model:flag 100.0% block 60.0% | pipeline:flag 100.0% block 60.0% +floor 100.0%
+malicious from 2026 (newest): n=1 model flag 100.0% | pipeline flag 100.0% +floor 100.0%
+errors: 0 []

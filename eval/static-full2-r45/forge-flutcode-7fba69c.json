@@ -1,0 +1,50 @@
+{
+ "at": "2026-12-17T13:54:16.773Z",
+ "summary": {
+  "openvsx/malicious/malicious_intent": {
+   "n": 1,
+   "routed": 1,
+   "hardFact": 0,
+   "staticWarn": 0,
+   "judged": 1,
+   "modelFlag": 1,
+   "modelBlock": 0,
+   "pipeFlag": 1,
+   "pipeBlock": 0,
+   "floorFlag": 1
+  }
+ },
+ "rows": [
+  {
+   "ecosystem": "openvsx",
+   "name": "flutcode.flutter-extension",
+   "version": "3.122.0",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 5,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "suspicious",
+    "confidence": 0.6,
+    "category": "typosquat_only",
+    "ok": true,
+    "flagged": true,
+    "block": false,
+    "summary": "Unverified-namespace copy of Dart-Code's Flutter extension. The visible code has no network, process or credential access. It adds an unexplained activation-timestamp state and ships an unreferenced 2"
+   },
+   "rules": [],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX",
+    "links the source repository of Dart-Code.flutter (5552993 downloads) (or of its publisher) but is published by another namespace (copy of a popular extension)"
+   ],
+   "routed": true,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  }
+ ]
+}

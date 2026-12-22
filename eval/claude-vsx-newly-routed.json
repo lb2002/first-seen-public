@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-17T11:23:17.539Z",
+ "summary": {
+  "openvsx/malicious/malicious_intent": {
+   "n": 1,
+   "routed": 1,
+   "hardFact": 0,
+   "staticWarn": 0,
+   "judged": 1,
+   "modelFlag": 0,
+   "modelBlock": 0,
+   "pipeFlag": 0,
+   "pipeBlock": 0,
+   "floorFlag": 0
+  }
+ },
+ "rows": [
+  {
+   "ecosystem": "openvsx",
+   "name": "embeddteam.embedded-cortex-debug",
+   "version": "1.14.1",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 4,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "benign",
+    "confidence": 0.7,
+    "category": "none",
+    "ok": true,
+    "flagged": false,
+    "block": false,
+    "summary": "This looks like a copy or fork of the Cortex-Debug extension. The visible code is ordinary debug-library env handling (the debug module's DEBUG_* options), fetch calls in the grapher UI, and a release"
+   },
+   "rules": [
+    "child_process",
+    "dynamic_eval",
+    "env_dump",
+    "network_call"
+   ],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX",
+    "unverified publisher; extension code opens network connections and also reads the environment, evaluates generated code, starts processes"
+   ],
+   "routed": true,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  }
+ ]
+}

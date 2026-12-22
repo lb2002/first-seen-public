@@ -1,0 +1,593 @@
+{
+ "report": {
+  "at": "2026-12-16T15:00:36.241Z",
+  "mode": "forge",
+  "minutes": 0,
+  "malicious": {
+   "n": 3,
+   "errors": 0,
+   "flagged": 2,
+   "blocked": 0,
+   "recall": 0.667
+  },
+  "benign": {
+   "n": 3,
+   "errors": 0,
+   "flagged": 0,
+   "blocked": 0,
+   "fpr": 0
+  },
+  "citationProblems": 0
+ },
+ "rm": [
+  {
+   "ecosystem": "npm",
+   "name": "animatecss-tailwind-luminary",
+   "requested": "2.0.7",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-16T15:00:22.358Z",
+   "signals": [
+    "loads @jasperquinn/postcss-motion-helpers, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "warn",
+   "version": "2.0.7",
+   "publishedAt": "2026-09-28T09:08:07.943Z",
+   "createdAt": "2026-09-28T08:48:37.653Z",
+   "versionCount": 2,
+   "staticRules": [],
+   "ruleHits": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "triageScore": 4,
+   "judged": true,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.35,
+    "category": "other",
+    "trigger": "on_require",
+    "summary": "This Tailwind plugin wraps animate.css, and the visible code looks benign. It depends on an unreadable scoped package, @jasperquinn/postcss-motion-helpers. The file that likely loads it, src/motion.js, isn't in the bundle, so I can't confirm any harm.",
+    "injection": false,
+    "iocs": [
+     {
+      "type": "other",
+      "value": "@jasperquinn/postcss-motion-helpers"
+     }
+    ],
+    "evidence": [
+     {
+      "path": "package.json",
+      "from": 12,
+      "to": 12,
+      "why": "Depends on @jasperquinn/postcss-motion-helpers, which can't be read on the public registry; the odd scoped dependency is unexplained.",
+      "lines": [
+       "    \"@jasperquinn/postcss-motion-helpers\": \"^1.0.1\","
+      ]
+     },
+     {
+      "path": "src/styles.js",
+      "from": 5,
+      "to": 5,
+      "why": "styles.js imports ./motion, which is not shown. It is probably where the unreadable dependency is loaded.",
+      "lines": [
+       "const { buildMotionBase } = require('./motion');\r"
+      ]
+     }
+    ],
+    "model": "claude-sonnet-5-5",
+    "problems": []
+   },
+   "headline": "This Tailwind plugin wraps animate.css, and the visible code looks benign. It depends on an unreadable scoped package, @jasperquinn/postcss-motion-helpers. The file that likely loads it, src/motion.js, isn't in the bundle, so I can't confirm any harm.",
+   "ms": 7774
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@webapp-shared/login-vmok",
+   "requested": "0.1.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-16T15:00:22.191Z",
+   "signals": [
+    "no repository link",
+    "archive could not be read: HTTP 404 for https://registry.npmjs.org/@webapp-shared/login-vmok/-/login-vmok-0.1.0.tgz"
+   ],
+   "decision": "pass",
+   "version": "0.1.0",
+   "publishedAt": "2026-10-27T17:06:04.814Z",
+   "createdAt": "2026-10-27T17:05:07.454Z",
+   "versionCount": 9,
+   "ms": 178
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animatecss-tailwind-vectrix",
+   "requested": "2.0.7",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-16T15:00:22.196Z",
+   "signals": [],
+   "decision": "warn",
+   "version": "2.0.7",
+   "publishedAt": "2026-09-28T09:04:56.181Z",
+   "createdAt": "2026-09-28T08:46:00.088Z",
+   "versionCount": 2,
+   "staticRules": [],
+   "ruleHits": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "triageScore": 0,
+   "judged": true,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.35,
+    "category": "none",
+    "trigger": "none",
+    "summary": "Tailwind plugin wrapping animate.css. Visible code (plugin.js, styles.js, config.js) only builds CSS from options with no network, exec, or exfiltration. Unverified dependency @aaron205whitmore/postcss-animate-utils and truncated catalog.js/motion.js leave some uncertainty.",
+    "injection": false,
+    "iocs": [
+     {
+      "type": "url",
+      "value": "git+https://github.com/minicypherbyte1/animatecss-tailwind-vectrix.git"
+     }
+    ],
+    "evidence": [
+     {
+      "path": "package.json",
+      "from": 9,
+      "to": 14,
+      "why": "Dependency on an unfamiliar scoped package @aaron205whitmore/postcss-animate-utils, whose code is not in the bundle",
+      "lines": [
+       "  \"dependencies\": {",
+       "    \"animate.css\": \"^4.1.1\",",
+       "    \"postcss\": \"^8.4.5\",",
+       "    \"@aaron205whitmore/postcss-animate-utils\": \"^1.0.1\",",
+       "    \"postcss-js\": \"^3.0.3\",",
+       "    \"postcss-selector-parser\": \"^6.0.8\""
+      ]
+     },
+     {
+      "path": "package.json",
+      "from": 19,
+      "to": 22,
+      "why": "Repository URL points to a personal GitHub account; no install scripts declared",
+      "lines": [
+       "  \"repository\": {",
+       "    \"type\": \"git\",",
+       "    \"url\": \"git+https://github.com/minicypherbyte1/animatecss-tailwind-vectrix.git\"",
+       "  },"
+      ]
+     },
+     {
+      "path": "src/catalog.js",
+      "from": 3,
+      "to": 4,
+      "why": "Catalog module imports fs; the code that reads files from disk is only partly visible",
+      "lines": [
+       "const fs = require('fs');\r",
+       "const postcss = require('postcss');\r"
+      ]
+     }
+    ],
+    "model": "claude-haiku-5-5",
+    "problems": []
+   },
+   "headline": "Tailwind plugin wrapping animate.css. Visible code (plugin.js, styles.js, config.js) only builds CSS from options with no network, exec, or exfiltration. Unverified dependency @aaron205whitmore/postcss-animate-utils and truncated catalog.js/motion.js leave some uncertainty.",
+   "ms": 2856
+  }
+ ],
+ "rb": [
+  {
+   "ecosystem": "npm",
+   "name": "sharp",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-16T15:00:30.842Z",
+   "signals": [
+    "loads @img/sharp-libvips-dev-, which nobody can read on the public registry (dist/libvips.cjs:54)",
+    "loads @img/sharp-libvips-, which nobody can read on the public registry (dist/libvips.cjs:75)",
+    "loads @img/sharp-, which nobody can read on the public registry (dist/utility.cjs:68)"
+   ],
+   "decision": "pass",
+   "version": "0.35.6",
+   "publishedAt": "2026-11-28T19:02:33.435Z",
+   "createdAt": "2013-08-20T23:01:17.993Z",
+   "versionCount": 196,
+   "staticRules": [
+    "child_process",
+    "network_call"
+   ],
+   "ruleHits": [
+    {
+     "rule": "network_call",
+     "path": "dist/constructor.cjs",
+     "line": 51
+    },
+    {
+     "rule": "network_call",
+     "path": "dist/constructor.cjs",
+     "line": 64
+    },
+    {
+     "rule": "network_call",
+     "path": "dist/constructor.cjs",
+     "line": 480
+    },
+    {
+     "rule": "child_process",
+     "path": "dist/libvips.cjs",
+     "line": 6
+    },
+    {
+     "rule": "network_call",
+     "path": "dist/constructor.mjs",
+     "line": 51
+    },
+    {
+     "rule": "network_call",
+     "path": "dist/constructor.mjs",
+     "line": 64
+    },
+    {
+     "rule": "child_process",
+     "path": "dist/libvips.mjs",
+     "line": 6
+    }
+   ],
+   "installFiles": [
+    "package.json"
+   ],
+   "triageScore": 12,
+   "judged": true,
+   "verdict": {
+    "verdict": "benign",
+    "confidence": 0.8,
+    "category": "none",
+    "trigger": "none",
+    "summary": "Official-looking sharp 0.35.6 image library. Entry point and manifest show normal behaviour. Registry hints about unreadable @img packages match sharp's own platform binary packages. The static child_process and network_call hits are not visible in the bundle's excerpts; the bundle does not show the code behind them. Confidence is moderate because the child_process and network_call code is not in the bundle.",
+    "injection": false,
+    "iocs": [],
+    "evidence": [
+     {
+      "path": "package.json",
+      "from": 5,
+      "to": 6,
+      "why": "Build script runs node install/build.js, a standard native-build step for sharp.",
+      "lines": [
+       "  \"scripts\": {",
+       "    \"build\": \"node install/build.js\","
+      ]
+     },
+     {
+      "path": "package.json",
+      "from": 25,
+      "to": 29,
+      "why": "Dependencies are sharp's own @img scoped packages and common utilities, consistent with the published package.",
+      "lines": [
+       "  \"dependencies\": {",
+       "    \"@img/colour\": \"^1.1.0\",",
+       "    \"detect-libc\": \"^2.1.2\",",
+       "    \"semver\": \"^7.8.6\"",
+       "  },"
+      ]
+     },
+     {
+      "path": "package.json",
+      "from": 30,
+      "to": 55,
+      "why": "Optional dependencies are platform-specific sharp and libvips binaries from the same @img namespace.",
+      "lines": [
+       "  \"optionalDependencies\": {",
+       "    \"@img/sharp-darwin-arm64\": \"0.35.6\",",
+       "    \"@img/sharp-darwin-x64\": \"0.35.6\",",
+       "    \"@img/sharp-freebsd-wasm32\": \"0.35.6\",",
+       "    \"@img/sharp-libvips-darwin-arm64\": \"1.3.5\",",
+       "    \"@img/sharp-libvips-darwin-x64\": \"1.3.5\",",
+       "    \"@img/sharp-libvips-linux-arm\": \"1.3.5\",",
+       "    \"@img/sharp-libvips-linux-arm64\": \"1.3.5\",",
+       "    \"@img/sharp-libvips-linux-ppc64\": \"1.3.5\",",
+       "    \"@img/sharp-libvips-linux-riscv64\": \"1.3.5\",",
+       "    \"@img/sharp-libvips-linux-s390x\": \"1.3.5\",",
+       "    \"@img/sharp-libvips-linux-x64\": \"1.3.5\","
+      ]
+     },
+     {
+      "path": "dist/index.cjs",
+      "from": 1,
+      "to": 8,
+      "why": "Entry point is a plain module loader requiring sibling dist files; no network or process activity shown.",
+      "lines": [
+       "/*!",
+       "  SPDX-FileCopyrightText: 2013 Lovell Fuller and others",
+       "  SPDX-License-Identifier: Apache-2.0",
+       "*/",
+       "",
+       "const Sharp = require('./constructor.cjs');",
+       "const input = require('./input.cjs');",
+       "const resize = require('./resize.cjs');"
+      ]
+     }
+    ],
+    "model": "claude-haiku-5-5",
+    "problems": []
+   },
+   "headline": "Official-looking sharp 0.35.6 image library. Entry point and manifest show normal behaviour. Registry hints about unreadable @img packages match sharp's own platform binary packages. The static child_process and network_call hits are not visible in the bundle's excerpts; the bundle does not show the code behind them. Confidence is moderate because the child_process and network_call code is not in the bundle.",
+   "ms": 5288
+  },
+  {
+   "ecosystem": "npm",
+   "name": "esbuild",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-16T15:00:30.792Z",
+   "signals": [
+    "install hook: postinstall"
+   ],
+   "decision": "pass",
+   "version": "0.28.2",
+   "publishedAt": "2026-08-08T20:00:55.454Z",
+   "createdAt": "2017-11-26T05:52:58.272Z",
+   "versionCount": 482,
+   "staticRules": [
+    "child_process",
+    "detached_spawn",
+    "network_call"
+   ],
+   "ruleHits": [
+    {
+     "rule": "child_process",
+     "path": "bin/esbuild",
+     "line": 220
+    },
+    {
+     "rule": "child_process",
+     "path": "bin/esbuild",
+     "line": 222
+    },
+    {
+     "rule": "child_process",
+     "path": "install.js",
+     "line": 95
+    },
+    {
+     "rule": "network_call",
+     "path": "install.js",
+     "line": 147
+    },
+    {
+     "rule": "network_call",
+     "path": "install.js",
+     "line": 149
+    },
+    {
+     "rule": "network_call",
+     "path": "install.js",
+     "line": 151
+    },
+    {
+     "rule": "child_process",
+     "path": "install.js",
+     "line": 218
+    },
+    {
+     "rule": "network_call",
+     "path": "install.js",
+     "line": 248
+    },
+    {
+     "rule": "detached_spawn",
+     "path": "lib/main.js",
+     "line": 888
+    },
+    {
+     "rule": "detached_spawn",
+     "path": "lib/main.js",
+     "line": 957
+    },
+    {
+     "rule": "detached_spawn",
+     "path": "lib/main.js",
+     "line": 978
+    },
+    {
+     "rule": "detached_spawn",
+     "path": "lib/main.js",
+     "line": 1347
+    },
+    {
+     "rule": "child_process",
+     "path": "lib/main.js",
+     "line": 2081
+    },
+    {
+     "rule": "detached_spawn",
+     "path": "lib/main.js",
+     "line": 2303
+    }
+   ],
+   "installFiles": [
+    "package.json",
+    "install.js"
+   ],
+   "triageScore": 9,
+   "judged": true,
+   "verdict": {
+    "verdict": "benign",
+    "confidence": 0.9,
+    "category": "none",
+    "trigger": "install_script",
+    "summary": "esbuild 0.28.2 postinstall runs install.js to validate and fetch its own platform binary via the official @esbuild optionalDependencies. The bin shim just executes that binary. No credential theft, exfiltration, or payload behaviour is visible; the child_process and network hits match expected installer and CLI behaviour.",
+    "injection": false,
+    "iocs": [],
+    "evidence": [
+     {
+      "path": "package.json",
+      "from": 8,
+      "to": 9,
+      "why": "postinstall runs install.js, the standard esbuild binary-fetch script.",
+      "lines": [
+       "  \"scripts\": {",
+       "    \"postinstall\": \"node install.js\""
+      ]
+     },
+     {
+      "path": "package.json",
+      "from": 11,
+      "to": 37,
+      "why": "Platform binaries are distributed as official @esbuild optionalDependencies, normal for esbuild.",
+      "lines": [
+       "  \"optionalDependencies\": {",
+       "    \"@esbuild/aix-ppc64\": \"0.28.2\",",
+       "    \"@esbuild/android-arm\": \"0.28.2\",",
+       "    \"@esbuild/android-arm64\": \"0.28.2\",",
+       "    \"@esbuild/android-x64\": \"0.28.2\",",
+       "    \"@esbuild/darwin-arm64\": \"0.28.2\",",
+       "    \"@esbuild/darwin-x64\": \"0.28.2\",",
+       "    \"@esbuild/freebsd-arm64\": \"0.28.2\",",
+       "    \"@esbuild/freebsd-x64\": \"0.28.2\",",
+       "    \"@esbuild/linux-arm\": \"0.28.2\",",
+       "    \"@esbuild/linux-arm64\": \"0.28.2\",",
+       "    \"@esbuild/linux-ia32\": \"0.28.2\","
+      ]
+     },
+     {
+      "path": "install.js",
+      "from": 87,
+      "to": 103,
+      "why": "Install script requires child_process/https and validates the binary version with --version, consistent with a legitimate binary installer.",
+      "lines": [
+       "",
+       "// lib/npm/node-install.ts",
+       "var fs2 = require(\"fs\");",
+       "var os2 = require(\"os\");",
+       "var path2 = require(\"path\");",
+       "var zlib = require(\"zlib\");",
+       "var https = require(\"https\");",
+       "var crypto = require(\"crypto\");",
+       "var child_process = require(\"child_process\");",
+       "var packageJSON = require(path2.join(__dirname, \"package.json\"));",
+       "var toPath = path2.join(__dirname, \"bin\", \"esbuild\");",
+       "var isToPathJS = true;"
+      ]
+     },
+     {
+      "path": "install.js",
+      "from": 147,
+      "to": 159,
+      "why": "Generic https fetch helper following redirects, checking status 200; no data sent from host to external server is visible.",
+      "lines": [
+       "function fetch(url) {",
+       "  return new Promise((resolve, reject) => {",
+       "    https.get(url, (res) => {",
+       "      if ((res.statusCode === 301 || res.statusCode === 302) && res.headers.location)",
+       "        return fetch(res.headers.location).then(resolve, reject);",
+       "      if (res.statusCode !== 200)",
+       "        return reject(new Error(`Server responded with ${res.statusCode}`));",
+       "      let chunks = [];",
+       "      res.on(\"data\", (chunk) => chunks.push(chunk));",
+       "      res.on(\"end\", () => resolve(Buffer.concat(chunks)));",
+       "    }).on(\"error\", reject);",
+       "  });"
+      ]
+     }
+    ],
+    "model": "claude-haiku-5-5",
+    "problems": []
+   },
+   "headline": "esbuild 0.28.2 postinstall runs install.js to validate and fetch its own platform binary via the official @esbuild optionalDependencies. The bin shim just executes that binary. No credential theft, exfiltration, or payload behaviour is visible; the child_process and network hits match expected installer and CLI behaviour.",
+   "ms": 3585
+  },
+  {
+   "ecosystem": "npm",
+   "name": "bcrypt",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-16T15:00:30.586Z",
+   "signals": [
+    "install hook: install"
+   ],
+   "decision": "pass",
+   "version": "6.0.0",
+   "publishedAt": "2025-05-11T18:06:24.247Z",
+   "createdAt": "2011-02-21T19:08:55.959Z",
+   "versionCount": 55,
+   "staticRules": [
+    "gyp_command"
+   ],
+   "ruleHits": [
+    {
+     "rule": "gyp_command",
+     "path": "binding.gyp",
+     "line": 3
+    },
+    {
+     "rule": "gyp_command",
+     "path": "binding.gyp",
+     "line": 19
+    }
+   ],
+   "installFiles": [
+    "package.json",
+    "binding.gyp"
+   ],
+   "triageScore": 11,
+   "judged": true,
+   "verdict": {
+    "verdict": "benign",
+    "confidence": 0.9,
+    "category": "none",
+    "trigger": "install_script",
+    "summary": "Well-known bcrypt native library. Install hook runs node-gyp-build to load bundled prebuilt binaries. The visible code shows no credential theft, network exfiltration, or remote payload. Binaries were not inspected.",
+    "injection": false,
+    "iocs": [],
+    "evidence": [
+     {
+      "path": "package.json",
+      "from": 5,
+      "to": 9,
+      "why": "Install script is node-gyp-build, the standard loader for prebuilt native binaries shipped in the package.",
+      "lines": [
+       "  \"scripts\": {",
+       "    \"test\": \"jest\",",
+       "    \"install\": \"node-gyp-build\",",
+       "    \"build\": \"prebuildify --napi --tag-libc --strip\"",
+       "  },"
+      ]
+     },
+     {
+      "path": "binding.gyp",
+      "from": 1,
+      "to": 12,
+      "why": "binding.gyp builds the bundled C++ sources (blowfish, bcrypt) with no network fetch or external payload.",
+      "lines": [
+       "{",
+       "  \"variables\": {",
+       "    \"NODE_VERSION%\":\"<!(node -p \\\"process.versions.node.split(\\\\\\\".\\\\\\\")[0]\\\")\"",
+       "  },",
+       "  'targets': [",
+       "    {",
+       "      'target_name': 'bcrypt_lib',",
+       "      'sources': [",
+       "        'src/blowfish.cc',",
+       "        'src/bcrypt.cc',",
+       "        'src/bcrypt_node.cc'",
+       "      ],"
+      ]
+     },
+     {
+      "path": "bcrypt.js",
+      "from": 1,
+      "to": 2,
+      "why": "bcrypt.js loads its own native binding via node-gyp-build from the package directory; no exfiltration seen.",
+      "lines": [
+       "const path = require('path');",
+       "const bindings = require('node-gyp-build')(path.resolve(__dirname));"
+      ]
+     }
+    ],
+    "model": "claude-haiku-5-5",
+    "problems": []
+   },
+   "headline": "Well-known bcrypt native library. Install hook runs node-gyp-build to load bundled prebuilt binaries. The visible code shows no credential theft, network exfiltration, or remote payload. Binaries were not inspected.",
+   "ms": 2825
+  }
+ ]
+}

@@ -1,0 +1,409 @@
+{
+ "at": "2026-12-17T10:07:13.469Z",
+ "summary": {
+  "openvsx/malicious/compromised_lib": {
+   "n": 1,
+   "routed": 0,
+   "hardFact": 0,
+   "staticWarn": 0,
+   "judged": 0,
+   "modelFlag": 0,
+   "modelBlock": 0,
+   "pipeFlag": 0,
+   "pipeBlock": 0,
+   "floorFlag": 0
+  },
+  "openvsx/malicious/malicious_intent": {
+   "n": 10,
+   "routed": 5,
+   "hardFact": 3,
+   "staticWarn": 1,
+   "judged": 5,
+   "modelFlag": 2,
+   "modelBlock": 1,
+   "pipeFlag": 2,
+   "pipeBlock": 1,
+   "floorFlag": 2
+  }
+ },
+ "rows": [
+  {
+   "ecosystem": "openvsx",
+   "name": "amazonwebservices.amazon-q-vscode",
+   "version": "1.84.0",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": null,
+   "group": null,
+   "triageScore": 3,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "error",
+    "confidence": null,
+    "category": null,
+    "ok": false,
+    "flagged": false,
+    "block": false,
+    "summary": "fetch failed"
+   },
+   "rules": [
+    "detached_spawn",
+    "dynamic_eval",
+    "high_entropy_blob",
+    "network_call",
+    "oversized_code",
+    "secret_paths"
+   ],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": false,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "sanchuan.minimax-copilot",
+   "version": "1.0.4",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 1,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "error",
+    "confidence": null,
+    "category": null,
+    "ok": false,
+    "flagged": false,
+    "block": false,
+    "summary": "fetch failed"
+   },
+   "rules": [
+    "network_call"
+   ],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": false,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "QuantumCodeLabs.dracula-pro-theme",
+   "version": "1.0.0",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 15,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "error",
+    "confidence": null,
+    "category": null,
+    "ok": false,
+    "flagged": false,
+    "block": false,
+    "summary": "fetch failed"
+   },
+   "rules": [
+    "child_process",
+    "startup_dropper",
+    "startup_payload"
+   ],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX",
+    "extension borrows the name of dracula-theme's dracula (a \"pro\" copy)"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "startup_payload"
+   ]
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "JosephDembele95.email-grabber",
+   "version": "1.0.6",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 6,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.95,
+    "category": "backdoor",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "A VS Code extension that is described as an email extractor, but on activation it spawns a detached hidden process (run.js). That process beacons host username and hostname over DNS-style polling and "
+   },
+   "rules": [
+    "child_process",
+    "detached_spawn",
+    "dynamic_eval",
+    "host_fingerprint",
+    "startup_dropper"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link",
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": true,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "QuantumCodeLabs.ayu-theme",
+   "version": "1.0.0",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 11,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "error",
+    "confidence": null,
+    "category": null,
+    "ok": false,
+    "flagged": false,
+    "block": false,
+    "summary": "fetch failed"
+   },
+   "rules": [
+    "child_process",
+    "startup_dropper",
+    "startup_payload"
+   ],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "startup_payload"
+   ]
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "sanchuan.minimax-copilot",
+   "version": "1.0.12",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 1,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "benign",
+    "confidence": 0.7,
+    "category": "none",
+    "ok": true,
+    "flagged": false,
+    "block": false,
+    "summary": "MiniMax Copilot VS Code provider. Network calls go to a user-configured LLM API base URL with the user's own key. Publisher namespace is unverified and the postinstall runs a dts download script, but "
+   },
+   "rules": [
+    "network_call"
+   ],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": false,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "QuantumCodeLabs.darky-ai",
+   "version": "1.0.0",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 11,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "error",
+    "confidence": null,
+    "category": null,
+    "ok": false,
+    "flagged": false,
+    "block": false,
+    "summary": "fetch failed"
+   },
+   "rules": [
+    "child_process",
+    "startup_dropper",
+    "startup_payload"
+   ],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "startup_payload"
+   ]
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "embeddteam.embedded-cortex-debug",
+   "version": "1.14.1",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 1,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "error",
+    "confidence": null,
+    "category": null,
+    "ok": false,
+    "flagged": false,
+    "block": false,
+    "summary": "fetch failed"
+   },
+   "rules": [
+    "child_process",
+    "dynamic_eval",
+    "env_dump",
+    "network_call"
+   ],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": false,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "serialt.sugar-proto",
+   "version": "0.5.7",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 5,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "suspicious",
+    "confidence": 0.6,
+    "category": "typosquat_only",
+    "ok": true,
+    "flagged": true,
+    "block": false,
+    "summary": "Republished copy of the popular vscode-proto3 extension under another namespace. The visible code matches upstream: it runs protoc and builds a local env-variable resolver. I saw no network or exfiltr"
+   },
+   "rules": [
+    "child_process",
+    "env_dump"
+   ],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX",
+    "links the same source repository as zxh404.vscode-proto3 (183969 downloads) but is published by another namespace (copy of a popular extension)"
+   ],
+   "routed": true,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "garytyler.darcula-pycharm",
+   "version": "1.0.0",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 1,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "benign",
+    "confidence": 0.85,
+    "category": "none",
+    "ok": true,
+    "flagged": false,
+    "block": false,
+    "summary": "VS Code color theme extension (Darcula PyCharm). Manifest declares only theme contributions and an extension dependency on magicstack.magicpython; no activation code, network, or process code is shown"
+   },
+   "rules": [],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": false,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "sanchuan.kimi-coding-copilot",
+   "version": "1.1.0",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 1,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "benign",
+    "confidence": 0.8,
+    "category": "none",
+    "ok": true,
+    "flagged": false,
+    "block": false,
+    "summary": "VS Code Kimi chat provider. Network calls go to the user-configured model API with the user's own key, which is expected. No hidden loader, remote payload or exfiltration seen in the excerpts. Publish"
+   },
+   "rules": [
+    "network_call"
+   ],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": false,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  }
+ ]
+}

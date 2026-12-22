@@ -1,0 +1,383 @@
+{
+ "note": "Live monitor flags reviewed by hand (16-18 Dec): benign = false alarms of the local model (retracted), malicious = confirmed finds still readable. Used by scripts/eval-panel.mjs.",
+ "items": [
+  {
+   "ecosystem": "npm",
+   "name": "@hertzg/hikvision-api",
+   "version": "0.1.2",
+   "label": "benign",
+   "group": "live-fp-17dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@hertzg/reolink-api",
+   "version": "0.1.0",
+   "label": "benign",
+   "group": "live-fp-17dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@hertzg/wg-keys",
+   "version": "2.2.1",
+   "label": "benign",
+   "group": "live-fp-17dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@hertzg/xhb",
+   "version": "4.0.0",
+   "label": "benign",
+   "group": "live-fp-17dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@circle-fin/onramp-kit",
+   "version": "1.1.1",
+   "label": "benign",
+   "group": "live-fp-17dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@circle-fin/provider-cctpx",
+   "version": "1.0.13",
+   "label": "benign",
+   "group": "live-fp-17dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@notchpanel/macsound",
+   "version": "1.4.0",
+   "label": "benign",
+   "group": "live-fp-17dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@notchpanel/macsound",
+   "version": "1.4.1",
+   "label": "benign",
+   "group": "live-fp-17dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "jevdrive",
+   "version": "0.1.0-alpha.4",
+   "label": "benign",
+   "group": "live-fp-17dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "jevdrive",
+   "version": "0.1.0-alpha.5",
+   "label": "benign",
+   "group": "live-fp-17dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@vall.fyi/env",
+   "version": "0.4.0",
+   "label": "benign",
+   "group": "live-fp-17dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "cloudex-cli",
+   "version": "1.0.0",
+   "label": "benign",
+   "group": "live-fp-17dec"
+  },
+  {
+   "ecosystem": "crates",
+   "name": "vaeljs-npm",
+   "version": "0.0.0-alpha.21",
+   "label": "benign",
+   "group": "live-fp-17dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "pkg-mlw-4-slips-flush-raggy-corms",
+   "version": "1.0.0",
+   "label": "benign",
+   "group": "live-fp-17dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@skilltotal/cli",
+   "version": "0.3.14",
+   "label": "benign",
+   "group": "live-fp-17dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "portal-2-browser",
+   "version": "1.0.10",
+   "label": "benign",
+   "group": "live-fp-17dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@lnyocly/ai4j",
+   "version": "0.8.114",
+   "label": "benign",
+   "group": "live-fp-17dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "storybook",
+   "version": "11.0.7",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@storybook/react",
+   "version": "11.0.7",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@carbon/themes",
+   "version": "11.88.0",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@swishapp/react",
+   "version": "0.163.1-unstable.20261216160516.ge5fb51b",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@swishapp/react",
+   "version": "0.163.1-unstable.20261216151342.g9855fe3",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@powerhousedao/codegen",
+   "version": "6.3.0-dev.26",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@powerhousedao/codegen",
+   "version": "6.2.4",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@controleonline/ui-ppc",
+   "version": "1.0.71",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@controleonline/ui-ppc",
+   "version": "1.0.72",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@accounter/server",
+   "version": "0.3.0-alpha-20261216160349-ce8f4ed4d70815e0c7abb0cfab7158a19b4f5638",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@accounter/server",
+   "version": "0.3.0-alpha-20261216155957-5d7f1d6d69fc195d146a188ef6c3229c172f215a",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@burdenoff/microfe-vibecontrols",
+   "version": "2026.1216.1",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "iterate",
+   "version": "0.4.1-main.20261216T153800Z-3e8b007",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "iterate",
+   "version": "0.4.1-main.20261216T135908Z-1258348",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@astryxdesign/cli",
+   "version": "0.7.27-canary.g7099cbf",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@astryxdesign/cli",
+   "version": "0.7.27-canary.g9f8959a",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@lblod/say-roadsign-regulation-plugin",
+   "version": "3.3.0",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@lblod/say-roadsign-regulation-plugin",
+   "version": "3.2.0-dev.07d2444e424195228fe7733edd8e66f5d6dd4caf",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@neurodyn/react-ar",
+   "version": "0.4.2-canary-20261216151839",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@central-icons-solid/square-outlined-radius-0-stroke-2",
+   "version": "1.2.107",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@central-icons-solid/round-outlined-radius-1-stroke-2",
+   "version": "1.2.107",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@central-icons-solid/round-filled-radius-1-stroke-1",
+   "version": "1.2.107",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@central-icons-solid/round-filled-radius-0-stroke-1.5",
+   "version": "1.2.107",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@central-icons-solid/square-filled-radius-0-stroke-1.5",
+   "version": "1.2.107",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@central-icons-solid/round-filled-radius-3-stroke-2",
+   "version": "1.2.107",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@central-icons-solid/round-outlined-radius-3-stroke-2",
+   "version": "1.2.107",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@central-icons-solid/round-filled-radius-2-stroke-1",
+   "version": "1.2.107",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@central-icons-solid/round-outlined-radius-0-stroke-1.5",
+   "version": "1.2.107",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@central-icons-solid/round-outlined-radius-0-stroke-1",
+   "version": "1.2.107",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@central-icons-solid/square-outlined-radius-0-stroke-1.5",
+   "version": "1.2.107",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "toolgraph-sec",
+   "version": "7.3.0",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "string-and-object-tools",
+   "version": "0.1.0",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "pledgestack",
+   "version": "0.3.0",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@rivet-dev/mcp",
+   "version": "0.0.0-main.553b4f7",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@happy0/blind-pairing-persisted",
+   "version": "0.0.5-beta",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "aetherframe",
+   "version": "1.0.0",
+   "label": "benign",
+   "group": "live-fp-16dec"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-numkeys-sibling/sdk",
+   "version": "0.2.4",
+   "label": "malicious",
+   "group": "live-tp"
+  }
+ ]
+}

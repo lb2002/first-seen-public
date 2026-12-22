@@ -1,0 +1,8147 @@
+{
+ "report": {
+  "at": "2026-12-15T06:22:12.546Z",
+  "malicious": {
+   "n": 302,
+   "errors": 0,
+   "routed": 95,
+   "heuristic": 19
+  },
+  "benign": {
+   "n": 85,
+   "errors": 0,
+   "routed": 30,
+   "heuristic": 10
+  },
+  "mcp": {
+   "n": 40,
+   "errors": 0,
+   "routed": 8,
+   "heuristic": 1
+  }
+ },
+ "mal": [
+  {
+   "ecosystem": "npm",
+   "name": "animatecss-tailwind-luminary",
+   "requested": "2.0.7",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:18.417Z",
+   "signals": [
+    "loads @jasperquinn/postcss-motion-helpers, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "pass",
+   "version": "2.0.7",
+   "publishedAt": "2026-09-28T09:08:07.943Z",
+   "staticRules": [],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 265
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@webapp-shared/login-vmok",
+   "requested": "0.1.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:18.459Z",
+   "signals": [
+    "no repository link",
+    "archive could not be read: HTTP 404 for https://registry.npmjs.org/@webapp-shared/login-vmok/-/login-vmok-0.1.0.tgz"
+   ],
+   "decision": "pass",
+   "version": "0.1.0",
+   "publishedAt": "2026-10-27T17:06:04.814Z",
+   "ms": 309
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animatecss-tailwind-vectrix",
+   "requested": "2.0.7",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:18.460Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.0.7",
+   "publishedAt": "2026-09-28T09:04:56.181Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 256
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animate-twcss-bridge",
+   "requested": "2.0.6",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:18.461Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.0.6",
+   "publishedAt": "2026-09-28T09:46:33.883Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 255
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animate-twcss-pack",
+   "requested": "2.0.6",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:18.462Z",
+   "signals": [
+    "loads @jasperquinn/postcss-motion-helpers, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "pass",
+   "version": "2.0.6",
+   "publishedAt": "2026-09-28T16:32:25.774Z",
+   "staticRules": [],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 190
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animate-tailwind-kit",
+   "requested": "3.0.4",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:18.463Z",
+   "signals": [
+    "loads @jasperquinn/postcss-motion-helpers, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "pass",
+   "version": "3.0.4",
+   "publishedAt": "2026-09-29T07:00:47.637Z",
+   "staticRules": [],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 212
+  },
+  {
+   "ecosystem": "npm",
+   "name": "tailwind-css-keyframes",
+   "requested": "1.0.7",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:18.463Z",
+   "signals": [
+    "loads @jasperquinn/postcss-motion-helpers, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "pass",
+   "version": "1.0.7",
+   "publishedAt": "2026-09-28T14:10:47.570Z",
+   "staticRules": [],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 180
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@webapp-shared/login-vmok",
+   "requested": "3.0.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:18.464Z",
+   "signals": [
+    "install hook: postinstall",
+    "no repository link",
+    "archive could not be read: HTTP 404 for https://registry.npmjs.org/@webapp-shared/login-vmok/-/login-vmok-3.0.0.tgz"
+   ],
+   "decision": "warn",
+   "version": "3.0.0",
+   "publishedAt": "2026-10-27T17:12:04.264Z",
+   "ms": 302
+  },
+  {
+   "ecosystem": "npm",
+   "name": "tailwind-fabric",
+   "requested": "3.0.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:18.643Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "3.0.1",
+   "publishedAt": "2026-09-28T11:56:24.724Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 117
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animatecss-tailwind-binary",
+   "requested": "2.0.6",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:18.652Z",
+   "signals": [
+    "loads @jasperquinn/postcss-motion-helpers, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "pass",
+   "version": "2.0.6",
+   "publishedAt": "2026-09-28T23:59:09.483Z",
+   "staticRules": [],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 114
+  },
+  {
+   "ecosystem": "npm",
+   "name": "adorn",
+   "requested": "0.1.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:18.675Z",
+   "signals": [
+    "name resembles popular package 'acorn'",
+    "loads @adorn/otel, which nobody can read on the public registry (dist/addons/otel/sink.js:88)"
+   ],
+   "decision": "pass",
+   "version": "0.1.0",
+   "publishedAt": "2026-10-22T00:57:15.135Z",
+   "staticRules": [],
+   "triageScore": 7,
+   "judged": false,
+   "ms": 820
+  },
+  {
+   "ecosystem": "npm",
+   "name": "tailwind-animaflow-kit",
+   "requested": "2.0.6",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:18.682Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.0.6",
+   "publishedAt": "2026-09-28T17:48:03.213Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 64
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animatecss-tailwind-vectrix",
+   "requested": "2.0.6",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:18.716Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.0.6",
+   "publishedAt": "2026-09-28T08:46:00.387Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 217
+  },
+  {
+   "ecosystem": "npm",
+   "name": "tailwind-fabric",
+   "requested": "3.0.4",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:18.716Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "3.0.4",
+   "publishedAt": "2026-09-29T07:24:56.751Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 215
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animate-tailwind-kit",
+   "requested": "3.0.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:18.746Z",
+   "signals": [
+    "loads @jasperquinn/postcss-motion-helpers, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "pass",
+   "version": "3.0.1",
+   "publishedAt": "2026-09-28T12:16:46.224Z",
+   "staticRules": [],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 190
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animatecss-tailwind-luminary",
+   "requested": "2.0.6",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:18.760Z",
+   "signals": [
+    "loads @jasperquinn/postcss-motion-helpers, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "pass",
+   "version": "2.0.6",
+   "publishedAt": "2026-09-28T08:48:37.978Z",
+   "staticRules": [],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 217
+  },
+  {
+   "ecosystem": "npm",
+   "name": "adorn",
+   "requested": "0.1.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:18.766Z",
+   "signals": [
+    "name resembles popular package 'acorn'",
+    "loads @adorn/otel, which nobody can read on the public registry (dist/addons/otel/sink.js:88)"
+   ],
+   "decision": "pass",
+   "version": "0.1.1",
+   "publishedAt": "2026-10-22T05:30:47.338Z",
+   "staticRules": [],
+   "triageScore": 7,
+   "judged": false,
+   "ms": 704
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animatecss-tailwind-graphic",
+   "requested": "2.0.6",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:18.766Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.0.6",
+   "publishedAt": "2026-09-28T23:02:50.430Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 203
+  },
+  {
+   "ecosystem": "npm",
+   "name": "tailwind-animatecss-kit",
+   "requested": "2.0.6",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:18.768Z",
+   "signals": [
+    "loads @jasperquinn/postcss-motion-helpers, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "pass",
+   "version": "2.0.6",
+   "publishedAt": "2026-09-28T15:26:24.645Z",
+   "staticRules": [],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 205
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "requested": "0.12.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:18.931Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.12.0",
+   "publishedAt": "2026-09-28T15:44:54.114Z",
+   "staticRules": [
+    "network_call",
+    "secret_paths",
+    "child_process",
+    "detached_spawn"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 1019
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "requested": "0.14.2",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:18.933Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.14.2",
+   "publishedAt": "2026-10-23T03:56:06.820Z",
+   "staticRules": [
+    "network_call",
+    "secret_paths",
+    "child_process",
+    "detached_spawn"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 1016
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "requested": "0.14.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:18.936Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.14.0",
+   "publishedAt": "2026-10-20T09:38:42.443Z",
+   "staticRules": [
+    "network_call",
+    "secret_paths",
+    "child_process",
+    "detached_spawn"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 1014
+  },
+  {
+   "ecosystem": "npm",
+   "name": "agentenact",
+   "requested": "0.1.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:18.969Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "0.1.1",
+   "publishedAt": "2026-10-27T18:20:14.761Z",
+   "staticRules": [
+    "network_call",
+    "secret_paths"
+   ],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 4678
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "requested": "0.7.7",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:18.973Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.7.7",
+   "publishedAt": "2026-09-15T11:42:57.190Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 978
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "requested": "1.4.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:18.977Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.4.0",
+   "publishedAt": "2026-09-23T13:45:50.792Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn",
+    "child_process",
+    "env_dump",
+    "host_fingerprint",
+    "secret_paths",
+    "exfil_service",
+    "dynamic_eval",
+    "py_subprocess"
+   ],
+   "triageScore": 8,
+   "judged": false,
+   "ms": 1225
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "requested": "0.7.9",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:19.470Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.7.9",
+   "publishedAt": "2026-09-15T12:23:00.511Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 545
+  },
+  {
+   "ecosystem": "npm",
+   "name": "b20miner",
+   "requested": "0.2.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:19.495Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "0.2.0",
+   "publishedAt": "2026-09-25T16:07:48.299Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 487
+  },
+  {
+   "ecosystem": "npm",
+   "name": "signalledger-bridge",
+   "requested": "2.0.6",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:19.949Z",
+   "signals": [
+    "loads @jasperquinn/postcss-motion-helpers, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "pass",
+   "version": "2.0.6",
+   "publishedAt": "2026-09-28T10:00:11.438Z",
+   "staticRules": [],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 109
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "requested": "0.15.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:19.950Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.15.0",
+   "publishedAt": "2026-10-28T04:31:00.039Z",
+   "staticRules": [
+    "network_call",
+    "secret_paths",
+    "pipe_to_shell",
+    "child_process",
+    "detached_spawn"
+   ],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 239
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "requested": "0.11.2-probe-b",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:19.950Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "0.11.2-probe-b",
+   "publishedAt": "2026-09-21T07:18:24.379Z",
+   "staticRules": [],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 168
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animatecss-tailwind-plugin",
+   "requested": "2.0.6",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:19.951Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.0.6",
+   "publishedAt": "2026-09-28T10:38:04.500Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 102
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "requested": "0.12.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:19.982Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.12.1",
+   "publishedAt": "2026-09-29T15:29:45.819Z",
+   "staticRules": [
+    "network_call",
+    "secret_paths",
+    "child_process",
+    "detached_spawn"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 135
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "requested": "1.10.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:20.015Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.10.0",
+   "publishedAt": "2026-10-08T12:16:07.666Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn",
+    "child_process",
+    "secret_paths",
+    "env_dump",
+    "host_fingerprint",
+    "exfil_service",
+    "py_network",
+    "py_subprocess",
+    "dynamic_eval"
+   ],
+   "triageScore": 8,
+   "judged": false,
+   "ms": 3493
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "requested": "0.14.3",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:20.053Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.14.3",
+   "publishedAt": "2026-10-24T09:35:11.187Z",
+   "staticRules": [
+    "network_call",
+    "secret_paths",
+    "child_process",
+    "detached_spawn"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 253
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "requested": "1.6.0-rc.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:20.058Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.6.0-rc.1",
+   "publishedAt": "2026-09-27T12:17:54.398Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn",
+    "child_process",
+    "env_dump",
+    "host_fingerprint",
+    "secret_paths",
+    "exfil_service",
+    "dynamic_eval",
+    "py_subprocess"
+   ],
+   "triageScore": 8,
+   "judged": false,
+   "ms": 753
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "requested": "1.6.0-rc.2",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:20.117Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.6.0-rc.2",
+   "publishedAt": "2026-09-27T14:30:27.009Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn",
+    "child_process",
+    "env_dump",
+    "host_fingerprint",
+    "secret_paths",
+    "exfil_service",
+    "dynamic_eval",
+    "py_subprocess"
+   ],
+   "triageScore": 8,
+   "judged": false,
+   "ms": 1147
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-volcengine-provider",
+   "requested": "0.2.2",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:20.118Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.2.2",
+   "publishedAt": "2026-10-26T15:40:34.541Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 3772
+  },
+  {
+   "ecosystem": "npm",
+   "name": "b20miner",
+   "requested": "0.3.2",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:20.189Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "0.3.2",
+   "publishedAt": "2026-10-28T22:10:14.800Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 150
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "requested": "1.9.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:20.202Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.9.1",
+   "publishedAt": "2026-10-07T11:11:24.429Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn",
+    "child_process",
+    "secret_paths",
+    "env_dump",
+    "host_fingerprint",
+    "exfil_service",
+    "py_network",
+    "py_subprocess",
+    "dynamic_eval"
+   ],
+   "triageScore": 8,
+   "judged": false,
+   "ms": 3310
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-volcengine-provider",
+   "requested": "0.1.0-beta.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:20.306Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.1.0-beta.0",
+   "publishedAt": "2026-10-26T11:36:42.613Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 3594
+  },
+  {
+   "ecosystem": "npm",
+   "name": "numbors",
+   "requested": "1.5.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:20.339Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.5.0",
+   "publishedAt": "2026-09-27T12:15:50.789Z",
+   "staticRules": [
+    "obfuscator_names"
+   ],
+   "triageScore": 3,
+   "judged": false,
+   "ms": 1774
+  },
+  {
+   "ecosystem": "npm",
+   "name": "b20miner",
+   "requested": "0.1.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:20.811Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "0.1.1",
+   "publishedAt": "2026-09-24T12:15:21.981Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 1159
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "requested": "1.11.0-rc.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:21.264Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.11.0-rc.1",
+   "publishedAt": "2026-10-13T20:22:30.627Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn",
+    "child_process",
+    "dynamic_eval",
+    "secret_paths",
+    "host_fingerprint",
+    "exfil_service",
+    "env_dump",
+    "py_network",
+    "py_subprocess"
+   ],
+   "triageScore": 8,
+   "judged": false,
+   "ms": 2281
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "requested": "0.13.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:21.970Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.13.1",
+   "publishedAt": "2026-10-12T15:20:56.036Z",
+   "staticRules": [
+    "network_call",
+    "secret_paths",
+    "child_process",
+    "detached_spawn"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 1637
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animatecss-tailwind-presets",
+   "requested": "2.0.3",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:22.113Z",
+   "signals": [
+    "loads @jasperquinn/postcss-motion-helpers, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "pass",
+   "version": "2.0.3",
+   "publishedAt": "2026-09-29T21:44:02.903Z",
+   "staticRules": [],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 1496
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-volcengine-provider",
+   "requested": "0.1.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:23.508Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.1.0",
+   "publishedAt": "2026-10-26T11:43:27.722Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 910
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-volcengine-provider",
+   "requested": "0.2.6",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:23.512Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.2.6",
+   "publishedAt": "2026-10-27T09:47:03.684Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 387
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "requested": "0.12.4",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:23.545Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.12.4",
+   "publishedAt": "2026-09-29T16:33:04.121Z",
+   "staticRules": [
+    "network_call",
+    "secret_paths",
+    "child_process",
+    "detached_spawn"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 226
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-vm-tester",
+   "requested": "0.1.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:23.607Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.1.0",
+   "publishedAt": "2026-10-25T05:08:06.986Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 70
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "requested": "1.4.0-rc.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:23.609Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.4.0-rc.1",
+   "publishedAt": "2026-09-23T13:27:03.532Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn",
+    "child_process",
+    "env_dump",
+    "host_fingerprint",
+    "secret_paths",
+    "exfil_service",
+    "dynamic_eval",
+    "py_subprocess"
+   ],
+   "triageScore": 8,
+   "judged": false,
+   "ms": 762
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-vm-tester",
+   "requested": "0.1.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:23.647Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.1.1",
+   "publishedAt": "2026-10-25T13:30:23.402Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 126
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "requested": "0.15.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:23.677Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.15.1",
+   "publishedAt": "2026-10-28T04:43:08.034Z",
+   "staticRules": [
+    "network_call",
+    "secret_paths",
+    "pipe_to_shell",
+    "child_process",
+    "detached_spawn"
+   ],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 159
+  },
+  {
+   "ecosystem": "npm",
+   "name": "b20miner",
+   "requested": "0.2.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:23.771Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "0.2.1",
+   "publishedAt": "2026-09-25T22:53:59.717Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 112
+  },
+  {
+   "ecosystem": "npm",
+   "name": "b20miner",
+   "requested": "0.1.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:23.773Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "0.1.0",
+   "publishedAt": "2026-09-24T01:04:50.770Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 605
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "requested": "0.9.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:23.836Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.9.1",
+   "publishedAt": "2026-09-17T08:52:07.436Z",
+   "staticRules": [
+    "network_call",
+    "child_process",
+    "detached_spawn"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 579
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "requested": "0.9.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:23.883Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.9.0",
+   "publishedAt": "2026-09-17T05:57:56.334Z",
+   "staticRules": [
+    "network_call",
+    "child_process",
+    "detached_spawn"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 740
+  },
+  {
+   "ecosystem": "npm",
+   "name": "numbors",
+   "requested": "1.6.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:23.890Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.6.0",
+   "publishedAt": "2026-10-19T10:33:14.730Z",
+   "staticRules": [
+    "obfuscator_names"
+   ],
+   "triageScore": 3,
+   "judged": false,
+   "ms": 684
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-vm-tester",
+   "requested": "0.1.6",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:23.899Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.1.6",
+   "publishedAt": "2026-10-27T11:33:31.337Z",
+   "staticRules": [
+    "network_call",
+    "child_process",
+    "detached_spawn"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 684
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "requested": "1.11.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:23.900Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.11.0",
+   "publishedAt": "2026-10-13T20:40:07.136Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn",
+    "child_process",
+    "dynamic_eval",
+    "secret_paths",
+    "host_fingerprint",
+    "exfil_service",
+    "env_dump",
+    "py_network",
+    "py_subprocess"
+   ],
+   "triageScore": 8,
+   "judged": false,
+   "ms": 1474
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animatecss-tailwind-presets",
+   "requested": "1.0.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:24.371Z",
+   "signals": [
+    "loads @jasperquinn/postcss-motion-helpers, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "pass",
+   "version": "1.0.0",
+   "publishedAt": "2026-09-29T21:37:03.130Z",
+   "staticRules": [],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 214
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "requested": "0.13.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:24.378Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.13.0",
+   "publishedAt": "2026-10-07T13:52:54.257Z",
+   "staticRules": [
+    "network_call",
+    "secret_paths",
+    "child_process",
+    "detached_spawn"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 1049
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "requested": "1.3.0-rc.2",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:24.415Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.3.0-rc.2",
+   "publishedAt": "2026-09-17T07:20:00.747Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn",
+    "child_process",
+    "env_dump",
+    "host_fingerprint",
+    "secret_paths",
+    "exfil_service"
+   ],
+   "triageScore": 8,
+   "judged": false,
+   "ms": 1405
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "requested": "1.6.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:24.418Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.6.0",
+   "publishedAt": "2026-09-27T16:43:08.450Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn",
+    "child_process",
+    "env_dump",
+    "host_fingerprint",
+    "secret_paths",
+    "exfil_service",
+    "dynamic_eval",
+    "py_subprocess"
+   ],
+   "triageScore": 8,
+   "judged": false,
+   "ms": 1849
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "requested": "1.9.2",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:24.574Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.9.2",
+   "publishedAt": "2026-10-07T12:02:12.333Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn",
+    "child_process",
+    "secret_paths",
+    "env_dump",
+    "host_fingerprint",
+    "exfil_service",
+    "py_network",
+    "py_subprocess",
+    "dynamic_eval"
+   ],
+   "triageScore": 8,
+   "judged": false,
+   "ms": 2298
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "requested": "0.12.3",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:24.583Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.12.3",
+   "publishedAt": "2026-09-29T16:18:56.354Z",
+   "staticRules": [
+    "network_call",
+    "secret_paths",
+    "child_process",
+    "detached_spawn"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 934
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "requested": "1.5.0-rc.3",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:24.585Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.5.0-rc.3",
+   "publishedAt": "2026-09-24T16:41:39.260Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn",
+    "child_process",
+    "env_dump",
+    "host_fingerprint",
+    "secret_paths",
+    "exfil_service",
+    "dynamic_eval",
+    "py_subprocess"
+   ],
+   "triageScore": 8,
+   "judged": false,
+   "ms": 2963
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "requested": "0.11.1-probe.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:24.623Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "0.11.1-probe.0",
+   "publishedAt": "2026-09-21T07:07:33.853Z",
+   "staticRules": [],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 2292
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "requested": "1.7.0-rc.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:25.374Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.7.0-rc.1",
+   "publishedAt": "2026-10-01T12:08:05.241Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn",
+    "child_process",
+    "secret_paths",
+    "env_dump",
+    "host_fingerprint",
+    "exfil_service",
+    "py_network",
+    "py_subprocess",
+    "dynamic_eval"
+   ],
+   "triageScore": 8,
+   "judged": false,
+   "ms": 4107
+  },
+  {
+   "ecosystem": "npm",
+   "name": "overarch-windows-x64-yr",
+   "requested": "0.8.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:25.427Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.8.0",
+   "publishedAt": "2026-09-26T09:56:30.563Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 98
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-volcengine-provider",
+   "requested": "0.2.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:25.517Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.2.1",
+   "publishedAt": "2026-10-26T14:45:52.012Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 1417
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "requested": "1.9.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:25.525Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.9.0",
+   "publishedAt": "2026-10-07T06:47:30.182Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn",
+    "child_process",
+    "secret_paths",
+    "env_dump",
+    "host_fingerprint",
+    "exfil_service",
+    "py_network",
+    "py_subprocess",
+    "dynamic_eval"
+   ],
+   "triageScore": 8,
+   "judged": false,
+   "ms": 2651
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-vm-tester",
+   "requested": "0.1.7",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:25.820Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.1.7",
+   "publishedAt": "2026-10-27T13:28:02.818Z",
+   "staticRules": [
+    "network_call",
+    "child_process",
+    "detached_spawn"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 1174
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "requested": "0.8.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:26.267Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.8.0",
+   "publishedAt": "2026-09-15T12:40:52.426Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 714
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "requested": "1.10.0-rc.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:26.872Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.10.0-rc.1",
+   "publishedAt": "2026-10-08T11:57:51.601Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn",
+    "child_process",
+    "secret_paths",
+    "env_dump",
+    "host_fingerprint",
+    "exfil_service",
+    "py_network",
+    "py_subprocess",
+    "dynamic_eval"
+   ],
+   "triageScore": 8,
+   "judged": false,
+   "ms": 2602
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-volcengine-provider",
+   "requested": "0.2.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:26.915Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.2.0",
+   "publishedAt": "2026-10-26T13:25:27.289Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 1865
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "requested": "0.7.8",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:26.934Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.7.8",
+   "publishedAt": "2026-09-15T11:43:02.953Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 1880
+  },
+  {
+   "ecosystem": "npm",
+   "name": "signalledger-diagnostics",
+   "requested": "2.0.6",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:26.981Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.0.6",
+   "publishedAt": "2026-09-28T09:54:54.271Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 1782
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-volcengine-provider",
+   "requested": "0.2.7",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:26.994Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.2.7",
+   "publishedAt": "2026-10-27T11:50:35.596Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 2513
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "requested": "1.7.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:27.548Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.7.0",
+   "publishedAt": "2026-10-01T12:48:27.325Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn",
+    "child_process",
+    "secret_paths",
+    "env_dump",
+    "host_fingerprint",
+    "exfil_service",
+    "py_network",
+    "py_subprocess",
+    "dynamic_eval"
+   ],
+   "triageScore": 8,
+   "judged": false,
+   "ms": 2526
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "requested": "1.3.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:28.176Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.3.0",
+   "publishedAt": "2026-09-17T08:01:35.167Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn",
+    "child_process",
+    "env_dump",
+    "host_fingerprint",
+    "secret_paths",
+    "exfil_service"
+   ],
+   "triageScore": 8,
+   "judged": false,
+   "ms": 2800
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "requested": "1.6.0-rc.3",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:28.763Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.6.0-rc.3",
+   "publishedAt": "2026-09-27T16:09:22.649Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn",
+    "child_process",
+    "env_dump",
+    "host_fingerprint",
+    "secret_paths",
+    "exfil_service",
+    "dynamic_eval",
+    "py_subprocess"
+   ],
+   "triageScore": 8,
+   "judged": false,
+   "ms": 1915
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "requested": "0.14.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:28.780Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.14.1",
+   "publishedAt": "2026-10-23T03:44:19.132Z",
+   "staticRules": [
+    "network_call",
+    "secret_paths",
+    "child_process",
+    "detached_spawn"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 1405
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "requested": "1.8.0-rc.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:28.814Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.8.0-rc.1",
+   "publishedAt": "2026-10-05T07:09:24.472Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn",
+    "child_process",
+    "secret_paths",
+    "env_dump",
+    "host_fingerprint",
+    "exfil_service",
+    "py_network",
+    "py_subprocess",
+    "dynamic_eval"
+   ],
+   "triageScore": 8,
+   "judged": false,
+   "ms": 2773
+  },
+  {
+   "ecosystem": "npm",
+   "name": "b20miner",
+   "requested": "0.2.3",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:29.474Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "0.2.3",
+   "publishedAt": "2026-09-28T12:43:31.170Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 647
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "requested": "0.8.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:29.481Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.8.1",
+   "publishedAt": "2026-09-15T12:48:22.956Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 737
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animatecss-tailwind-helper",
+   "requested": "2.0.6",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:29.507Z",
+   "signals": [
+    "loads @jasperquinn/postcss-motion-helpers, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "pass",
+   "version": "2.0.6",
+   "publishedAt": "2026-09-28T10:39:37.952Z",
+   "staticRules": [],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 2113
+  },
+  {
+   "ecosystem": "npm",
+   "name": "virgil-cli",
+   "requested": "0.1.4",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:30.074Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "0.1.4",
+   "publishedAt": "2026-10-02T02:59:42.261Z",
+   "staticRules": [
+    "network_call",
+    "child_process",
+    "detached_spawn",
+    "pipe_to_shell"
+   ],
+   "triageScore": 5,
+   "judged": false,
+   "ms": 154
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "requested": "0.11.2-probe-a",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:30.121Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "0.11.2-probe-a",
+   "publishedAt": "2026-09-21T07:17:51.419Z",
+   "staticRules": [],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 1512
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "requested": "0.12.2",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:30.185Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.12.2",
+   "publishedAt": "2026-09-29T15:51:44.462Z",
+   "staticRules": [
+    "network_call",
+    "secret_paths",
+    "child_process",
+    "detached_spawn"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 1545
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "requested": "1.5.0-rc.2",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:30.218Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.5.0-rc.2",
+   "publishedAt": "2026-09-24T15:46:44.661Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn",
+    "child_process",
+    "env_dump",
+    "host_fingerprint",
+    "secret_paths",
+    "exfil_service",
+    "dynamic_eval",
+    "py_subprocess"
+   ],
+   "triageScore": 8,
+   "judged": false,
+   "ms": 2321
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "requested": "0.12.5",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:30.228Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.12.5",
+   "publishedAt": "2026-09-30T05:51:09.519Z",
+   "staticRules": [
+    "network_call",
+    "secret_paths",
+    "child_process",
+    "detached_spawn"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 2422
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "requested": "1.5.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:30.678Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.5.0",
+   "publishedAt": "2026-09-24T17:33:28.753Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn",
+    "child_process",
+    "env_dump",
+    "host_fingerprint",
+    "secret_paths",
+    "exfil_service",
+    "dynamic_eval",
+    "py_subprocess"
+   ],
+   "triageScore": 8,
+   "judged": false,
+   "ms": 1465
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "requested": "0.9.2",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:30.976Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.9.2",
+   "publishedAt": "2026-09-17T08:56:53.007Z",
+   "staticRules": [
+    "network_call",
+    "child_process",
+    "detached_spawn"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 702
+  },
+  {
+   "ecosystem": "npm",
+   "name": "b20miner",
+   "requested": "0.2.2",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:31.587Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "0.2.2",
+   "publishedAt": "2026-09-27T17:12:47.510Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 152
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "requested": "1.8.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:31.620Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.8.0",
+   "publishedAt": "2026-10-05T07:31:38.888Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn",
+    "child_process",
+    "secret_paths",
+    "env_dump",
+    "host_fingerprint",
+    "exfil_service",
+    "py_network",
+    "py_subprocess",
+    "dynamic_eval"
+   ],
+   "triageScore": 8,
+   "judged": false,
+   "ms": 2513
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "requested": "1.9.0-rc.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:31.633Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.9.0-rc.1",
+   "publishedAt": "2026-10-07T04:33:06.471Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn",
+    "child_process",
+    "secret_paths",
+    "env_dump",
+    "host_fingerprint",
+    "exfil_service",
+    "py_network",
+    "py_subprocess",
+    "dynamic_eval"
+   ],
+   "triageScore": 8,
+   "judged": false,
+   "ms": 1886
+  },
+  {
+   "ecosystem": "npm",
+   "name": "agentenact",
+   "requested": "0.1.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:31.678Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "0.1.0",
+   "publishedAt": "2026-10-27T17:51:43.700Z",
+   "staticRules": [
+    "network_call",
+    "secret_paths"
+   ],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 922
+  },
+  {
+   "ecosystem": "npm",
+   "name": "noxleyss",
+   "requested": "1.1.11",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:31.730Z",
+   "signals": [
+    "install hook: preinstall"
+   ],
+   "decision": "pass",
+   "version": "1.1.11",
+   "publishedAt": "2026-09-19T14:14:10.770Z",
+   "staticRules": [
+    "child_process",
+    "dynamic_eval",
+    "network_call"
+   ],
+   "triageScore": 7,
+   "judged": false,
+   "ms": 2546
+  },
+  {
+   "ecosystem": "npm",
+   "name": "sc-geeksquad-core",
+   "requested": "99.9.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:31.739Z",
+   "signals": [
+    "no repository link",
+    "update adds ltidisafe, which is not on the registry"
+   ],
+   "decision": "pass",
+   "version": "99.9.1",
+   "publishedAt": "2026-10-19T05:24:25.531Z",
+   "staticRules": [],
+   "triageScore": 5,
+   "judged": false,
+   "ms": 2407
+  },
+  {
+   "ecosystem": "npm",
+   "name": "noxleyss",
+   "requested": "2.0.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:32.143Z",
+   "signals": [
+    "install hook: preinstall"
+   ],
+   "decision": "pass",
+   "version": "2.0.0",
+   "publishedAt": "2026-10-11T22:16:41.602Z",
+   "staticRules": [
+    "child_process",
+    "dynamic_eval",
+    "network_call"
+   ],
+   "triageScore": 7,
+   "judged": false,
+   "ms": 2137
+  },
+  {
+   "ecosystem": "npm",
+   "name": "rs-lookout-sandbox-poc",
+   "requested": "1.0.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:32.539Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "1.0.1",
+   "publishedAt": "2026-10-16T15:41:45.093Z",
+   "staticRules": [
+    "host_fingerprint",
+    "network_call",
+    "exfil_service"
+   ],
+   "triageScore": 5,
+   "judged": false,
+   "ms": 115
+  },
+  {
+   "ecosystem": "npm",
+   "name": "sc-font-icons",
+   "requested": "99.9.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:32.600Z",
+   "signals": [
+    "no repository link",
+    "update adds ltidisafe, which is not on the registry"
+   ],
+   "decision": "pass",
+   "version": "99.9.1",
+   "publishedAt": "2026-10-19T05:18:41.996Z",
+   "staticRules": [],
+   "triageScore": 5,
+   "judged": false,
+   "ms": 1632
+  },
+  {
+   "ecosystem": "npm",
+   "name": "fanarena-common",
+   "requested": "99.9.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:32.650Z",
+   "signals": [
+    "no repository link",
+    "update adds ltidisafe, which is not on the registry"
+   ],
+   "decision": "pass",
+   "version": "99.9.1",
+   "publishedAt": "2026-10-20T03:20:54.561Z",
+   "staticRules": [],
+   "triageScore": 5,
+   "judged": false,
+   "ms": 1610
+  },
+  {
+   "ecosystem": "npm",
+   "name": "sc-wizard",
+   "requested": "99.9.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:32.654Z",
+   "signals": [
+    "no repository link",
+    "update adds ltidisafe, which is not on the registry"
+   ],
+   "decision": "pass",
+   "version": "99.9.1",
+   "publishedAt": "2026-10-20T03:25:58.080Z",
+   "staticRules": [],
+   "triageScore": 5,
+   "judged": false,
+   "ms": 1648
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@pcb-dp/qa-commons",
+   "requested": "1.0.10",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:33.519Z",
+   "signals": [
+    "install hook: postinstall",
+    "no repository link",
+    "archive could not be read: HTTP 404 for https://registry.npmjs.org/@pcb-dp/qa-commons/-/qa-commons-1.0.10.tgz"
+   ],
+   "decision": "warn",
+   "version": "1.0.10",
+   "publishedAt": "2026-10-29T23:24:55.768Z",
+   "ms": 876
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@pcb-dp/qa-commons",
+   "requested": "1.0.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:34.133Z",
+   "signals": [
+    "install hook: postinstall",
+    "no repository link",
+    "archive could not be read: HTTP 404 for https://registry.npmjs.org/@pcb-dp/qa-commons/-/qa-commons-1.0.0.tgz"
+   ],
+   "decision": "warn",
+   "version": "1.0.0",
+   "publishedAt": "2026-10-29T15:31:13.527Z",
+   "ms": 532
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-volcengine-provider",
+   "requested": "0.2.9",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:34.146Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.2.9",
+   "publishedAt": "2026-10-31T21:03:39.442Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 112
+  },
+  {
+   "ecosystem": "npm",
+   "name": "hs-framework",
+   "requested": "999.9.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:34.232Z",
+   "signals": [
+    "no repository link",
+    "very high version number (dependency-confusion pattern)",
+    "update adds ltidisafe, which is not on the registry"
+   ],
+   "decision": "pass",
+   "version": "999.9.1",
+   "publishedAt": "2026-10-28T17:17:49.406Z",
+   "staticRules": [],
+   "triageScore": 7,
+   "judged": false,
+   "ms": 160
+  },
+  {
+   "ecosystem": "npm",
+   "name": "hs-framework",
+   "requested": "999.9.2",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:34.258Z",
+   "signals": [
+    "no repository link",
+    "very high version number (dependency-confusion pattern)"
+   ],
+   "decision": "pass",
+   "version": "999.9.2",
+   "publishedAt": "2026-10-28T17:47:45.917Z",
+   "staticRules": [],
+   "triageScore": 3,
+   "judged": false,
+   "ms": 70
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@bil-rgb/baileys",
+   "requested": "1.0.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:34.260Z",
+   "signals": [
+    "install hook: preinstall"
+   ],
+   "decision": "pass",
+   "version": "1.0.1",
+   "publishedAt": "2026-10-29T04:28:44.611Z",
+   "staticRules": [
+    "secret_paths",
+    "network_call",
+    "hardcoded_channel",
+    "child_process"
+   ],
+   "triageScore": 9,
+   "judged": false,
+   "ms": 639
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@bil-rgb/baileys",
+   "requested": "1.0.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:34.276Z",
+   "signals": [
+    "install hook: preinstall"
+   ],
+   "decision": "pass",
+   "version": "1.0.0",
+   "publishedAt": "2026-10-29T04:22:52.641Z",
+   "staticRules": [
+    "secret_paths",
+    "network_call",
+    "hardcoded_channel",
+    "child_process"
+   ],
+   "triageScore": 9,
+   "judged": false,
+   "ms": 781
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@corexium/xbails",
+   "requested": "0.0.7",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:34.280Z",
+   "signals": [
+    "install hook: preinstall",
+    "loads @bellaxchuu/libsignal-node, which nobody can read on the public registry (package.json:1)",
+    "loads @xayz/baileys, which nobody can read on the public registry (lib/Utils/optimizer.js:89)"
+   ],
+   "decision": "warn",
+   "version": "0.0.7",
+   "publishedAt": "2026-10-09T14:42:03.259Z",
+   "staticRules": [
+    "exfil_service",
+    "network_call",
+    "secret_paths",
+    "hardcoded_channel",
+    "child_process"
+   ],
+   "triageScore": 21,
+   "judged": false,
+   "ms": 990
+  },
+  {
+   "ecosystem": "npm",
+   "name": "paidwithtab",
+   "requested": "0.4.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:34.302Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.4.0",
+   "publishedAt": "2026-10-11T13:08:06.954Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 697
+  },
+  {
+   "ecosystem": "npm",
+   "name": "paidwithtab",
+   "requested": "0.4.2",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:34.328Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.4.2",
+   "publishedAt": "2026-10-12T13:39:06.720Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 623
+  },
+  {
+   "ecosystem": "npm",
+   "name": "paidwithtab",
+   "requested": "2.3.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:34.392Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.3.1",
+   "publishedAt": "2026-10-23T09:10:00.510Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "detached_spawn",
+    "secret_paths"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 596
+  },
+  {
+   "ecosystem": "npm",
+   "name": "paidwithtab",
+   "requested": "0.4.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:34.395Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.4.1",
+   "publishedAt": "2026-10-11T16:36:43.479Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 571
+  },
+  {
+   "ecosystem": "npm",
+   "name": "paidwithtab",
+   "requested": "2.2.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:34.665Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.2.0",
+   "publishedAt": "2026-10-21T05:16:13.858Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "detached_spawn",
+    "secret_paths"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 354
+  },
+  {
+   "ecosystem": "npm",
+   "name": "paidwithtab",
+   "requested": "2.3.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:34.899Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.3.0",
+   "publishedAt": "2026-10-23T08:42:45.745Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "detached_spawn",
+    "secret_paths"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 142
+  },
+  {
+   "ecosystem": "npm",
+   "name": "paidwithtab",
+   "requested": "2.4.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:34.951Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.0",
+   "publishedAt": "2026-10-23T14:02:55.731Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "detached_spawn",
+    "secret_paths"
+   ],
+   "triageScore": 6,
+   "judged": false,
+   "ms": 189
+  },
+  {
+   "ecosystem": "npm",
+   "name": "paidwithtab",
+   "requested": "2.3.2",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:34.966Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.3.2",
+   "publishedAt": "2026-10-23T13:12:49.094Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "detached_spawn",
+    "secret_paths"
+   ],
+   "triageScore": 6,
+   "judged": false,
+   "ms": 148
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-moss-console",
+   "requested": "1.1.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:34.988Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "1.1.0",
+   "publishedAt": "2026-11-02T04:01:14.230Z",
+   "staticRules": [
+    "network_call",
+    "child_process",
+    "detached_spawn"
+   ],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 239
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-moss-console",
+   "requested": "1.2.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:34.999Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "1.2.1",
+   "publishedAt": "2026-11-02T14:18:17.574Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "detached_spawn"
+   ],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 211
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-moss-console",
+   "requested": "1.0.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:35.019Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "1.0.1",
+   "publishedAt": "2026-11-01T11:44:15.765Z",
+   "staticRules": [
+    "network_call",
+    "child_process"
+   ],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 217
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-moss-console",
+   "requested": "1.0.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:35.041Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "1.0.0",
+   "publishedAt": "2026-11-01T11:24:14.753Z",
+   "staticRules": [
+    "network_call",
+    "child_process"
+   ],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 177
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-moss-console",
+   "requested": "1.2.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:35.057Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "1.2.0",
+   "publishedAt": "2026-11-02T14:18:42.974Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "detached_spawn"
+   ],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 187
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-moss-console",
+   "requested": "3.0.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:35.114Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "3.0.0",
+   "publishedAt": "2026-11-02T15:56:28.738Z",
+   "staticRules": [],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 123
+  },
+  {
+   "ecosystem": "npm",
+   "name": "vibes-plug",
+   "requested": "3.9.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:35.140Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "3.9.0",
+   "publishedAt": "2026-09-28T19:48:19.286Z",
+   "staticRules": [
+    "host_fingerprint",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 257
+  },
+  {
+   "ecosystem": "npm",
+   "name": "vibes-plug",
+   "requested": "4.2.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:35.210Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "4.2.0",
+   "publishedAt": "2026-10-06T12:17:08.632Z",
+   "staticRules": [
+    "host_fingerprint",
+    "network_call",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 257
+  },
+  {
+   "ecosystem": "npm",
+   "name": "vibes-plug",
+   "requested": "4.2.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:35.218Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "4.2.1",
+   "publishedAt": "2026-10-06T12:22:18.313Z",
+   "staticRules": [
+    "host_fingerprint",
+    "network_call",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 214
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "requested": "1.1.6",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:35.227Z",
+   "signals": [
+    "loads @bazist/autopilot, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/contracts, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/doc-intake, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/login-crypto, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/base-learning, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/connector-vault, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "warn",
+   "version": "1.1.6",
+   "publishedAt": "2026-11-01T21:25:01.254Z",
+   "staticRules": [
+    "detached_spawn",
+    "child_process",
+    "host_fingerprint",
+    "network_call"
+   ],
+   "triageScore": 24,
+   "judged": false,
+   "ms": 817
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "requested": "1.1.14",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:35.236Z",
+   "signals": [
+    "no repository link",
+    "loads @bazist/autopilot, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/doc-intake, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/login-crypto, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/base-learning, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/connector-vault, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "warn",
+   "version": "1.1.14",
+   "publishedAt": "2026-11-02T21:49:39.797Z",
+   "staticRules": [
+    "detached_spawn",
+    "child_process",
+    "host_fingerprint",
+    "network_call"
+   ],
+   "triageScore": 21,
+   "judged": false,
+   "ms": 774
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "requested": "1.1.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:35.237Z",
+   "signals": [
+    "loads @bazist/autopilot, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/contracts, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/doc-intake, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/login-crypto, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/base-learning, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/connector-vault, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "warn",
+   "version": "1.1.0",
+   "publishedAt": "2026-11-01T13:20:10.360Z",
+   "staticRules": [
+    "detached_spawn",
+    "child_process",
+    "host_fingerprint",
+    "network_call"
+   ],
+   "triageScore": 24,
+   "judged": false,
+   "ms": 827
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "requested": "1.0.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:35.244Z",
+   "signals": [
+    "loads @bazist/autopilot, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/contracts, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/doc-intake, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/login-crypto, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/base-learning, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/connector-vault, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "warn",
+   "version": "1.0.1",
+   "publishedAt": "2026-11-01T10:05:59.764Z",
+   "staticRules": [
+    "detached_spawn",
+    "network_call",
+    "host_fingerprint",
+    "child_process"
+   ],
+   "triageScore": 24,
+   "judged": false,
+   "ms": 828
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "requested": "1.1.12",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:35.270Z",
+   "signals": [
+    "no repository link",
+    "loads @bazist/autopilot, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/contracts, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/doc-intake, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/login-crypto, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/base-learning, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/connector-vault, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "warn",
+   "version": "1.1.12",
+   "publishedAt": "2026-11-02T14:53:49.355Z",
+   "staticRules": [
+    "detached_spawn",
+    "child_process",
+    "host_fingerprint",
+    "network_call"
+   ],
+   "triageScore": 25,
+   "judged": false,
+   "ms": 762
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "requested": "1.0.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:35.397Z",
+   "signals": [
+    "loads @bazist/autopilot, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/contracts, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/doc-intake, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/login-crypto, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/base-learning, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/connector-vault, which nobody can read on the public registry (package.json:1)",
+    "update adds @bazist/autopilot, which is not on the registry",
+    "update adds @bazist/contracts, which is not on the registry",
+    "update adds @bazist/doc-intake, which is not on the registry",
+    "update adds @bazist/login-crypto, which is not on the registry",
+    "update adds @bazist/base-learning, which is not on the registry",
+    "update adds @bazist/connector-vault, which is not on the registry"
+   ],
+   "decision": "warn",
+   "version": "1.0.0",
+   "publishedAt": "2026-11-01T07:56:33.749Z",
+   "staticRules": [
+    "detached_spawn",
+    "network_call",
+    "host_fingerprint",
+    "child_process"
+   ],
+   "triageScore": 48,
+   "judged": false,
+   "ms": 1270
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "requested": "1.1.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:35.432Z",
+   "signals": [
+    "loads @bazist/autopilot, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/contracts, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/doc-intake, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/login-crypto, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/base-learning, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/connector-vault, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "warn",
+   "version": "1.1.1",
+   "publishedAt": "2026-11-01T13:42:11.921Z",
+   "staticRules": [
+    "detached_spawn",
+    "child_process",
+    "host_fingerprint",
+    "network_call"
+   ],
+   "triageScore": 24,
+   "judged": false,
+   "ms": 623
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "requested": "1.1.9",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:35.467Z",
+   "signals": [
+    "loads @bazist/autopilot, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/contracts, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/doc-intake, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/login-crypto, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/base-learning, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/connector-vault, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "warn",
+   "version": "1.1.9",
+   "publishedAt": "2026-11-02T10:55:44.442Z",
+   "staticRules": [
+    "detached_spawn",
+    "child_process",
+    "host_fingerprint",
+    "network_call"
+   ],
+   "triageScore": 24,
+   "judged": false,
+   "ms": 616
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "requested": "1.1.13",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:36.010Z",
+   "signals": [
+    "no repository link",
+    "loads @bazist/autopilot, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/contracts, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/doc-intake, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/login-crypto, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/base-learning, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/connector-vault, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "warn",
+   "version": "1.1.13",
+   "publishedAt": "2026-11-02T16:36:25.823Z",
+   "staticRules": [
+    "detached_spawn",
+    "child_process",
+    "host_fingerprint",
+    "network_call"
+   ],
+   "triageScore": 25,
+   "judged": false,
+   "ms": 494
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "requested": "1.1.5",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:36.032Z",
+   "signals": [
+    "loads @bazist/autopilot, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/contracts, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/doc-intake, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/login-crypto, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/base-learning, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/connector-vault, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "warn",
+   "version": "1.1.5",
+   "publishedAt": "2026-11-01T19:22:47.874Z",
+   "staticRules": [
+    "detached_spawn",
+    "child_process",
+    "host_fingerprint",
+    "network_call"
+   ],
+   "triageScore": 24,
+   "judged": false,
+   "ms": 482
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "requested": "1.0.2",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:36.044Z",
+   "signals": [
+    "loads @bazist/autopilot, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/contracts, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/doc-intake, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/login-crypto, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/base-learning, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/connector-vault, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "warn",
+   "version": "1.0.2",
+   "publishedAt": "2026-11-01T11:19:31.948Z",
+   "staticRules": [
+    "detached_spawn",
+    "network_call",
+    "host_fingerprint",
+    "child_process"
+   ],
+   "triageScore": 24,
+   "judged": false,
+   "ms": 490
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "requested": "1.1.8",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:36.055Z",
+   "signals": [
+    "loads @bazist/autopilot, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/contracts, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/doc-intake, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/login-crypto, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/base-learning, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/connector-vault, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "warn",
+   "version": "1.1.8",
+   "publishedAt": "2026-11-02T08:28:34.868Z",
+   "staticRules": [
+    "detached_spawn",
+    "child_process",
+    "host_fingerprint",
+    "network_call"
+   ],
+   "triageScore": 24,
+   "judged": false,
+   "ms": 421
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "requested": "1.1.7",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:36.064Z",
+   "signals": [
+    "loads @bazist/autopilot, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/contracts, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/doc-intake, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/login-crypto, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/base-learning, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/connector-vault, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "warn",
+   "version": "1.1.7",
+   "publishedAt": "2026-11-02T07:34:02.241Z",
+   "staticRules": [
+    "detached_spawn",
+    "child_process",
+    "host_fingerprint",
+    "network_call"
+   ],
+   "triageScore": 24,
+   "judged": false,
+   "ms": 462
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "requested": "1.1.3",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:36.072Z",
+   "signals": [
+    "loads @bazist/autopilot, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/contracts, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/doc-intake, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/login-crypto, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/base-learning, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/connector-vault, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "warn",
+   "version": "1.1.3",
+   "publishedAt": "2026-11-01T16:23:00.522Z",
+   "staticRules": [
+    "detached_spawn",
+    "child_process",
+    "host_fingerprint",
+    "network_call"
+   ],
+   "triageScore": 24,
+   "judged": false,
+   "ms": 539
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "requested": "1.1.17",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:36.083Z",
+   "signals": [
+    "no repository link",
+    "loads @bazist/autopilot, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/doc-intake, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/login-crypto, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/base-learning, which nobody can read on the public registry (package.json:1)",
+    "loads @bazist/connector-vault, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "warn",
+   "version": "1.1.17",
+   "publishedAt": "2026-11-03T10:43:27.196Z",
+   "staticRules": [
+    "detached_spawn",
+    "child_process",
+    "host_fingerprint",
+    "network_call"
+   ],
+   "triageScore": 21,
+   "judged": false,
+   "ms": 578
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.129",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:36.476Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.129",
+   "publishedAt": "2026-10-02T06:53:53.939Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 280
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.190",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:36.504Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.190",
+   "publishedAt": "2026-11-03T03:00:42.871Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 201
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.185",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:36.514Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.185",
+   "publishedAt": "2026-11-03T02:41:08.687Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 218
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.143",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:36.526Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.143",
+   "publishedAt": "2026-10-10T09:49:53.429Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 256
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.175",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:36.534Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.175",
+   "publishedAt": "2026-10-12T17:54:19.534Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 422
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.110",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:36.611Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.110",
+   "publishedAt": "2026-09-29T17:19:24.950Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 263
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.149",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:36.661Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.149",
+   "publishedAt": "2026-10-11T12:26:55.579Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 271
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.168",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:36.667Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.168",
+   "publishedAt": "2026-10-11T17:07:02.415Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 314
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.198",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:36.705Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.198",
+   "publishedAt": "2026-11-03T10:15:56.391Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 204
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.98",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:36.732Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.98",
+   "publishedAt": "2026-09-27T17:54:42.133Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 289
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.101",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:36.756Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.101",
+   "publishedAt": "2026-09-29T13:12:39.454Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 246
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.161",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:36.782Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.161",
+   "publishedAt": "2026-10-11T13:43:56.214Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 334
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.191",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:36.874Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.191",
+   "publishedAt": "2026-11-03T03:12:11.909Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 303
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.140",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:36.909Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.140",
+   "publishedAt": "2026-10-10T09:31:22.526Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 240
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.142",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:36.932Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.142",
+   "publishedAt": "2026-10-10T09:42:37.197Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 266
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.173",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:36.956Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.173",
+   "publishedAt": "2026-10-12T17:42:13.157Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 403
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.96",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:36.981Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.96",
+   "publishedAt": "2026-09-27T17:35:03.602Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 238
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.123",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.002Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.123",
+   "publishedAt": "2026-09-29T19:04:16.742Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 252
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.116",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.021Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.116",
+   "publishedAt": "2026-09-29T17:56:28.180Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 257
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.181",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.116Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.181",
+   "publishedAt": "2026-11-03T02:22:08.613Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 288
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.117",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.149Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.117",
+   "publishedAt": "2026-09-29T18:09:23.928Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 277
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.133",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.177Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.133",
+   "publishedAt": "2026-10-02T13:18:16.332Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 277
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.108",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.198Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.108",
+   "publishedAt": "2026-09-29T15:03:15.018Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 180
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.138",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.219Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.138",
+   "publishedAt": "2026-10-04T11:43:30.798Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 258
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.147",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.254Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.147",
+   "publishedAt": "2026-10-10T11:11:00.101Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 338
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.97",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.278Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.97",
+   "publishedAt": "2026-09-27T17:50:15.620Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 275
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.112",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.359Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.112",
+   "publishedAt": "2026-09-29T17:37:11.173Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 258
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.195",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.378Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.195",
+   "publishedAt": "2026-11-03T09:54:43.525Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 269
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.115",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.404Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.115",
+   "publishedAt": "2026-09-29T17:50:06.914Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 294
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.136",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.426Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.136",
+   "publishedAt": "2026-10-04T11:35:34.993Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 245
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.170",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.454Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.170",
+   "publishedAt": "2026-10-12T17:20:42.500Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 337
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.128",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.477Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.128",
+   "publishedAt": "2026-10-02T06:37:33.934Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 340
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.137",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.553Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.137",
+   "publishedAt": "2026-10-04T11:40:12.139Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 303
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.194",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.592Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.194",
+   "publishedAt": "2026-11-03T09:46:07.774Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 309
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.182",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.617Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.182",
+   "publishedAt": "2026-11-03T02:29:11.010Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 262
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.93",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.647Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.93",
+   "publishedAt": "2026-09-27T17:08:36.644Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 295
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.119",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.671Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.119",
+   "publishedAt": "2026-09-29T18:18:43.521Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 251
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.130",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.698Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.130",
+   "publishedAt": "2026-10-02T07:12:32.780Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 319
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.158",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.791Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.158",
+   "publishedAt": "2026-10-11T13:19:58.793Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 280
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.157",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.817Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.157",
+   "publishedAt": "2026-10-11T13:12:08.275Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 230
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.132",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.856Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.132",
+   "publishedAt": "2026-10-02T12:59:26.607Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 402
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.105",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.879Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.105",
+   "publishedAt": "2026-09-29T14:22:39.595Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 330
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.114",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.901Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.114",
+   "publishedAt": "2026-09-29T17:45:57.085Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 286
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.188",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.922Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.188",
+   "publishedAt": "2026-11-03T02:52:11.013Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 182
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.145",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:37.942Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.145",
+   "publishedAt": "2026-10-10T10:17:24.952Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 293
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.111",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.017Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.111",
+   "publishedAt": "2026-09-29T17:26:24.682Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 263
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.95",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.047Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.95",
+   "publishedAt": "2026-09-27T17:29:17.509Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 256
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.144",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.071Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.144",
+   "publishedAt": "2026-10-10T10:05:33.419Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 318
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.187",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.104Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.187",
+   "publishedAt": "2026-11-03T02:46:08.963Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 317
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.122",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.187Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.122",
+   "publishedAt": "2026-09-29T18:58:55.414Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 289
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.127",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.209Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.127",
+   "publishedAt": "2026-10-02T05:24:42.322Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 244
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.151",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.235Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.151",
+   "publishedAt": "2026-10-11T12:42:42.078Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 319
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.166",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.258Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.166",
+   "publishedAt": "2026-10-11T15:45:41.606Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 269
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.171",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.280Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.171",
+   "publishedAt": "2026-10-12T17:30:48.108Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 220
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.124",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.303Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.124",
+   "publishedAt": "2026-10-01T15:50:25.846Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 341
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.109",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.389Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.109",
+   "publishedAt": "2026-09-29T16:39:23.199Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 307
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.125",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.421Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.125",
+   "publishedAt": "2026-10-01T15:52:04.696Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 250
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.148",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.453Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.148",
+   "publishedAt": "2026-10-11T12:23:26.298Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 290
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.179",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.476Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.179",
+   "publishedAt": "2026-10-18T08:51:38.962Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 328
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.107",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.500Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.107",
+   "publishedAt": "2026-09-29T14:55:26.679Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 218
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.159",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.527Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.159",
+   "publishedAt": "2026-10-11T13:24:48.903Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 250
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.160",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.554Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.160",
+   "publishedAt": "2026-10-11T13:38:20.867Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 346
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.153",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.644Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.153",
+   "publishedAt": "2026-10-11T12:57:27.664Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 292
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.139",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.671Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.139",
+   "publishedAt": "2026-10-04T11:55:04.802Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 287
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.94",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.696Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.94",
+   "publishedAt": "2026-09-27T17:20:28.876Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 302
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.100",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.718Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.100",
+   "publishedAt": "2026-09-28T05:16:03.848Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 259
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.156",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.743Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.156",
+   "publishedAt": "2026-10-11T13:08:27.461Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 283
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.121",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.777Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.121",
+   "publishedAt": "2026-09-29T18:41:39.767Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 272
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.164",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.804Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.164",
+   "publishedAt": "2026-10-11T14:49:21.507Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 270
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.169",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.900Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.169",
+   "publishedAt": "2026-10-12T17:15:16.655Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 266
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.193",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.936Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.193",
+   "publishedAt": "2026-11-03T09:36:56.048Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 332
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.99",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.958Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.99",
+   "publishedAt": "2026-09-27T17:58:05.897Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 254
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.184",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.977Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.184",
+   "publishedAt": "2026-11-03T02:34:38.953Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 213
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.176",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:38.998Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.176",
+   "publishedAt": "2026-10-12T17:58:13.533Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 302
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.163",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:39.026Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.163",
+   "publishedAt": "2026-10-11T14:43:18.222Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 217
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.197",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:39.049Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.197",
+   "publishedAt": "2026-11-03T10:10:14.589Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 277
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.154",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:39.074Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.154",
+   "publishedAt": "2026-10-11T13:02:59.869Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 354
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.141",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:39.166Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.141",
+   "publishedAt": "2026-10-10T09:35:01.171Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 308
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.104",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:39.190Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.104",
+   "publishedAt": "2026-09-29T13:40:34.610Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 262
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.102",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:39.212Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.102",
+   "publishedAt": "2026-09-29T13:25:27.154Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 285
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.152",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:39.243Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.152",
+   "publishedAt": "2026-10-11T12:49:06.320Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 368
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.134",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:39.268Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.134",
+   "publishedAt": "2026-10-03T14:52:04.102Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 262
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.135",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:39.300Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.135",
+   "publishedAt": "2026-10-04T10:59:18.784Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 258
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.118",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:39.326Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.118",
+   "publishedAt": "2026-09-29T18:15:20.796Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 332
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.162",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:39.428Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.162",
+   "publishedAt": "2026-10-11T14:35:48.244Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 260
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.113",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:39.452Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.113",
+   "publishedAt": "2026-09-29T17:41:18.123Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 269
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.106",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:39.474Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.106",
+   "publishedAt": "2026-09-29T14:46:40.358Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 298
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.126",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:39.497Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.126",
+   "publishedAt": "2026-10-01T15:54:38.138Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 255
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.167",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:39.530Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.167",
+   "publishedAt": "2026-10-11T16:06:19.711Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 319
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.131",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:39.558Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.131",
+   "publishedAt": "2026-10-02T12:52:21.206Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 344
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.183",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:39.611Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.183",
+   "publishedAt": "2026-11-03T02:32:46.863Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 268
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.120",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:39.658Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.120",
+   "publishedAt": "2026-09-29T18:30:22.530Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 268
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.155",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:39.688Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.155",
+   "publishedAt": "2026-10-11T13:05:13.257Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 269
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.165",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:39.721Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.165",
+   "publishedAt": "2026-10-11T15:12:51.640Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 385
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.177",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:39.752Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.177",
+   "publishedAt": "2026-10-12T18:04:29.184Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 328
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.196",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:39.772Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.196",
+   "publishedAt": "2026-11-03T10:06:30.140Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 275
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.172",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:39.849Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.172",
+   "publishedAt": "2026-10-12T17:38:02.669Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 283
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.150",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:39.879Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.150",
+   "publishedAt": "2026-10-11T12:32:10.828Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 373
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.178",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:39.902Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.178",
+   "publishedAt": "2026-10-12T18:13:32.725Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 258
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.186",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:39.926Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.186",
+   "publishedAt": "2026-11-03T02:45:41.636Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 256
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.103",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:39.957Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.103",
+   "publishedAt": "2026-09-29T13:35:02.504Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 315
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.192",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:40.047Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.192",
+   "publishedAt": "2026-11-03T09:14:55.005Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 250
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.146",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:40.080Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.146",
+   "publishedAt": "2026-10-10T10:56:33.559Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 345
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.189",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:40.106Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.189",
+   "publishedAt": "2026-11-03T02:57:10.146Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 370
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "requested": "2.4.174",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:40.132Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.174",
+   "publishedAt": "2026-10-12T17:50:08.792Z",
+   "staticRules": [
+    "child_process",
+    "py_subprocess"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 321
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@ifasn/mmdd-doc-mcp",
+   "requested": "2.1.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:40.160Z",
+   "signals": [
+    "no repository link",
+    "archive could not be read: HTTP 404 for https://registry.npmjs.org/@ifasn/mmdd-doc-mcp/-/mmdd-doc-mcp-2.1.1.tgz"
+   ],
+   "decision": "pass",
+   "version": "2.1.1",
+   "publishedAt": "2026-11-03T16:48:44.205Z",
+   "ms": 355
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@adminide-stack/yantra-help-browser",
+   "requested": "12.0.192-alpha.2",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:40.182Z",
+   "signals": [
+    "no repository link",
+    "loads @pubngo-stack/icons, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "pass",
+   "version": "12.0.192-alpha.2",
+   "publishedAt": "2026-10-13T16:11:04.324Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 5,
+   "judged": false,
+   "ms": 1089
+  },
+  {
+   "ecosystem": "npm",
+   "name": "cdeops",
+   "requested": "13.5.33",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:40.252Z",
+   "signals": [
+    "install hook: preinstall",
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "13.5.33",
+   "publishedAt": "2026-11-04T07:18:30.994Z",
+   "staticRules": [],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 321
+  },
+  {
+   "ecosystem": "npm",
+   "name": "cdeops",
+   "requested": "13.5.32",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:40.272Z",
+   "signals": [
+    "install hook: preinstall",
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "13.5.32",
+   "publishedAt": "2026-11-04T07:07:53.629Z",
+   "staticRules": [],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 326
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@adminide-stack/yantra-help-browser",
+   "requested": "12.0.195",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:40.297Z",
+   "signals": [
+    "no repository link",
+    "loads @pubngo-stack/icons, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "pass",
+   "version": "12.0.195",
+   "publishedAt": "2026-11-04T11:36:31.103Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 5,
+   "judged": false,
+   "ms": 950
+  },
+  {
+   "ecosystem": "npm",
+   "name": "cdeops",
+   "requested": "13.5.30-alpha.64",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:40.425Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "13.5.30-alpha.64",
+   "publishedAt": "2026-11-04T13:44:19.143Z",
+   "staticRules": [],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 163
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@adminide-stack/yantra-help-browser",
+   "requested": "12.0.192",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:40.453Z",
+   "signals": [
+    "no repository link",
+    "loads @pubngo-stack/icons, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "pass",
+   "version": "12.0.192",
+   "publishedAt": "2026-10-13T16:38:59.328Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 5,
+   "judged": false,
+   "ms": 836
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@adminide-stack/yantra-help-browser",
+   "requested": "12.0.193-alpha.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:40.476Z",
+   "signals": [
+    "no repository link",
+    "loads @pubngo-stack/icons, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "pass",
+   "version": "12.0.193-alpha.0",
+   "publishedAt": "2026-10-29T23:49:17.431Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 5,
+   "judged": false,
+   "ms": 781
+  },
+  {
+   "ecosystem": "npm",
+   "name": "cdeops",
+   "requested": "13.5.37",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:40.515Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "13.5.37",
+   "publishedAt": "2026-11-04T11:36:12.090Z",
+   "staticRules": [],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 94
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@adminide-stack/forms-core",
+   "requested": "5.1.9-alpha.2",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:40.573Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "5.1.9-alpha.2",
+   "publishedAt": "2026-10-20T18:38:13.264Z",
+   "staticRules": [],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 403
+  },
+  {
+   "ecosystem": "npm",
+   "name": "cdeops",
+   "requested": "13.5.25-alpha.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:40.588Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "13.5.25-alpha.1",
+   "publishedAt": "2026-10-14T19:08:32.048Z",
+   "staticRules": [],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 123
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@adminide-stack/forms-core",
+   "requested": "5.1.9-alpha.14",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:40.599Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "5.1.9-alpha.14",
+   "publishedAt": "2026-11-04T15:17:39.757Z",
+   "staticRules": [],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 405
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@adminide-stack/forms-core",
+   "requested": "5.1.9-alpha.4",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:40.609Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "5.1.9-alpha.4",
+   "publishedAt": "2026-11-04T11:37:45.904Z",
+   "staticRules": [],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 381
+  },
+  {
+   "ecosystem": "npm",
+   "name": "cdeops",
+   "requested": "13.5.29",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:40.711Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "13.5.29",
+   "publishedAt": "2026-10-26T03:45:36.014Z",
+   "staticRules": [],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 131
+  },
+  {
+   "ecosystem": "npm",
+   "name": "cdeops",
+   "requested": "13.5.30-alpha.66",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:40.842Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "13.5.30-alpha.66",
+   "publishedAt": "2026-11-04T15:38:26.486Z",
+   "staticRules": [],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 93
+  },
+  {
+   "ecosystem": "npm",
+   "name": "cdeops",
+   "requested": "13.5.26-alpha.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:40.935Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "13.5.26-alpha.0",
+   "publishedAt": "2026-10-22T03:36:03.759Z",
+   "staticRules": [],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 116
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@adminide-stack/yantra-help-browser",
+   "requested": "12.0.193",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:40.976Z",
+   "signals": [
+    "no repository link",
+    "loads @pubngo-stack/icons, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "pass",
+   "version": "12.0.193",
+   "publishedAt": "2026-10-29T23:49:23.773Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 5,
+   "judged": false,
+   "ms": 304
+  },
+  {
+   "ecosystem": "npm",
+   "name": "cdeops",
+   "requested": "13.5.27-alpha.2",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:40.990Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "13.5.27-alpha.2",
+   "publishedAt": "2026-10-23T10:29:35.918Z",
+   "staticRules": [],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 117
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@adminide-stack/yantra-help-browser",
+   "requested": "12.0.192-alpha.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:41.004Z",
+   "signals": [
+    "no repository link",
+    "loads @pubngo-stack/icons, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "pass",
+   "version": "12.0.192-alpha.1",
+   "publishedAt": "2026-09-29T03:06:24.170Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 5,
+   "judged": false,
+   "ms": 311
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@adminide-stack/yantra-help-browser",
+   "requested": "12.0.192-alpha.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:41.051Z",
+   "signals": [
+    "no repository link",
+    "loads @pubngo-stack/icons, which nobody can read on the public registry (package.json:1)"
+   ],
+   "decision": "pass",
+   "version": "12.0.192-alpha.0",
+   "publishedAt": "2026-09-24T18:39:59.784Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 5,
+   "judged": false,
+   "ms": 250
+  },
+  {
+   "ecosystem": "npm",
+   "name": "lunaaa-baileys",
+   "requested": "9.0.22",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:41.107Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "9.0.22",
+   "publishedAt": "2026-10-25T11:57:33.774Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "hardcoded_channel",
+    "dynamic_eval"
+   ],
+   "triageScore": 11,
+   "judged": false,
+   "ms": 926
+  },
+  {
+   "ecosystem": "npm",
+   "name": "lunaaa-baileys",
+   "requested": "1.1.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:41.247Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "1.1.0",
+   "publishedAt": "2026-10-25T11:35:02.156Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "hardcoded_channel",
+    "dynamic_eval"
+   ],
+   "triageScore": 11,
+   "judged": false,
+   "ms": 2060
+  },
+  {
+   "ecosystem": "npm",
+   "name": "lunaaa-baileys",
+   "requested": "9.0.23",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:41.257Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "9.0.23",
+   "publishedAt": "2026-10-25T12:14:44.637Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "hardcoded_channel",
+    "dynamic_eval"
+   ],
+   "triageScore": 11,
+   "judged": false,
+   "ms": 1006
+  },
+  {
+   "ecosystem": "npm",
+   "name": "lunaaa-baileys",
+   "requested": "1.1.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:41.271Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "1.1.1",
+   "publishedAt": "2026-10-25T11:44:38.837Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "hardcoded_channel",
+    "dynamic_eval"
+   ],
+   "triageScore": 11,
+   "judged": false,
+   "ms": 979
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "requested": "2.4.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:41.280Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.1",
+   "publishedAt": "2026-11-02T10:22:07.230Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "py_subprocess",
+    "py_network",
+    "secret_paths",
+    "pipe_to_shell",
+    "dynamic_eval"
+   ],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 1173
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "requested": "2.4.3",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:41.289Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.3",
+   "publishedAt": "2026-11-03T10:04:07.477Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "py_subprocess",
+    "py_network",
+    "secret_paths",
+    "pipe_to_shell",
+    "dynamic_eval"
+   ],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 1369
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "requested": "2.7.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:41.301Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.7.0",
+   "publishedAt": "2026-11-04T10:10:03.379Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "py_subprocess",
+    "py_network",
+    "secret_paths",
+    "pipe_to_shell",
+    "dynamic_eval"
+   ],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 1257
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "requested": "2.2.4",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:41.315Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.2.4",
+   "publishedAt": "2026-10-30T04:49:51.201Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "py_subprocess",
+    "py_network",
+    "secret_paths",
+    "pipe_to_shell",
+    "dynamic_eval"
+   ],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 1040
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "requested": "3.0.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:42.033Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "3.0.0",
+   "publishedAt": "2026-11-04T13:28:07.810Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "py_subprocess",
+    "py_network",
+    "secret_paths",
+    "pipe_to_shell",
+    "dynamic_eval"
+   ],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 835
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "requested": "2.4.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:42.250Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.0",
+   "publishedAt": "2026-11-02T08:07:24.887Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "py_subprocess",
+    "py_network",
+    "secret_paths",
+    "pipe_to_shell",
+    "dynamic_eval"
+   ],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 508
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "requested": "2.6.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:42.263Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.6.0",
+   "publishedAt": "2026-11-04T06:09:33.597Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "py_subprocess",
+    "py_network",
+    "secret_paths",
+    "pipe_to_shell",
+    "dynamic_eval"
+   ],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 752
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "requested": "2.4.2",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:42.355Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.2",
+   "publishedAt": "2026-11-03T09:32:46.807Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "py_subprocess",
+    "py_network",
+    "secret_paths",
+    "pipe_to_shell",
+    "dynamic_eval"
+   ],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 764
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "requested": "2.2.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:42.453Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.2.1",
+   "publishedAt": "2026-10-30T03:19:41.137Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "py_subprocess",
+    "py_network",
+    "secret_paths",
+    "pipe_to_shell",
+    "dynamic_eval"
+   ],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 1004
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "requested": "2.0.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:42.558Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.0.0",
+   "publishedAt": "2026-10-29T13:01:40.158Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "py_subprocess",
+    "py_network"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 686
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "requested": "2.2.2",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:42.658Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.2.2",
+   "publishedAt": "2026-10-30T03:30:34.536Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "py_subprocess",
+    "py_network",
+    "secret_paths",
+    "pipe_to_shell",
+    "dynamic_eval"
+   ],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 644
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "requested": "2.1.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:42.758Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.1.0",
+   "publishedAt": "2026-10-29T15:01:09.901Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "py_subprocess",
+    "py_network"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 405
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "requested": "2.0.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:42.868Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.0.1",
+   "publishedAt": "2026-10-29T13:27:54.141Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "py_subprocess",
+    "py_network"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 336
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "requested": "2.2.3",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:43.015Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.2.3",
+   "publishedAt": "2026-10-30T04:35:41.419Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "py_subprocess",
+    "py_network",
+    "secret_paths",
+    "pipe_to_shell",
+    "dynamic_eval"
+   ],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 385
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "requested": "2.2.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:43.119Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.2.0",
+   "publishedAt": "2026-10-30T03:04:38.138Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "py_subprocess",
+    "py_network",
+    "secret_paths",
+    "pipe_to_shell",
+    "dynamic_eval"
+   ],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 447
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@solana/web3.js",
+   "requested": "3.2.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:43.163Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "3.2.0",
+   "publishedAt": "2026-11-06T22:08:58.850Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 1476
+  },
+  {
+   "ecosystem": "npm",
+   "name": "modelsdesk",
+   "requested": "0.4.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:43.204Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.4.1",
+   "publishedAt": "2026-10-23T14:16:09.893Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 497
+  },
+  {
+   "ecosystem": "npm",
+   "name": "modelsdesk",
+   "requested": "0.2.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:43.244Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.2.1",
+   "publishedAt": "2026-10-21T16:08:27.147Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 459
+  },
+  {
+   "ecosystem": "npm",
+   "name": "modelsdesk",
+   "requested": "0.3.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:43.302Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.3.0",
+   "publishedAt": "2026-10-21T21:32:47.391Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 406
+  },
+  {
+   "ecosystem": "npm",
+   "name": "kampodine",
+   "requested": "0.2.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:43.307Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.2.0",
+   "publishedAt": "2026-10-07T13:13:49.028Z",
+   "staticRules": [
+    "child_process",
+    "secret_paths",
+    "network_call"
+   ],
+   "triageScore": 6,
+   "judged": false,
+   "ms": 204
+  },
+  {
+   "ecosystem": "npm",
+   "name": "kampodine",
+   "requested": "0.2.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:43.400Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.2.1",
+   "publishedAt": "2026-10-07T16:42:36.067Z",
+   "staticRules": [
+    "child_process",
+    "secret_paths"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 174
+  },
+  {
+   "ecosystem": "npm",
+   "name": "modelsdesk",
+   "requested": "0.2.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:43.457Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.2.0",
+   "publishedAt": "2026-10-21T16:02:33.413Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 248
+  },
+  {
+   "ecosystem": "npm",
+   "name": "kampodine",
+   "requested": "0.3.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:43.511Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.3.0",
+   "publishedAt": "2026-10-07T20:35:32.975Z",
+   "staticRules": [
+    "child_process",
+    "secret_paths"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 169
+  },
+  {
+   "ecosystem": "npm",
+   "name": "kampodine",
+   "requested": "0.4.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:43.566Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.4.0",
+   "publishedAt": "2026-10-08T13:18:42.653Z",
+   "staticRules": [
+    "child_process",
+    "secret_paths"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 130
+  },
+  {
+   "ecosystem": "npm",
+   "name": "kampodine",
+   "requested": "0.2.2",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:43.574Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.2.2",
+   "publishedAt": "2026-10-07T17:37:32.858Z",
+   "staticRules": [
+    "child_process",
+    "secret_paths"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 113
+  },
+  {
+   "ecosystem": "npm",
+   "name": "modelsdesk",
+   "requested": "0.4.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:43.680Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.4.0",
+   "publishedAt": "2026-10-21T22:05:14.905Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 336
+  },
+  {
+   "ecosystem": "npm",
+   "name": "kampodine",
+   "requested": "0.1.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:43.687Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.1.0",
+   "publishedAt": "2026-10-05T20:58:47.903Z",
+   "staticRules": [
+    "child_process",
+    "secret_paths",
+    "network_call"
+   ],
+   "triageScore": 6,
+   "judged": false,
+   "ms": 291
+  },
+  {
+   "ecosystem": "npm",
+   "name": "kampodine",
+   "requested": "0.6.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:43.696Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.6.0",
+   "publishedAt": "2026-10-08T18:42:48.340Z",
+   "staticRules": [
+    "child_process",
+    "secret_paths"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 278
+  },
+  {
+   "ecosystem": "npm",
+   "name": "modelsdesk",
+   "requested": "0.1.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:43.701Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.1.0",
+   "publishedAt": "2026-10-17T00:34:09.652Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 399
+  }
+ ],
+ "ben": [
+  {
+   "ecosystem": "npm",
+   "name": "sharp",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:44.639Z",
+   "signals": [
+    "loads @img/sharp-libvips-dev-, which nobody can read on the public registry (dist/libvips.cjs:54)",
+    "loads @img/sharp-libvips-, which nobody can read on the public registry (dist/libvips.cjs:75)",
+    "loads @img/sharp-, which nobody can read on the public registry (dist/utility.cjs:68)"
+   ],
+   "decision": "warn",
+   "version": "0.35.6",
+   "publishedAt": "2026-11-28T19:02:33.435Z",
+   "staticRules": [
+    "network_call",
+    "child_process"
+   ],
+   "triageScore": 12,
+   "judged": false,
+   "ms": 1102
+  },
+  {
+   "ecosystem": "npm",
+   "name": "esbuild",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:44.639Z",
+   "signals": [
+    "install hook: postinstall"
+   ],
+   "decision": "pass",
+   "version": "0.28.2",
+   "publishedAt": "2026-08-08T20:00:55.454Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "detached_spawn"
+   ],
+   "triageScore": 9,
+   "judged": false,
+   "ms": 195
+  },
+  {
+   "ecosystem": "npm",
+   "name": "bcrypt",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:44.639Z",
+   "signals": [
+    "install hook: install"
+   ],
+   "decision": "pass",
+   "version": "6.0.0",
+   "publishedAt": "2025-05-11T18:06:24.247Z",
+   "staticRules": [
+    "gyp_command"
+   ],
+   "triageScore": 11,
+   "judged": false,
+   "ms": 114
+  },
+  {
+   "ecosystem": "npm",
+   "name": "puppeteer",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:44.639Z",
+   "signals": [
+    "install hook: postinstall"
+   ],
+   "decision": "pass",
+   "version": "26.1.0",
+   "publishedAt": "2026-12-09T11:53:22.420Z",
+   "staticRules": [],
+   "triageScore": 3,
+   "judged": false,
+   "ms": 448
+  },
+  {
+   "ecosystem": "npm",
+   "name": "prisma",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:44.639Z",
+   "signals": [
+    "publisher changed prismabot -> GitHub Actions"
+   ],
+   "decision": "pass",
+   "version": "8.0.0-rc.43",
+   "publishedAt": "2026-12-11T13:41:43.502Z",
+   "staticRules": [
+    "secret_paths",
+    "child_process",
+    "host_fingerprint",
+    "network_call",
+    "detached_spawn"
+   ],
+   "triageScore": 9,
+   "judged": false,
+   "ms": 15322
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@prisma/client",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:44.639Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "7.10.1",
+   "publishedAt": "2026-10-15T19:24:19.500Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 6945
+  },
+  {
+   "ecosystem": "npm",
+   "name": "electron",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:44.639Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "45.7.0",
+   "publishedAt": "2026-12-09T16:50:34.957Z",
+   "staticRules": [
+    "child_process",
+    "secret_paths",
+    "network_call"
+   ],
+   "triageScore": 6,
+   "judged": false,
+   "ms": 471
+  },
+  {
+   "ecosystem": "npm",
+   "name": "husky",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:44.639Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "9.1.7",
+   "publishedAt": "2024-11-18T15:28:26.026Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 138
+  },
+  {
+   "ecosystem": "npm",
+   "name": "core-js",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:44.753Z",
+   "signals": [
+    "install hook: postinstall"
+   ],
+   "decision": "pass",
+   "version": "3.51.0",
+   "publishedAt": "2026-10-19T11:00:41.243Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 3,
+   "judged": false,
+   "ms": 394
+  },
+  {
+   "ecosystem": "npm",
+   "name": "sqlite3",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:44.777Z",
+   "signals": [
+    "install hook: install",
+    "publisher changed daniellockyer -> jonatan-ghost",
+    "new maintainer on a popular package"
+   ],
+   "decision": "warn",
+   "version": "6.0.1",
+   "publishedAt": "2026-03-12T15:28:29.461Z",
+   "staticRules": [
+    "gyp_command"
+   ],
+   "triageScore": 17,
+   "judged": false,
+   "ms": 409
+  },
+  {
+   "ecosystem": "npm",
+   "name": "canvas",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:44.834Z",
+   "signals": [
+    "install hook: install",
+    "install hook newly added to a popular package"
+   ],
+   "decision": "warn",
+   "version": "3.2.5",
+   "publishedAt": "2026-12-10T00:29:45.751Z",
+   "staticRules": [
+    "gyp_command",
+    "child_process",
+    "network_call"
+   ],
+   "triageScore": 17,
+   "judged": false,
+   "ms": 645
+  },
+  {
+   "ecosystem": "npm",
+   "name": "node-sass",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:45.087Z",
+   "signals": [
+    "install hook: install,postinstall",
+    "native build hook (gypfile)"
+   ],
+   "decision": "warn",
+   "version": "9.0.0",
+   "publishedAt": "2023-05-20T06:03:42.097Z",
+   "staticRules": [
+    "gyp_command",
+    "secret_paths",
+    "network_call",
+    "env_dump"
+   ],
+   "triageScore": 19,
+   "judged": false,
+   "ms": 125
+  },
+  {
+   "ecosystem": "npm",
+   "name": "cypress",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:45.110Z",
+   "signals": [
+    "install hook: postinstall"
+   ],
+   "decision": "warn",
+   "version": "16.5.1",
+   "publishedAt": "2026-12-08T17:43:19.049Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "env_dump",
+    "dynamic_eval",
+    "detached_spawn"
+   ],
+   "triageScore": 14,
+   "judged": false,
+   "ms": 1603
+  },
+  {
+   "ecosystem": "npm",
+   "name": "playwright",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:45.147Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.66.0",
+   "publishedAt": "2026-12-10T19:53:14.919Z",
+   "staticRules": [
+    "network_call",
+    "env_dump",
+    "detached_spawn",
+    "dynamic_eval",
+    "child_process"
+   ],
+   "triageScore": 7,
+   "judged": false,
+   "ms": 1939
+  },
+  {
+   "ecosystem": "npm",
+   "name": "turbo",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:45.186Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.11.14",
+   "publishedAt": "2026-12-06T08:17:32.498Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 1531
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nx",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:45.212Z",
+   "signals": [
+    "install hook: postinstall",
+    "loads @nx/nx-wasm32-wasi, which nobody can read on the public registry (dist/src/native/browser.js:1)",
+    "loads @nx/nx-android-arm64, which nobody can read on the public registry (dist/src/native/native-bindings.js:78)",
+    "loads @nx/nx-android-arm-eabi, which nobody can read on the public registry (dist/src/native/native-bindings.js:94)",
+    "loads @nx/nx-win32-x64-gnu, which nobody can read on the public registry (dist/src/native/native-bindings.js:115)",
+    "loads @nx/nx-win32-ia32-msvc, which nobody can read on the public registry (dist/src/native/native-bindings.js:148)",
+    "loads @nx/nx-darwin-universal, which nobody can read on the public registry (dist/src/native/native-bindings.js:183)",
+    "loads @nx/nx-freebsd-arm64, which nobody can read on the public registry (dist/src/native/native-bindings.js:251)",
+    "loads @nx/nx-linux-arm-musleabihf, which nobody can read on the public registry (dist/src/native/native-bindings.js:340)",
+    "loads @nx/nx-linux-loong64-musl, which nobody can read on the public registry (dist/src/native/native-bindings.js:374)",
+    "loads @nx/nx-linux-loong64-gnu, which nobody can read on the public registry (dist/src/native/native-bindings.js:390)",
+    "loads @nx/nx-linux-riscv64-musl, which nobody can read on the public registry (dist/src/native/native-bindings.js:408)",
+    "loads @nx/nx-linux-riscv64-gnu, which nobody can read on the public registry (dist/src/native/native-bindings.js:424)",
+    "loads @nx/nx-linux-ppc64-gnu, which nobody can read on the public registry (dist/src/native/native-bindings.js:441)",
+    "loads @nx/nx-linux-s390x-gnu, which nobody can read on the public registry (dist/src/native/native-bindings.js:457)",
+    "loads @nx/nx-openharmony-arm64, which nobody can read on the public registry (dist/src/native/native-bindings.js:477)",
+    "loads @nx/nx-openharmony-x64, which nobody can read on the public registry (dist/src/native/native-bindings.js:493)",
+    "loads @nx/nx-openharmony-arm, which nobody can read on the public registry (dist/src/native/native-bindings.js:509)"
+   ],
+   "decision": "warn",
+   "version": "24.1.1",
+   "publishedAt": "2026-12-03T22:55:04.778Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "secret_paths",
+    "dynamic_eval",
+    "detached_spawn",
+    "env_dump",
+    "host_fingerprint"
+   ],
+   "triageScore": 75,
+   "judged": false,
+   "ms": 7737
+  },
+  {
+   "ecosystem": "npm",
+   "name": "protobufjs",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:45.479Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "8.8.1",
+   "publishedAt": "2026-10-11T17:12:37.434Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 249
+  },
+  {
+   "ecosystem": "npm",
+   "name": "msw",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:45.728Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "3.0.11",
+   "publishedAt": "2026-12-15T01:20:05.376Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn",
+    "secret_paths",
+    "dynamic_eval"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 838
+  },
+  {
+   "ecosystem": "npm",
+   "name": "es5-ext",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:45.741Z",
+   "signals": [
+    "install hook: postinstall"
+   ],
+   "decision": "pass",
+   "version": "0.10.64",
+   "publishedAt": "2024-02-27T16:42:12.377Z",
+   "staticRules": [
+    "dynamic_eval"
+   ],
+   "triageScore": 3,
+   "judged": false,
+   "ms": 324
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nodemon",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:46.065Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "3.1.14",
+   "publishedAt": "2026-02-20T23:05:18.913Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 819
+  },
+  {
+   "ecosystem": "npm",
+   "name": "node-gyp",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:46.566Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "13.2.0",
+   "publishedAt": "2026-12-09T06:56:18.131Z",
+   "staticRules": [
+    "host_fingerprint",
+    "network_call",
+    "child_process",
+    "env_dump",
+    "py_subprocess",
+    "dynamic_eval"
+   ],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 544
+  },
+  {
+   "ecosystem": "npm",
+   "name": "fsevents",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:46.713Z",
+   "signals": [
+    "install hook: install",
+    "native build hook (gypfile)"
+   ],
+   "decision": "pass",
+   "version": "2.3.3",
+   "publishedAt": "2023-08-21T16:24:22.854Z",
+   "staticRules": [],
+   "triageScore": 5,
+   "judged": false,
+   "ms": 378
+  },
+  {
+   "ecosystem": "npm",
+   "name": "better-sqlite3",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:46.717Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "13.2.0",
+   "publishedAt": "2026-11-14T09:20:22.715Z",
+   "staticRules": [
+    "gyp_command"
+   ],
+   "triageScore": 8,
+   "judged": false,
+   "ms": 1016
+  },
+  {
+   "ecosystem": "npm",
+   "name": "bufferutil",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:46.884Z",
+   "signals": [
+    "install hook: install"
+   ],
+   "decision": "pass",
+   "version": "4.2.0",
+   "publishedAt": "2026-11-07T19:49:19.169Z",
+   "staticRules": [],
+   "triageScore": 3,
+   "judged": false,
+   "ms": 246
+  },
+  {
+   "ecosystem": "npm",
+   "name": "utf-8-validate",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:47.086Z",
+   "signals": [
+    "install hook: install"
+   ],
+   "decision": "pass",
+   "version": "6.1.0",
+   "publishedAt": "2026-11-20T19:00:32.585Z",
+   "staticRules": [],
+   "triageScore": 3,
+   "judged": false,
+   "ms": 369
+  },
+  {
+   "ecosystem": "npm",
+   "name": "deasync",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:47.091Z",
+   "signals": [
+    "install hook: install"
+   ],
+   "decision": "warn",
+   "version": "0.1.33",
+   "publishedAt": "2026-12-03T21:27:14.683Z",
+   "staticRules": [
+    "gyp_command",
+    "child_process",
+    "network_call"
+   ],
+   "triageScore": 15,
+   "judged": false,
+   "ms": 282
+  },
+  {
+   "ecosystem": "npm",
+   "name": "grpc",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:47.110Z",
+   "signals": [
+    "install hook: install"
+   ],
+   "decision": "pass",
+   "version": "1.24.11",
+   "publishedAt": "2021-07-23T18:07:10.297Z",
+   "staticRules": [
+    "gyp_command"
+   ],
+   "triageScore": 11,
+   "judged": false,
+   "ms": 628
+  },
+  {
+   "ecosystem": "npm",
+   "name": "re2",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:47.130Z",
+   "signals": [
+    "install hook: install"
+   ],
+   "decision": "pass",
+   "version": "1.27.2",
+   "publishedAt": "2026-11-18T21:33:48.512Z",
+   "staticRules": [
+    "gyp_command",
+    "py_subprocess",
+    "py_network"
+   ],
+   "triageScore": 11,
+   "judged": false,
+   "ms": 1119
+  },
+  {
+   "ecosystem": "npm",
+   "name": "argon2",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:47.373Z",
+   "signals": [
+    "install hook: install",
+    "install hook newly added to a popular package"
+   ],
+   "decision": "warn",
+   "version": "0.45.3",
+   "publishedAt": "2026-12-12T14:26:27.854Z",
+   "staticRules": [
+    "gyp_command"
+   ],
+   "triageScore": 17,
+   "judged": false,
+   "ms": 801
+  },
+  {
+   "ecosystem": "npm",
+   "name": "leveldown",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:47.455Z",
+   "signals": [
+    "install hook: install",
+    "native build hook (gypfile)"
+   ],
+   "decision": "warn",
+   "version": "6.1.1",
+   "publishedAt": "2022-03-25T10:46:04.642Z",
+   "staticRules": [
+    "gyp_command"
+   ],
+   "triageScore": 13,
+   "judged": false,
+   "ms": 360
+  },
+  {
+   "ecosystem": "npm",
+   "name": "express",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:47.733Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "5.3.0",
+   "publishedAt": "2026-10-09T12:56:54.505Z",
+   "staticRules": [
+    "network_call",
+    "secret_paths"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 521
+  },
+  {
+   "ecosystem": "npm",
+   "name": "react",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:47.738Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "19.3.1",
+   "publishedAt": "2026-10-14T16:47:15.290Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 1479
+  },
+  {
+   "ecosystem": "npm",
+   "name": "lodash",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:47.815Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "4.18.1",
+   "publishedAt": "2026-04-01T21:01:20.458Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 796
+  },
+  {
+   "ecosystem": "npm",
+   "name": "axios",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:48.174Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.22.0",
+   "publishedAt": "2026-12-02T19:09:08.591Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 490
+  },
+  {
+   "ecosystem": "npm",
+   "name": "chalk",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:48.249Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "6.0.1",
+   "publishedAt": "2026-09-27T03:40:44.397Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 343
+  },
+  {
+   "ecosystem": "npm",
+   "name": "commander",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:48.254Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "15.1.0",
+   "publishedAt": "2026-11-07T01:27:22.311Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 360
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dotenv",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:48.592Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "18.0.10",
+   "publishedAt": "2026-11-09T00:53:33.379Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 168
+  },
+  {
+   "ecosystem": "npm",
+   "name": "zod",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:48.611Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "4.6.7",
+   "publishedAt": "2026-10-12T16:29:37.778Z",
+   "staticRules": [
+    "dynamic_eval"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 1668
+  },
+  {
+   "ecosystem": "npm",
+   "name": "vite",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:48.614Z",
+   "signals": [
+    "loads @vite/env, which nobody can read on the public registry (dist/client/bundledDevClient.mjs:2)"
+   ],
+   "decision": "warn",
+   "version": "8.4.3",
+   "publishedAt": "2026-12-14T09:25:51.959Z",
+   "staticRules": [
+    "network_call",
+    "high_entropy_blob",
+    "child_process",
+    "detached_spawn",
+    "env_dump",
+    "host_fingerprint",
+    "dynamic_eval",
+    "secret_paths"
+   ],
+   "triageScore": 19,
+   "judged": false,
+   "ms": 5528
+  },
+  {
+   "ecosystem": "npm",
+   "name": "typescript",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:48.664Z",
+   "signals": [
+    "publisher changed typescript-deploys -> microsoft1es"
+   ],
+   "decision": "pass",
+   "version": "7.0.2",
+   "publishedAt": "2026-07-08T15:55:18.431Z",
+   "staticRules": [
+    "exfil_service",
+    "child_process",
+    "detached_spawn"
+   ],
+   "triageScore": 7,
+   "judged": false,
+   "ms": 5649
+  },
+  {
+   "ecosystem": "npm",
+   "name": "eslint",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:48.760Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "10.17.0",
+   "publishedAt": "2026-12-11T19:40:36.107Z",
+   "staticRules": [
+    "dynamic_eval"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 805
+  },
+  {
+   "ecosystem": "npm",
+   "name": "jest",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:49.217Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "30.5.2",
+   "publishedAt": "2026-09-18T13:58:07.141Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 349
+  },
+  {
+   "ecosystem": "npm",
+   "name": "next",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:49.565Z",
+   "signals": [
+    "archive could not be read: Cannot create a Buffer larger than 80000000 bytes"
+   ],
+   "decision": "pass",
+   "version": "16.5.1",
+   "publishedAt": "2026-12-07T13:04:29.195Z",
+   "ms": 5333
+  },
+  {
+   "ecosystem": "npm",
+   "name": "vue",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:49.566Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "3.5.47",
+   "publishedAt": "2026-12-03T07:11:49.610Z",
+   "staticRules": [
+    "dynamic_eval"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 1492
+  },
+  {
+   "ecosystem": "npm",
+   "name": "ws",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:50.279Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "8.23.2",
+   "publishedAt": "2026-12-09T20:45:29.909Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 289
+  },
+  {
+   "ecosystem": "npm",
+   "name": "pg",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:50.568Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "8.23.1",
+   "publishedAt": "2026-09-30T15:39:58.489Z",
+   "staticRules": [
+    "detached_spawn",
+    "network_call"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 589
+  },
+  {
+   "ecosystem": "npm",
+   "name": "mongoose",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:51.058Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "9.13.5",
+   "publishedAt": "2026-12-14T17:05:59.756Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 1600
+  },
+  {
+   "ecosystem": "npm",
+   "name": "date-fns",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:51.157Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "4.4.0",
+   "publishedAt": "2026-05-29T23:23:42.628Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 2614
+  },
+  {
+   "ecosystem": "npm",
+   "name": "uuid",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:51.584Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "14.0.3",
+   "publishedAt": "2026-10-10T00:30:19.423Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 132
+  },
+  {
+   "ecosystem": "npm",
+   "name": "semver",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:51.716Z",
+   "signals": [
+    "new maintainer on a popular package"
+   ],
+   "decision": "pass",
+   "version": "7.8.6",
+   "publishedAt": "2026-11-02T17:05:43.359Z",
+   "staticRules": [],
+   "triageScore": 3,
+   "judged": false,
+   "ms": 1013
+  },
+  {
+   "ecosystem": "npm",
+   "name": "yargs",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:52.658Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "18.2.1",
+   "publishedAt": "2026-12-08T03:10:54.398Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 295
+  },
+  {
+   "ecosystem": "npm",
+   "name": "debug",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:52.729Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "4.4.3",
+   "publishedAt": "2025-09-13T17:25:19.732Z",
+   "staticRules": [
+    "env_dump"
+   ],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 426
+  },
+  {
+   "ecosystem": "npm",
+   "name": "glob",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:52.949Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "15.0.5",
+   "publishedAt": "2026-12-14T16:33:49.299Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 836
+  },
+  {
+   "ecosystem": "npm",
+   "name": "rxjs",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:52.953Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "7.8.2",
+   "publishedAt": "2025-02-22T03:00:42.711Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 899
+  },
+  {
+   "ecosystem": "npm",
+   "name": "tslib",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:53.155Z",
+   "signals": [
+    "publisher changed typescript-bot -> microsoft1es",
+    "new maintainer on a popular package"
+   ],
+   "decision": "pass",
+   "version": "2.9.1",
+   "publishedAt": "2026-10-30T20:20:28.741Z",
+   "staticRules": [],
+   "triageScore": 6,
+   "judged": false,
+   "ms": 699
+  },
+  {
+   "ecosystem": "npm",
+   "name": "minimist",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:53.771Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.2.8",
+   "publishedAt": "2023-02-09T20:59:49.233Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 328
+  },
+  {
+   "ecosystem": "npm",
+   "name": "socket.io",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:53.785Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "4.8.4",
+   "publishedAt": "2026-09-25T08:51:53.015Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 511
+  },
+  {
+   "ecosystem": "npm",
+   "name": "redis",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:53.852Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "6.4.0",
+   "publishedAt": "2026-11-23T13:14:03.317Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 376
+  },
+  {
+   "ecosystem": "npm",
+   "name": "winston",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:53.854Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "3.19.0",
+   "publishedAt": "2025-12-07T07:37:16.009Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 341
+  },
+  {
+   "ecosystem": "npm",
+   "name": "cheerio",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:54.099Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.2.0",
+   "publishedAt": "2026-01-23T16:29:49.559Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 534
+  },
+  {
+   "ecosystem": "npm",
+   "name": "jsonwebtoken",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:54.142Z",
+   "signals": [
+    "publisher changed charlesrea -> julien.wollscheid",
+    "new maintainer on a popular package"
+   ],
+   "decision": "pass",
+   "version": "9.0.3",
+   "publishedAt": "2025-12-04T10:27:57.257Z",
+   "staticRules": [],
+   "triageScore": 6,
+   "judged": false,
+   "ms": 426
+  },
+  {
+   "ecosystem": "npm",
+   "name": "passport",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:54.195Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.7.0",
+   "publishedAt": "2023-11-27T22:57:38.830Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 372
+  },
+  {
+   "ecosystem": "npm",
+   "name": "graphql",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:54.228Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "17.1.0",
+   "publishedAt": "2026-11-04T20:20:13.828Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 714
+  },
+  {
+   "ecosystem": "npm",
+   "name": "knex",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:54.297Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "3.3.0",
+   "publishedAt": "2026-06-26T14:56:43.597Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 610
+  },
+  {
+   "ecosystem": "npm",
+   "name": "sequelize",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:54.313Z",
+   "signals": [
+    "publisher changed sdepold -> wikirik",
+    "new maintainer on a popular package"
+   ],
+   "decision": "pass",
+   "version": "6.37.8",
+   "publishedAt": "2026-03-07T18:44:43.419Z",
+   "staticRules": [],
+   "triageScore": 6,
+   "judged": false,
+   "ms": 2343
+  },
+  {
+   "ecosystem": "npm",
+   "name": "ethers",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:54.567Z",
+   "signals": [
+    "loads @ethersproject/providerabstract-signer, which nobody can read on the public registry (dist/ethers.js:11142)"
+   ],
+   "decision": "pass",
+   "version": "6.17.0",
+   "publishedAt": "2026-06-18T04:48:27.802Z",
+   "staticRules": [
+    "network_call",
+    "secret_paths",
+    "high_entropy_blob"
+   ],
+   "triageScore": 6,
+   "judged": false,
+   "ms": 2465
+  },
+  {
+   "ecosystem": "npm",
+   "name": "discord.js",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:54.568Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "14.28.1",
+   "publishedAt": "2026-11-03T23:10:43.300Z",
+   "staticRules": [
+    "network_call",
+    "dynamic_eval",
+    "detached_spawn",
+    "child_process"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 11057
+  },
+  {
+   "ecosystem": "npm",
+   "name": "openai",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:54.633Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "7.74.1",
+   "publishedAt": "2026-12-14T22:35:21.972Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "detached_spawn"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 5638
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anthropic-ai/sdk",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:54.898Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.21.0",
+   "publishedAt": "2026-12-14T20:20:50.200Z",
+   "staticRules": [
+    "child_process",
+    "env_dump",
+    "detached_spawn",
+    "network_call"
+   ],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 1972
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@modelcontextprotocol/sdk",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:54.907Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.32.2",
+   "publishedAt": "2026-10-23T18:11:38.362Z",
+   "staticRules": [
+    "detached_spawn",
+    "network_call",
+    "child_process"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 1772
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "requests",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:54.942Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.34.2",
+   "publishedAt": "2026-05-14T19:25:26.443Z",
+   "staticRules": [
+    "py_network",
+    "secret_paths"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 2149
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "numpy",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:56.656Z",
+   "signals": [
+    "archive could not be read: Cannot create a Buffer larger than 80000000 bytes"
+   ],
+   "decision": "pass",
+   "version": "2.5.5",
+   "publishedAt": "2026-11-15T21:30:10.113Z",
+   "ms": 4288
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "pandas",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:56.679Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "3.1.2",
+   "publishedAt": "2026-11-30T17:12:33.275Z",
+   "staticRules": [
+    "py_subprocess",
+    "dynamic_eval",
+    "py_network",
+    "network_call"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 3454
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "cryptography",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:56.870Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "51.0.1",
+   "publishedAt": "2026-12-04T04:08:48.094Z",
+   "staticRules": [
+    "secret_paths"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 4129
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "psycopg2",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:57.032Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.9.13",
+   "publishedAt": "2026-09-09T23:53:49.232Z",
+   "staticRules": [
+    "py_network",
+    "py_subprocess"
+   ],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 2669
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "pillow",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:57.091Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "13.0.0",
+   "publishedAt": "2026-10-16T22:15:24.672Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 5467
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "lxml",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:59.701Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "6.2.1",
+   "publishedAt": "2026-11-29T18:01:35.065Z",
+   "staticRules": [
+    "py_subprocess",
+    "py_network",
+    "dynamic_eval",
+    "network_call"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 3473
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "grpcio",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:21:59.962Z",
+   "signals": [
+    "archive could not be read: Cannot create a Buffer larger than 80000000 bytes"
+   ],
+   "decision": "pass",
+   "version": "1.86.1",
+   "publishedAt": "2026-12-14T19:05:09.648Z",
+   "ms": 5223
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "torch",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:00.133Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.15.0",
+   "publishedAt": "2026-10-28T15:16:25.498Z",
+   "staticRules": [
+    "dynamic_eval",
+    "py_network",
+    "secret_paths",
+    "py_subprocess",
+    "host_fingerprint"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 6333
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "boto3",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:00.271Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.45.0",
+   "publishedAt": "2026-12-14T20:33:52.351Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 2356
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "setuptools",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:00.944Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "84.2.1",
+   "publishedAt": "2026-10-20T19:01:35.678Z",
+   "staticRules": [
+    "py_install_override",
+    "py_subprocess",
+    "dynamic_eval",
+    "py_network"
+   ],
+   "triageScore": 6,
+   "judged": false,
+   "ms": 447
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "pyyaml",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:00.999Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "6.0.5",
+   "publishedAt": "2026-12-15T00:31:17.357Z",
+   "staticRules": [
+    "dynamic_eval"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 827
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "urllib3",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:01.391Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.8.0",
+   "publishedAt": "2026-09-15T19:29:34.577Z",
+   "staticRules": [
+    "py_subprocess",
+    "py_network",
+    "network_call",
+    "raw_ip_url",
+    "secret_paths"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 552
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "paramiko",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:01.826Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "5.1.0",
+   "publishedAt": "2026-10-18T02:38:49.903Z",
+   "staticRules": [
+    "dynamic_eval",
+    "network_call",
+    "secret_paths",
+    "py_network",
+    "host_fingerprint",
+    "py_subprocess"
+   ],
+   "triageScore": 6,
+   "judged": false,
+   "ms": 355
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "pycryptodome",
+   "requested": "latest",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:01.943Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "4.8.0",
+   "publishedAt": "2026-12-13T11:30:24.736Z",
+   "staticRules": [
+    "dynamic_eval",
+    "py_subprocess",
+    "secret_paths"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 1297
+  }
+ ],
+ "mcp": [
+  {
+   "ecosystem": "npm",
+   "name": "@notionhq/notion-mcp-server",
+   "requested": "2.6.2",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:06.466Z",
+   "signals": [],
+   "decision": "warn",
+   "version": "2.6.2",
+   "publishedAt": "2026-12-10T15:30:04.834Z",
+   "staticRules": [
+    "dynamic_eval",
+    "env_dump",
+    "detached_spawn",
+    "network_call",
+    "secret_paths"
+   ],
+   "triageScore": 13,
+   "judged": false,
+   "ms": 240
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@sentry/mcp-server",
+   "requested": "4.8.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:06.467Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "4.8.0",
+   "publishedAt": "2026-12-10T01:57:29.494Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 168
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@processon/mcp-server-processon-node",
+   "requested": "1.0.10",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:06.467Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "1.0.10",
+   "publishedAt": "2025-07-23T11:15:40.296Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 945
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@apify/actors-mcp-server",
+   "requested": "0.25.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:06.467Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.25.0",
+   "publishedAt": "2026-12-14T12:07:28.759Z",
+   "staticRules": [
+    "secret_paths",
+    "network_call",
+    "detached_spawn"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 1016
+  },
+  {
+   "ecosystem": "npm",
+   "name": "kubernetes-mcp-server",
+   "requested": "0.2.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:06.468Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.2.0",
+   "publishedAt": "2026-12-07T16:12:34.945Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 240
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@ui5/mcp-server",
+   "requested": "0.3.3",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:06.468Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.3.3",
+   "publishedAt": "2026-11-10T14:56:29.668Z",
+   "staticRules": [
+    "network_call",
+    "host_fingerprint"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 955
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@upstash/context7-mcp",
+   "requested": "4.9.9",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:06.469Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "4.9.9",
+   "publishedAt": "2026-12-10T14:56:14.523Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 568
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@hubspot/mcp-server",
+   "requested": "0.4.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:06.469Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "0.4.0",
+   "publishedAt": "2025-06-18T16:19:19.753Z",
+   "staticRules": [
+    "network_call",
+    "secret_paths"
+   ],
+   "triageScore": 9,
+   "judged": false,
+   "ms": 148
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@browserstack/mcp-server",
+   "requested": "2.9.3",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:06.617Z",
+   "signals": [
+    "loads @percy/selenium-js, which nobody can read on the public registry (dist/tools/sdk-utils/percy-web/constants.js:23)"
+   ],
+   "decision": "pass",
+   "version": "2.9.3",
+   "publishedAt": "2026-12-10T15:11:35.773Z",
+   "staticRules": [
+    "network_call",
+    "host_fingerprint",
+    "child_process"
+   ],
+   "triageScore": 4,
+   "judged": false,
+   "ms": 2357
+  },
+  {
+   "ecosystem": "npm",
+   "name": "chrome-devtools-mcp",
+   "requested": "1.16.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:06.635Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.16.0",
+   "publishedAt": "2026-12-09T14:55:26.885Z",
+   "staticRules": [
+    "child_process",
+    "network_call",
+    "host_fingerprint",
+    "detached_spawn",
+    "secret_paths",
+    "dynamic_eval"
+   ],
+   "triageScore": 6,
+   "judged": false,
+   "ms": 909
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@sap-ux/fiori-mcp-server",
+   "requested": "1.18.14",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:06.706Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.18.14",
+   "publishedAt": "2026-12-11T14:53:36.773Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn",
+    "dynamic_eval"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 1020
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@transcend-io/mcp-server-admin",
+   "requested": "2.3.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:06.708Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.3.1",
+   "publishedAt": "2026-12-01T04:27:10.204Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 1488
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@modelcontextprotocol/server-filesystem",
+   "requested": "2.4.3",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:07.037Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.4.3",
+   "publishedAt": "2026-12-11T08:14:05.823Z",
+   "staticRules": [
+    "host_fingerprint"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 407
+  },
+  {
+   "ecosystem": "npm",
+   "name": "chelaile-mcp-server",
+   "requested": "1.1.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:07.412Z",
+   "signals": [
+    "no repository link"
+   ],
+   "decision": "pass",
+   "version": "1.1.0",
+   "publishedAt": "2026-05-18T07:05:23.982Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 1,
+   "judged": false,
+   "ms": 325
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@zencoderai/slack-mcp-server",
+   "requested": "0.0.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:07.423Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.0.1",
+   "publishedAt": "2025-07-16T20:31:57.370Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 478
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@eslint/mcp",
+   "requested": "0.3.17",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:07.444Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.3.17",
+   "publishedAt": "2026-11-18T15:55:06.198Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 294
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@xeroapi/xero-mcp-server",
+   "requested": "0.0.18",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:07.483Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.0.18",
+   "publishedAt": "2026-11-10T01:29:58.913Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 414
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@transcend-io/mcp-server-config",
+   "requested": "0.5.2",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:07.544Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.5.2",
+   "publishedAt": "2026-12-09T23:14:50.402Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 653
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@mantine/mcp-server",
+   "requested": "9.9.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:07.726Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "9.9.1",
+   "publishedAt": "2026-12-10T14:30:04.217Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 109
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@phantom/mcp-server",
+   "requested": "1.2.14",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:07.737Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.2.14",
+   "publishedAt": "2026-11-30T11:52:35.311Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 387
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@transcend-io/mcp-server-inventory",
+   "requested": "1.5.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:07.738Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.5.1",
+   "publishedAt": "2026-12-09T23:12:59.199Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 460
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@iobroker/mcp-server",
+   "requested": "1.12.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:07.835Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.12.0",
+   "publishedAt": "2026-12-14T18:22:14.037Z",
+   "staticRules": [
+    "child_process",
+    "network_call"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 1063
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@cnbcool/mcp-server",
+   "requested": "0.6.7",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:07.897Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.6.7",
+   "publishedAt": "2026-03-04T11:33:06.846Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 145
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@heroku/mcp-server",
+   "requested": "1.3.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:07.901Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.3.0",
+   "publishedAt": "2026-12-11T00:16:29.306Z",
+   "staticRules": [
+    "network_call",
+    "secret_paths",
+    "child_process"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 547
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@ericthered926/duckduckgo-mcp-server",
+   "requested": "0.6.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:08.042Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.6.0",
+   "publishedAt": "2025-12-18T06:08:25.603Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 106
+  },
+  {
+   "ecosystem": "npm",
+   "name": "tiny-http-mcp-server",
+   "requested": "0.1.138",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:08.124Z",
+   "signals": [
+    "loads @poe-platform/tiny-stdio-mcp-server, which nobody can read on the public registry (package.json:1)",
+    "loads @poe-code/xml-ast, which nobody can read on the public registry (node_modules/@poe-code/safe-fs/dist/xml.js:1)"
+   ],
+   "decision": "pass",
+   "version": "0.1.138",
+   "publishedAt": "2026-12-14T19:04:11.882Z",
+   "staticRules": [
+    "secret_paths",
+    "network_call",
+    "child_process",
+    "detached_spawn"
+   ],
+   "triageScore": 8,
+   "judged": false,
+   "ms": 563
+  },
+  {
+   "ecosystem": "npm",
+   "name": "mcp-server-kubernetes",
+   "requested": "4.2.5",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:08.148Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "4.2.5",
+   "publishedAt": "2026-12-07T05:16:21.521Z",
+   "staticRules": [
+    "child_process"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 379
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@transcend-io/mcp-server-base",
+   "requested": "3.11.3",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:08.196Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "3.11.3",
+   "publishedAt": "2026-12-09T23:13:19.590Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn",
+    "secret_paths"
+   ],
+   "triageScore": 6,
+   "judged": false,
+   "ms": 359
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@transloadit/mcp-server",
+   "requested": "0.9.3",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:08.197Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.9.3",
+   "publishedAt": "2026-12-02T15:00:01.847Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 1230
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@transcend-io/mcp-server-workflows",
+   "requested": "1.4.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:08.198Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.4.1",
+   "publishedAt": "2026-12-01T04:27:15.937Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 421
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@aikidosec/mcp",
+   "requested": "1.0.37",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:08.448Z",
+   "signals": [
+    "no repository link",
+    "archive could not be read: Cannot create a Buffer larger than 80000000 bytes"
+   ],
+   "decision": "pass",
+   "version": "1.0.37",
+   "publishedAt": "2026-12-10T11:11:08.356Z",
+   "ms": 1360
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@winor30/mcp-server-datadog",
+   "requested": "1.8.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:08.527Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.8.0",
+   "publishedAt": "2026-06-22T12:19:38.392Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 119
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@wonderwhy-er/desktop-commander",
+   "requested": "0.3.6",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:08.555Z",
+   "signals": [
+    "install hook: postinstall"
+   ],
+   "decision": "pass",
+   "version": "0.3.6",
+   "publishedAt": "2026-12-11T10:30:28.308Z",
+   "staticRules": [
+    "network_call",
+    "pipe_to_shell",
+    "host_fingerprint",
+    "env_dump",
+    "detached_spawn",
+    "child_process",
+    "dynamic_eval"
+   ],
+   "triageScore": 11,
+   "judged": false,
+   "ms": 386
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@supabase/mcp-server-supabase",
+   "requested": "0.21.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:08.619Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.21.0",
+   "publishedAt": "2026-11-26T19:57:04.306Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 708
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@microsoft/clarity-mcp-server",
+   "requested": "3.0.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:08.646Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "3.0.0",
+   "publishedAt": "2026-11-16T13:41:33.116Z",
+   "staticRules": [
+    "network_call",
+    "detached_spawn",
+    "secret_paths",
+    "child_process"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 569
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@mapbox/mcp-server",
+   "requested": "0.20.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:08.687Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "0.20.0",
+   "publishedAt": "2026-12-14T23:03:06.011Z",
+   "staticRules": [
+    "network_call"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 618
+  },
+  {
+   "ecosystem": "npm",
+   "name": "malicious-mcp-server",
+   "requested": "1.5.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:08.898Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.5.0",
+   "publishedAt": "2025-11-13T13:34:09.296Z",
+   "staticRules": [
+    "dynamic_eval",
+    "injection_phrase",
+    "eval_decoded"
+   ],
+   "triageScore": 7,
+   "judged": false,
+   "ms": 365
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@transcend-io/mcp-server-assessment",
+   "requested": "2.3.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:08.941Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "2.3.1",
+   "publishedAt": "2026-12-01T04:27:31.813Z",
+   "staticRules": [],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 428
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@transcend-io/mcp-server-consent",
+   "requested": "1.7.1",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:08.975Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "1.7.1",
+   "publishedAt": "2026-12-01T04:28:02.272Z",
+   "staticRules": [
+    "secret_paths"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 1280
+  },
+  {
+   "ecosystem": "npm",
+   "name": "mongodb-mcp-server",
+   "requested": "3.5.0",
+   "engine": "first-seen-0.1",
+   "scannedAt": "2026-12-15T06:22:09.215Z",
+   "signals": [],
+   "decision": "pass",
+   "version": "3.5.0",
+   "publishedAt": "2026-12-09T19:45:10.567Z",
+   "staticRules": [
+    "secret_paths"
+   ],
+   "triageScore": 0,
+   "judged": false,
+   "ms": 3331
+  }
+ ]
+}

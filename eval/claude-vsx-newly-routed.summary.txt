@@ -1,0 +1,5 @@
+
+set                                           n    routed  hardFact  staticWarn
+openvsx/malicious/malicious_intent            1    100.0%      0.0%        0.0%   judged=1 model:flag 0.0% block 0.0% | pipeline:flag 0.0% block 0.0% +floor 0.0%
+malicious from 2026 (newest): n=0 model flag - | pipeline flag - +floor -
+errors: 0 []

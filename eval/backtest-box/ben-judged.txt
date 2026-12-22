@@ -1,0 +1,16 @@
+
+set                                           n    routed  hardFact  staticWarn
+crates/benign/popular                       100      3.0%      0.0%        0.0%   judged=3 model:flag 0.0% block 0.0% | pipeline:flag 0.0% block 0.0%
+crates/benign/recent                         94      2.1%      1.1%        0.0%   judged=1 model:flag 0.0% block 0.0% | pipeline:flag 0.0% block 0.0%
+npm/benign/live-fp                           26     11.5%      0.0%        0.0%   judged=3 model:flag 0.0% block 0.0% | pipeline:flag 0.0% block 0.0%
+npm/benign/popular                          100      4.0%      0.0%        0.0%   judged=4 model:flag 0.0% block 0.0% | pipeline:flag 0.0% block 0.0%
+npm/benign/prerelease                       100      6.0%      0.0%        1.0%   judged=6 model:flag 0.0% block 0.0% | pipeline:flag 0.0% block 0.0%
+npm/benign/recent                           100      2.0%      0.0%        0.0%   judged=2 model:flag 0.0% block 0.0% | pipeline:flag 0.0% block 0.0%
+openvsx/benign/popular                       73      8.2%      2.7%        0.0%   judged=6 model:flag 0.0% block 0.0% | pipeline:flag 0.0% block 0.0%
+openvsx/benign/recent                       100     13.0%      1.0%        0.0%   judged=13 model:flag 7.7% block 0.0% | pipeline:flag 1.0% block 0.0%
+pypi/benign/popular                          99      8.1%      0.0%        0.0%   judged=8 model:flag 0.0% block 0.0% | pipeline:flag 0.0% block 0.0%
+pypi/benign/recent                          100     22.0%      3.0%        4.0%   judged=21 model:flag 0.0% block 0.0% | pipeline:flag 0.0% block 0.0%
+rubygems/benign/popular                      98     10.2%      0.0%        1.0%   judged=10 model:flag 0.0% block 0.0% | pipeline:flag 0.0% block 0.0%
+rubygems/benign/recent                       94      0.0%      0.0%        0.0%   judged=0 model:flag - block - | pipeline:flag 0.0% block 0.0%
+malicious from 2026 (newest): n=0 model flag - | pipeline flag -
+errors: 0 []

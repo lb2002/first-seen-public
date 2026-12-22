@@ -1,0 +1,5 @@
+
+set                                           n    routed  hardFact  staticWarn
+npm/malicious/osv_blind                       5     60.0%     60.0%        0.0%   judged=5 model:flag 80.0% block 60.0% | pipeline:flag 60.0% block 60.0% +floor 60.0%
+malicious from 2026 (newest): n=5 model flag 80.0% | pipeline flag 60.0% +floor 60.0%
+errors: 0 []

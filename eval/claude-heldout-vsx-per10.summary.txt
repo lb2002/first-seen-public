@@ -1,0 +1,6 @@
+
+set                                           n    routed  hardFact  staticWarn
+openvsx/malicious/compromised_lib             1      0.0%      0.0%        0.0%   judged=0 model:flag - block - | pipeline:flag 0.0% block 0.0% +floor 0.0%
+openvsx/malicious/malicious_intent           10     50.0%     30.0%       10.0%   judged=5 model:flag 40.0% block 20.0% | pipeline:flag 20.0% block 10.0% +floor 20.0%
+malicious from 2026 (newest): n=0 model flag - | pipeline flag - +floor -
+errors: 0 []

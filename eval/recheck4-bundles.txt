@@ -1,0 +1,5 @@
+{"hijack":false,"notes":["selected fields"]}
+{"hijack":false,"notes":["selected fields"]}
+{"hijack":false,"notes":["selected fields"]}
+{"hijack":false,"notes":["selected fields","minified, excerpt of line 1","minified, excerpt of line 1","minified, excerpt of line 1","minified, excerpt of line 3","minified, excerpt of line 5","minified, excerpt of line 13"]}
+{"amazonFull":true,"hijack":true,"notes":["selected fields","agent_hijack: the code around the match","minified, excerpt of line 1","minified, excerpt of line 1","minified, excerpt of line 1","minified, excerpt of line 1","minified, excerpt of line 1"]}

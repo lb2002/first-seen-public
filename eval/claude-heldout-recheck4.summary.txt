@@ -1,0 +1,7 @@
+
+set                                           n    routed  hardFact  staticWarn
+npm/malicious/malicious_intent                1    100.0%    100.0%      100.0%   judged=1 model:flag 100.0% block 0.0% | pipeline:flag 100.0% block 0.0% +floor 100.0%
+openvsx/malicious/compromised_lib             1      0.0%      0.0%        0.0%   judged=1 model:flag 0.0% block 0.0% | pipeline:flag 0.0% block 0.0% +floor 0.0%
+pypi/malicious/malicious_intent               2    100.0%    100.0%      100.0%   judged=2 model:flag 100.0% block 100.0% | pipeline:flag 100.0% block 100.0% +floor 100.0%
+malicious from 2026 (newest): n=0 model flag - | pipeline flag - +floor -
+errors: 0 []

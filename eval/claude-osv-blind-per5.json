@@ -1,0 +1,193 @@
+{
+ "at": "2026-12-17T14:20:35.171Z",
+ "summary": {
+  "npm/malicious/osv_blind": {
+   "n": 5,
+   "routed": 3,
+   "hardFact": 3,
+   "staticWarn": 0,
+   "judged": 5,
+   "modelFlag": 4,
+   "modelBlock": 3,
+   "pipeFlag": 3,
+   "pipeBlock": 3,
+   "floorFlag": 3
+  }
+ },
+ "rows": [
+  {
+   "ecosystem": "npm",
+   "name": "cedarwyn-stone",
+   "version": "1.0.0",
+   "label": "malicious",
+   "kind": "osv_blind",
+   "year": 2026,
+   "group": null,
+   "triageScore": 7,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.8,
+    "category": "spam",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "When loaded in a browser, the package main file sends mobile visitors (window width under 500) to a lendfino.us affiliate URL after 100ms. It does nothing else. This is a hidden redirect used for traf"
+   },
+   "rules": [
+    "redirect_hijack"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "redirect_hijack"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "marshvale-lichen",
+   "version": "1.0.0",
+   "label": "malicious",
+   "kind": "osv_blind",
+   "year": 2026,
+   "group": null,
+   "triageScore": 7,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.85,
+    "category": "spam",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "On import in a browser, the package checks for a small screen (width under 500px). It then redirects the page to hi.loveefood.email, a spam or affiliate URL. It has no legitimate library function. Thi"
+   },
+   "rules": [
+    "redirect_hijack"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "redirect_hijack"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "willow-fern-web",
+   "version": "1.0.1",
+   "label": "malicious",
+   "kind": "osv_blind",
+   "year": 2026,
+   "group": null,
+   "triageScore": 3,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "suspicious",
+    "confidence": 0.6,
+    "category": "spam",
+    "ok": true,
+    "flagged": true,
+    "block": false,
+    "summary": "Static web-proxy site (Scramjet and libcurl transport, service worker, wasm) published under a decoy name with no code entry point. It uses the registry as hosting. Installing it does not harm the use"
+   },
+   "rules": [
+    "dynamic_eval",
+    "high_entropy_blob",
+    "network_call",
+    "oversized_code",
+    "secret_paths"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link"
+   ],
+   "routed": false,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "npm",
+   "name": "velvet-iris-web",
+   "version": "1.0.0",
+   "label": "malicious",
+   "kind": "osv_blind",
+   "year": 2026,
+   "group": null,
+   "triageScore": 9,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.8,
+    "category": "spam",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "This is a Scramjet/Epoxy web-proxy kit published under a decoy name. It has no code entry point and uses npm and jsDelivr as free hosting. It has a \"carrier\" manifest and a rotating-location update me"
+   },
+   "rules": [
+    "dynamic_eval",
+    "high_entropy_blob",
+    "network_call",
+    "oversized_code",
+    "proxy_carrier",
+    "secret_paths"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "proxy_carrier"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@expofp/floorplan",
+   "version": "3.73.2",
+   "label": "malicious",
+   "kind": "osv_blind",
+   "year": 2026,
+   "group": null,
+   "triageScore": 0,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "benign",
+    "confidence": 0.8,
+    "category": "none",
+    "ok": true,
+    "flagged": false,
+    "block": false,
+    "summary": "Large mapping/floorplan SDK from expofp. Visible network calls are its own data fetches, a GDPR check, and analytics posts with no secrets or host data. Only weak hint is an unpinned git dependency, w"
+   },
+   "rules": [
+    "network_call",
+    "secret_paths"
+   ],
+   "prevNote": null,
+   "signals": [],
+   "routed": false,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  }
+ ]
+}

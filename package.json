@@ -1,0 +1,30 @@
+{
+  "name": "first-seen",
+  "version": "0.1.13",
+  "private": true,
+  "description": "First Seen: catches new malware in npm, PyPI, crates, RubyGems, Open VSX, Hugging Face, MCP configs and GitHub Actions, often before a public advisory exists, inside Bitbucket, Jira and Rovo.",
+  "bin": {
+    "first-seen": "bin/first-seen.mjs",
+    "first-seen-agent-guard": "bin/agent-guard.mjs"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "bash scripts/build-bitbucket.sh >/dev/null && node --import ./test/stubs/register.mjs test/forge-e2e.mjs && node --import ./test/stubs/register.mjs --test test/unit/autoticket.test.mjs test/unit/public-check.test.mjs test/unit/allow.test.mjs test/unit/outage.test.mjs && node --test test/unit/autoreport.test.mjs test/unit/ecosystems.test.mjs test/unit/huggingface.test.mjs test/unit/gate.test.mjs test/unit/new-capabilities.test.mjs test/unit/bench.test.mjs test/unit/phantom.test.mjs test/unit/backtest-regressions.test.mjs test/unit/pybuild.test.mjs test/unit/agent-guard.test.mjs test/unit/ots.test.mjs test/unit/takedown.test.mjs test/unit/report-redact.test.mjs test/unit/neighbors.test.mjs test/unit/pypi-changelog.test.mjs test/unit/crates-feed.test.mjs test/unit/scan-pool.test.mjs test/unit/gpu-lanes.test.mjs test/unit/hot.test.mjs test/unit/days.test.mjs test/unit/iocs.test.mjs test/unit/lockfiles.test.mjs test/unit/network-decision.test.mjs test/unit/gguf.test.mjs test/unit/npm-fresh.test.mjs test/unit/requeue.test.mjs test/unit/autofollow.test.mjs test/unit/pypi-coverage.test.mjs test/unit/live-replay.test.mjs test/unit/static-established.test.mjs test/unit/sealed.test.mjs test/unit/pickle-byname.test.mjs test/unit/provenance.test.mjs test/unit/panel.test.mjs test/unit/investigate.test.mjs test/unit/remote-command.test.mjs test/unit/panel-candidates.test.mjs test/unit/hf-budget.test.mjs test/unit/pypi-missing.test.mjs test/unit/http-abort.test.mjs test/unit/queue-bug.test.mjs test/unit/review-1219.test.mjs test/unit/retry-policy.test.mjs test/unit/err-reason.test.mjs test/unit/paste-dep.test.mjs test/unit/big-download.test.mjs",
+    "eval": "node scripts/eval.mjs",
+    "eval:llm": "node scripts/eval-llm.mjs",
+    "monitor": "node monitor/monitor.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@forge/api": "^8.6.0",
+    "@forge/bridge": "^7.5.0",
+    "@forge/events": "^3.0.12",
+    "@forge/kvs": "^2.1.4",
+    "@forge/llm": "^1.1.1",
+    "@forge/react": "^12.6.1",
+    "@forge/resolver": "^2.0.2",
+    "fflate": "^0.8.2",
+    "react": "^18.2.0",
+    "undici": "^7.30.5"
+  }
+}

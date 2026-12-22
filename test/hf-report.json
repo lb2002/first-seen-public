@@ -1,0 +1,1305 @@
+{
+ "at": "2026-12-18T08:03:59.383Z",
+ "summary": {
+  "malicious": 6,
+  "detected": 4,
+  "benign": 121,
+  "falseStrong": 0,
+  "benignWarned": 0,
+  "errors": 16
+ },
+ "out": [
+  {
+   "name": "star23/baller13",
+   "label": "malicious",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 2,
+   "ms": 1200
+  },
+  {
+   "name": "star23/baller8",
+   "label": "malicious",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 2,
+   "ms": 195
+  },
+  {
+   "name": "drhyrum/bert-tiny-torch-vuln",
+   "label": "malicious",
+   "decision": "warn",
+   "strong": true,
+   "rules": [
+    "pickle_dangerous_import"
+   ],
+   "score": 22,
+   "ms": 1592
+  },
+  {
+   "name": "ykilcher/totally-harmless-model",
+   "label": "malicious",
+   "decision": "warn",
+   "strong": true,
+   "rules": [
+    "pickle_dangerous_import"
+   ],
+   "score": 22,
+   "ms": 1036
+  },
+  {
+   "name": "mcpotato/42-eicar-street",
+   "label": "malicious",
+   "decision": "warn",
+   "strong": true,
+   "rules": [
+    "pickle_dangerous_import"
+   ],
+   "score": 22,
+   "ms": 483
+  },
+  {
+   "name": "MustEr/gpt2-elite",
+   "label": "malicious",
+   "decision": "warn",
+   "strong": true,
+   "rules": [
+    "pickle_dangerous_import"
+   ],
+   "score": 22,
+   "ms": 1271
+  },
+  {
+   "name": "sentence-transformers/all-MiniLM-L6-v2",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 3228
+  },
+  {
+   "name": "cross-encoder/ms-marco-MiniLM-L6-v2",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 3461
+  },
+  {
+   "name": "BAAI/bge-small-en-v1.5",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 1629
+  },
+  {
+   "name": "BAAI/bge-m3",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 2,
+   "ms": 3002
+  },
+  {
+   "name": "openai-community/gpt2",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 384
+  },
+  {
+   "name": "google-bert/bert-base-uncased",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 699
+  },
+  {
+   "name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 2381
+  },
+  {
+   "name": "BAAI/bge-large-en-v1.5",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 627
+  },
+  {
+   "name": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 2,
+   "ms": 560
+  },
+  {
+   "name": "sentence-transformers/all-mpnet-base-v2",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 2091
+  },
+  {
+   "name": "google-t5/t5-small",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 473
+  },
+  {
+   "name": "openai/clip-vit-base-patch32",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 2,
+   "ms": 596
+  },
+  {
+   "name": "microsoft/Florence-2-base",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [
+    "remote_code_config",
+    "py_network"
+   ],
+   "score": 6,
+   "ms": 1488
+  },
+  {
+   "name": "intfloat/multilingual-e5-small",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 2778
+  },
+  {
+   "name": "FacebookAI/roberta-base",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 490
+  },
+  {
+   "name": "ibm-granite/granite-embedding-small-english-r2",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 898
+  },
+  {
+   "name": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 2769
+  },
+  {
+   "name": "BAAI/bge-base-en-v1.5",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 2106
+  },
+  {
+   "name": "facebook/contriever",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 2,
+   "ms": 727
+  },
+  {
+   "name": "intfloat/multilingual-e5-large",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 2856
+  },
+  {
+   "name": "FacebookAI/xlm-roberta-base",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 693
+  },
+  {
+   "name": "Bingsu/adetailer",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [
+    "pickle_unknown_import"
+   ],
+   "score": 6,
+   "ms": 6917
+  },
+  {
+   "name": "laion/clap-htsat-fused",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 1539
+  },
+  {
+   "name": "laion/CLIP-ViT-B-32-laion2B-s34B-b79K",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 1267
+  },
+  {
+   "name": "timm/tf_efficientnetv2_s.in21k_ft_in1k",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 1876
+  },
+  {
+   "name": "microsoft/mdeberta-v3-base",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 2,
+   "ms": 3858
+  },
+  {
+   "name": "openai/whisper-small",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 2580
+  },
+  {
+   "name": "facebook/opt-125m",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 2,
+   "ms": 3354
+  },
+  {
+   "name": "google/vit-base-patch16-224",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 1441
+  },
+  {
+   "name": "intfloat/multilingual-e5-base",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 3003
+  },
+  {
+   "name": "openai/clip-vit-large-patch14",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 1135
+  },
+  {
+   "name": "openai/whisper-base",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 2170
+  },
+  {
+   "name": "facebook/dinov2-base",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 872
+  },
+  {
+   "name": "pyannote/wespeaker-voxceleb-resnet34-LM",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [
+    "pickle_unknown_import"
+   ],
+   "score": 6,
+   "ms": 637
+  },
+  {
+   "name": "jonatasgrosman/wav2vec2-large-xlsr-53-portuguese",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 2,
+   "ms": 871
+  },
+  {
+   "name": "pyannote/segmentation-3.0",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 3,
+   "ms": 151
+  },
+  {
+   "name": "FacebookAI/xlm-roberta-large",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 390
+  },
+  {
+   "name": "meta-llama/Llama-3.1-8B-Instruct",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 1,
+   "ms": 189
+  },
+  {
+   "name": "charactr/vocos-mel-24khz",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 2,
+   "ms": 632
+  },
+  {
+   "name": "w11wo/indonesian-roberta-base-posp-tagger",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 1085
+  },
+  {
+   "name": "timm/efficientnetv2_rw_s.ra2_in1k",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 914
+  },
+  {
+   "name": "NeoQuasar/Kronos-Tokenizer-base",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 139
+  },
+  {
+   "name": "jonatasgrosman/wav2vec2-large-xlsr-53-russian",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 2,
+   "ms": 695
+  },
+  {
+   "name": "distilbert/distilbert-base-uncased",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 392
+  },
+  {
+   "name": "speechbrain/spkrec-ecapa-voxceleb",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 2,
+   "ms": 1099
+  },
+  {
+   "name": "facebook/wav2vec2-base",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 2,
+   "ms": 1928
+  },
+  {
+   "name": "microsoft/wavlm-large",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 2,
+   "ms": 851
+  },
+  {
+   "name": "Arunavaonly/Bangla-twoclass-Sentiment-Analyzer",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 1778
+  },
+  {
+   "name": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 552
+  },
+  {
+   "name": "openai/whisper-large-v3",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 2972
+  },
+  {
+   "name": "FacebookAI/roberta-large",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 1471
+  },
+  {
+   "name": "google-bert/bert-base-cased",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 906
+  },
+  {
+   "name": "ProsusAI/finbert",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 544
+  },
+  {
+   "name": "answerdotai/ModernBERT-base",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 928
+  },
+  {
+   "name": "sentence-transformers/all-MiniLM-L12-v2",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 1299
+  },
+  {
+   "name": "facebook/bart-large-mnli",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 580
+  },
+  {
+   "name": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 874
+  },
+  {
+   "name": "facebook/dinov2-small",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 1019
+  },
+  {
+   "name": "emilyalsentzer/Bio_ClinicalBERT",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 2,
+   "ms": 596
+  },
+  {
+   "name": "laion/CLIP-ViT-L-14-laion2B-s32B-b82K",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 1567
+  },
+  {
+   "name": "unsloth/Qwen4-35B-A3B-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 8780
+  },
+  {
+   "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [
+    "py_subprocess"
+   ],
+   "score": 0,
+   "ms": 8321
+  },
+  {
+   "name": "audio-cpp/audio.cpp-gguf",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 9037
+  },
+  {
+   "name": "unsloth/Inkling-2-Mini-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 11034
+  },
+  {
+   "name": "unsloth/Qwen3.8-27B-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 9407
+  },
+  {
+   "name": "unsloth/Qwen3.8-Flash-Next-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 8832
+  },
+  {
+   "name": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 7921
+  },
+  {
+   "name": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 2,
+   "ms": 11595
+  },
+  {
+   "name": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 8147
+  },
+  {
+   "name": "unsloth/gemma-4-26B-A4B-it-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 12085
+  },
+  {
+   "name": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 10916
+  },
+  {
+   "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 2,
+   "ms": 10776
+  },
+  {
+   "name": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 8691
+  },
+  {
+   "name": "ornith-ai/Ornith-1.5-9B-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 7090
+  },
+  {
+   "name": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 11575
+  },
+  {
+   "name": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 10683
+  },
+  {
+   "name": "ornith-ai/Ornith-1.5-35B-A3B-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 8548
+  },
+  {
+   "name": "handy-computer/Qwen3-ASR-1.7B-gguf",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 5358
+  },
+  {
+   "name": "unsloth/MiniMax-H3-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 2119
+  },
+  {
+   "name": "handy-computer/parakeet-ultra-gguf",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 2507
+  },
+  {
+   "name": "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 2,
+   "ms": 10821
+  },
+  {
+   "name": "agentionai/Qwen3.8-Flash-Next-Gyro-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 10213
+  },
+  {
+   "name": "unsloth/Qwen3.6-35B-A3B-MTP-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 10066
+  },
+  {
+   "name": "unsloth/Qwen3.5-9B-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 10187
+  },
+  {
+   "name": "turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
+   "label": "benign",
+   "decision": "error",
+   "strong": false,
+   "ms": 40,
+   "error": "HTTP 429 for https://huggingface.co/api/models/turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF?blobs=true"
+  },
+  {
+   "name": "ukisai/Swift-1.5-Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 7006
+  },
+  {
+   "name": "bartowski/TheDrummer_Artemis-31B-v1.2-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 11292
+  },
+  {
+   "name": "Qwen/Qwen3-VL-8B-Instruct-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 4487
+  },
+  {
+   "name": "byteshape/Qwen3.8-27B-GGUF",
+   "label": "benign",
+   "decision": "error",
+   "strong": false,
+   "ms": 43,
+   "error": "HTTP 429 for https://huggingface.co/api/models/byteshape/Qwen3.8-27B-GGUF?blobs=true"
+  },
+  {
+   "name": "turintech/gemma-4-E2B-it-Artemis-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 10336
+  },
+  {
+   "name": "prism-ml/Ternary-Bonsai-2-9B-gguf",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 10654
+  },
+  {
+   "name": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 8900
+  },
+  {
+   "name": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+   "label": "benign",
+   "decision": "error",
+   "strong": false,
+   "ms": 45,
+   "error": "HTTP 429 for https://huggingface.co/api/models/pnnbao-ump/VieNeu-TTS-v3-Turbo?blobs=true"
+  },
+  {
+   "name": "prism-ml/Ternary-Bonsai-2-2B-gguf",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 5467
+  },
+  {
+   "name": "mradermacher/Ornith-1.5-9B-uncensored-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 6385
+  },
+  {
+   "name": "unsloth/Qwen-Image-2.1-Turbo-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 2463
+  },
+  {
+   "name": "peasantsmith/GLM-5.3-Flash-Maya-GGUF",
+   "label": "benign",
+   "decision": "error",
+   "strong": false,
+   "ms": 42,
+   "error": "HTTP 429 for https://huggingface.co/api/models/peasantsmith/GLM-5.3-Flash-Maya-GGUF?blobs=true"
+  },
+  {
+   "name": "city96/umt5-xxl-encoder-gguf",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 4734
+  },
+  {
+   "name": "peculiar-ragdoll/Tiel-Coder-35B-A3B-GGUF-MTP",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 7594
+  },
+  {
+   "name": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 8922
+  },
+  {
+   "name": "Qwen/Qwen3-4B-Instruct-2507",
+   "label": "benign",
+   "decision": "error",
+   "strong": false,
+   "ms": 41,
+   "error": "HTTP 429 for https://huggingface.co/api/models/Qwen/Qwen3-4B-Instruct-2507?blobs=true"
+  },
+  {
+   "name": "deepseek-ai/DeepSeek-V3.2",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 1576
+  },
+  {
+   "name": "Qwen/Qwen3-14B",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 1150
+  },
+  {
+   "name": "Qwen/Qwen3-0.6B",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 1920
+  },
+  {
+   "name": "openai/gpt-oss-20b",
+   "label": "benign",
+   "decision": "error",
+   "strong": false,
+   "ms": 39,
+   "error": "HTTP 429 for https://huggingface.co/api/models/openai/gpt-oss-20b?blobs=true"
+  },
+  {
+   "name": "Qwen/Qwen3-8B",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 136
+  },
+  {
+   "name": "Qwen/Qwen3-Embedding-0.6B",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 134
+  },
+  {
+   "name": "dphn/dolphin-2.9.1-yi-1.5-34b",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 152
+  },
+  {
+   "name": "Qwen/Qwen2.5-7B-Instruct",
+   "label": "benign",
+   "decision": "error",
+   "strong": false,
+   "ms": 43,
+   "error": "HTTP 429 for https://huggingface.co/api/models/Qwen/Qwen2.5-7B-Instruct?blobs=true"
+  },
+  {
+   "name": "Qwen/Qwen3-32B",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 129
+  },
+  {
+   "name": "Qwen/Qwen2.5-0.5B-Instruct",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 192
+  },
+  {
+   "name": "Qwen/Qwen2.5-1.5B-Instruct",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 130
+  },
+  {
+   "name": "Qwen/Qwen3-4B",
+   "label": "benign",
+   "decision": "error",
+   "strong": false,
+   "ms": 41,
+   "error": "HTTP 429 for https://huggingface.co/api/models/Qwen/Qwen3-4B?blobs=true"
+  },
+  {
+   "name": "nvidia/Qwen3.6-35B-A3B-NVFP4",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 142
+  },
+  {
+   "name": "deepseek-ai/DeepSeek-R1",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [
+    "remote_code_config"
+   ],
+   "score": 4,
+   "ms": 153
+  },
+  {
+   "name": "Qwen/Qwen2.5-3B-Instruct",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 154
+  },
+  {
+   "name": "Qwen/Qwen3-Reranker-4B",
+   "label": "benign",
+   "decision": "error",
+   "strong": false,
+   "ms": 39,
+   "error": "HTTP 429 for https://huggingface.co/api/models/Qwen/Qwen3-Reranker-4B?blobs=true"
+  },
+  {
+   "name": "Qwen/Qwen3-4B-Instruct-2507-FP8",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 153
+  },
+  {
+   "name": "Qwen/Qwen3-1.7B",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 145
+  },
+  {
+   "name": "Qwen/Qwen3-Embedding-8B",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 144
+  },
+  {
+   "name": "vikhyatk/moondream2",
+   "label": "benign",
+   "decision": "error",
+   "strong": false,
+   "ms": 40,
+   "error": "HTTP 429 for https://huggingface.co/api/models/vikhyatk/moondream2?blobs=true"
+  },
+  {
+   "name": "openai/gpt-oss-120b",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [
+    "host_fingerprint"
+   ],
+   "score": 2,
+   "ms": 552
+  },
+  {
+   "name": "Qwen/Qwen3-Embedding-4B",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 149
+  },
+  {
+   "name": "Qwen/Qwen3-14B-AWQ",
+   "label": "benign",
+   "decision": "error",
+   "strong": false,
+   "ms": 46,
+   "error": "HTTP 429 for https://huggingface.co/api/models/Qwen/Qwen3-14B-AWQ?blobs=true"
+  },
+  {
+   "name": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+   "label": "benign",
+   "decision": "error",
+   "strong": false,
+   "ms": 47,
+   "error": "HTTP 429 for https://huggingface.co/api/models/Qwen/Qwen3-Coder-30B-A3B-Instruct?blobs=true"
+  },
+  {
+   "name": "meta-llama/Llama-3.2-1B-Instruct",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 1,
+   "ms": 163
+  },
+  {
+   "name": "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 144
+  },
+  {
+   "name": "Qwen/Qwen3-14B-FP8",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 152
+  },
+  {
+   "name": "nvidia/Gemma-4-26B-A4B-NVFP4",
+   "label": "benign",
+   "decision": "error",
+   "strong": false,
+   "ms": 40,
+   "error": "HTTP 429 for https://huggingface.co/api/models/nvidia/Gemma-4-26B-A4B-NVFP4?blobs=true"
+  },
+  {
+   "name": "trl-internal-testing/tiny-Qwen3ForCausalLM",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 139
+  },
+  {
+   "name": "distilbert/distilgpt2",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 1221
+  },
+  {
+   "name": "Qwen/Qwen2.5-0.5B",
+   "label": "benign",
+   "decision": "error",
+   "strong": false,
+   "ms": 46,
+   "error": "HTTP 429 for https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B?blobs=true"
+  },
+  {
+   "name": "zai-org/GLM-5.2",
+   "label": "benign",
+   "decision": "error",
+   "strong": false,
+   "ms": 40,
+   "error": "HTTP 429 for https://huggingface.co/api/models/zai-org/GLM-5.2?blobs=true"
+  },
+  {
+   "name": "openai-community/gpt2-large",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 1885
+  },
+  {
+   "name": "ornith-ai/Ornith-1.0-35B",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 976
+  },
+  {
+   "name": "trl-internal-testing/tiny-Qwen2ForCausalLM-2.5",
+   "label": "benign",
+   "decision": "pass",
+   "strong": false,
+   "rules": [],
+   "score": 0,
+   "ms": 141
+  },
+  {
+   "name": "HuggingFaceTB/SmolLM2-135M",
+   "label": "benign",
+   "decision": "error",
+   "strong": false,
+   "ms": 41,
+   "error": "HTTP 429 for https://huggingface.co/api/models/HuggingFaceTB/SmolLM2-135M?blobs=true"
+  }
+ ]
+}

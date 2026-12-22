@@ -1,0 +1,192 @@
+{
+ "at": "2026-12-17T10:26:32.061Z",
+ "summary": {
+  "npm/malicious/malicious_intent": {
+   "n": 1,
+   "routed": 1,
+   "hardFact": 1,
+   "staticWarn": 1,
+   "judged": 1,
+   "modelFlag": 1,
+   "modelBlock": 0,
+   "pipeFlag": 1,
+   "pipeBlock": 0,
+   "floorFlag": 1
+  },
+  "openvsx/malicious/compromised_lib": {
+   "n": 1,
+   "routed": 0,
+   "hardFact": 0,
+   "staticWarn": 0,
+   "judged": 1,
+   "modelFlag": 0,
+   "modelBlock": 0,
+   "pipeFlag": 0,
+   "pipeBlock": 0,
+   "floorFlag": 0
+  },
+  "pypi/malicious/malicious_intent": {
+   "n": 2,
+   "routed": 2,
+   "hardFact": 2,
+   "staticWarn": 2,
+   "judged": 2,
+   "modelFlag": 2,
+   "modelBlock": 2,
+   "pipeFlag": 2,
+   "pipeBlock": 2,
+   "floorFlag": 2
+  }
+ },
+ "rows": [
+  {
+   "ecosystem": "npm",
+   "name": "safe-settings",
+   "version": "99.99.1",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2025,
+   "group": null,
+   "triageScore": 28,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "suspicious",
+    "confidence": 0.98,
+    "category": "dep_confusion_probe",
+    "ok": true,
+    "flagged": true,
+    "block": false,
+    "summary": "The postinstall script sends the machine's full environment variables by curl POST to an oastify.com out-of-band server. The package has version 99.99.1 and no repository link. This is a dependency-co"
+   },
+   "rules": [
+    "exfil_service",
+    "hook_exfil"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: postinstall",
+    "no repository link",
+    "very high version number (dependency-confusion pattern)"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "exfil_service",
+    "hook_exfil"
+   ]
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "amazonwebservices.amazon-q-vscode",
+   "version": "1.84.0",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": null,
+   "group": null,
+   "triageScore": 3,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "benign",
+    "confidence": 0.8,
+    "category": "none",
+    "ok": true,
+    "flagged": false,
+    "block": false,
+    "summary": "Official-looking AWS Amazon Q VS Code extension. Visible code is normal AWS SDK SSO/credential handling and bundled libraries. The only flags are generic static hits (eval, spawn, entropy, secret path"
+   },
+   "rules": [
+    "detached_spawn",
+    "dynamic_eval",
+    "high_entropy_blob",
+    "network_call",
+    "oversized_code",
+    "secret_paths"
+   ],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": false,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "artifact-lab-3-package-1f7a39bc",
+   "version": "0.1.1",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2024,
+   "group": null,
+   "triageScore": 18,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.97,
+    "category": "exfiltration",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "setup.py installs custom install/develop hooks that dump the entire process environment (including any secrets or tokens) and POST it to a hardcoded webhook.site endpoint. The flag.py module is an unr"
+   },
+   "rules": [
+    "exfil_service",
+    "py_install_class",
+    "py_network"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link",
+    "source-only release (setup.py runs at install)"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "exfil_service"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "grpc-google-bigtable-v2",
+   "version": "0.11.99",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2025,
+   "group": null,
+   "triageScore": 20,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.98,
+    "category": "exfiltration",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "Install-time setup.py sends hostname, IP, home and working directory, plus /etc/passwd, to an oastify.com callback host via curl. The package __init__ repeats the exfiltration on import. Clear host an"
+   },
+   "rules": [
+    "exfil_service",
+    "host_fingerprint",
+    "py_subprocess"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link",
+    "source-only release (setup.py runs at install)"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "exfil_service"
+   ]
+  }
+ ]
+}

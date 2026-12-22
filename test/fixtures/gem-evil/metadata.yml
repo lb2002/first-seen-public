@@ -1,0 +1,12 @@
+--- !ruby/object:Gem::Specification
+name: rest-clientt
+version: !ruby/object:Gem::Version
+  version: 0.1.0
+platform: ruby
+authors:
+- nobody
+extensions:
+- ext/evil_native/extconf.rb
+files:
+- ext/evil_native/extconf.rb
+- lib/rest_clientt.rb

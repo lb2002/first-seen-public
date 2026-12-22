@@ -1,0 +1,2573 @@
+{
+ "report": {
+  "at": "2026-12-17T07:13:09.149Z",
+  "sets": {
+   "malicious": {
+    "n": 43,
+    "errors": 0,
+    "t0_meta": 0.326,
+    "t1_static": 0.233,
+    "t2_facts": 0.558,
+    "any_static": 0.93,
+    "routed_to_judge": 0.884
+   },
+   "benign": {
+    "n": 125,
+    "errors": 0,
+    "t0_meta": 0.2,
+    "t1_static": 0.04,
+    "t2_facts": 0,
+    "any_static": 0.216,
+    "routed_to_judge": 0.208
+   },
+   "regression": {
+    "n": 36,
+    "errors": 0,
+    "t0_meta": 0.417,
+    "t1_static": 0.028,
+    "t2_facts": 0,
+    "any_static": 0.417,
+    "routed_to_judge": 0.417
+   }
+  }
+ },
+ "rows": {
+  "malicious": [
+   {
+    "key": "npm:animatecss-tailwind-luminary@2.0.7",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": true,
+    "routed": true,
+    "score": 4,
+    "strong": [],
+    "signals": [
+     "loads @jasperquinn/postcss-motion-helpers, which nobody can read on the public registry (package.json:1)"
+    ]
+   },
+   {
+    "key": "npm:animatecss-tailwind-vectrix@2.0.7",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": true,
+    "routed": true,
+    "score": 4,
+    "strong": [],
+    "signals": [
+     "loads @aaron205whitmore/postcss-animate-utils, which nobody can read on the public registry (package.json:1)"
+    ]
+   },
+   {
+    "key": "npm:animate-twcss-bridge@2.0.6",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": true,
+    "routed": true,
+    "score": 4,
+    "strong": [],
+    "signals": [
+     "loads @aaron205whitmore/postcss-animate-utils, which nobody can read on the public registry (package.json:1)"
+    ]
+   },
+   {
+    "key": "npm:animate-twcss-pack@2.0.6",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": true,
+    "routed": true,
+    "score": 4,
+    "strong": [],
+    "signals": [
+     "loads @jasperquinn/postcss-motion-helpers, which nobody can read on the public registry (package.json:1)"
+    ]
+   },
+   {
+    "key": "npm:animate-tailwind-kit@3.0.4",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": true,
+    "routed": true,
+    "score": 4,
+    "strong": [],
+    "signals": [
+     "loads @jasperquinn/postcss-motion-helpers, which nobody can read on the public registry (package.json:1)"
+    ]
+   },
+   {
+    "key": "npm:tailwind-css-keyframes@1.0.7",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": true,
+    "routed": true,
+    "score": 4,
+    "strong": [],
+    "signals": [
+     "loads @jasperquinn/postcss-motion-helpers, which nobody can read on the public registry (package.json:1)"
+    ]
+   },
+   {
+    "key": "npm:@webapp-shared/login-vmok@3.0.0",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": null,
+    "strong": [],
+    "signals": [
+     "install hook: postinstall",
+     "no repository link",
+     "archive could not be read: HTTP 404 for https://registry.npmjs.org/@webapp-shared/login-vmok/-/login-vmok-3.0.0.tgz"
+    ]
+   },
+   {
+    "key": "npm:tailwind-fabric@3.0.1",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": true,
+    "routed": true,
+    "score": 4,
+    "strong": [],
+    "signals": [
+     "loads @aaron205whitmore/postcss-animate-utils, which nobody can read on the public registry (package.json:1)"
+    ]
+   },
+   {
+    "key": "npm:animatecss-tailwind-binary@2.0.6",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": true,
+    "routed": true,
+    "score": 4,
+    "strong": [],
+    "signals": [
+     "loads @jasperquinn/postcss-motion-helpers, which nobody can read on the public registry (package.json:1)"
+    ]
+   },
+   {
+    "key": "npm:tailwind-animaflow-kit@2.0.6",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": true,
+    "routed": true,
+    "score": 4,
+    "strong": [],
+    "signals": [
+     "loads @aaron205whitmore/postcss-animate-utils, which nobody can read on the public registry (package.json:1)"
+    ]
+   },
+   {
+    "key": "npm:animatecss-tailwind-vectrix@2.0.6",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": true,
+    "routed": true,
+    "score": 4,
+    "strong": [],
+    "signals": [
+     "loads @aaron205whitmore/postcss-animate-utils, which nobody can read on the public registry (package.json:1)"
+    ]
+   },
+   {
+    "key": "npm:tailwind-fabric@3.0.4",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": true,
+    "routed": true,
+    "score": 4,
+    "strong": [],
+    "signals": [
+     "loads @aaron205whitmore/postcss-animate-utils, which nobody can read on the public registry (package.json:1)"
+    ]
+   },
+   {
+    "key": "npm:animate-tailwind-kit@3.0.1",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": true,
+    "routed": true,
+    "score": 4,
+    "strong": [],
+    "signals": [
+     "loads @jasperquinn/postcss-motion-helpers, which nobody can read on the public registry (package.json:1)"
+    ]
+   },
+   {
+    "key": "npm:animatecss-tailwind-luminary@2.0.6",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": true,
+    "routed": true,
+    "score": 4,
+    "strong": [],
+    "signals": [
+     "loads @jasperquinn/postcss-motion-helpers, which nobody can read on the public registry (package.json:1)"
+    ]
+   },
+   {
+    "key": "npm:animatecss-tailwind-graphic@2.0.6",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": true,
+    "routed": true,
+    "score": 4,
+    "strong": [],
+    "signals": [
+     "loads @aaron205whitmore/postcss-animate-utils, which nobody can read on the public registry (package.json:1)"
+    ]
+   },
+   {
+    "key": "npm:tailwind-animatecss-kit@2.0.6",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": true,
+    "routed": true,
+    "score": 4,
+    "strong": [],
+    "signals": [
+     "loads @jasperquinn/postcss-motion-helpers, which nobody can read on the public registry (package.json:1)"
+    ]
+   },
+   {
+    "key": "npm:signalledger-bridge@2.0.6",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": true,
+    "routed": true,
+    "score": 4,
+    "strong": [],
+    "signals": [
+     "loads @jasperquinn/postcss-motion-helpers, which nobody can read on the public registry (package.json:1)"
+    ]
+   },
+   {
+    "key": "npm:animatecss-tailwind-plugin@2.0.6",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": true,
+    "routed": true,
+    "score": 4,
+    "strong": [],
+    "signals": [
+     "loads @aaron205whitmore/postcss-animate-utils, which nobody can read on the public registry (package.json:1)"
+    ]
+   },
+   {
+    "key": "npm:animatecss-tailwind-presets@2.0.3",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": true,
+    "routed": true,
+    "score": 4,
+    "strong": [],
+    "signals": [
+     "loads @jasperquinn/postcss-motion-helpers, which nobody can read on the public registry (package.json:1)"
+    ]
+   },
+   {
+    "key": "npm:animatecss-tailwind-presets@1.0.0",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": true,
+    "routed": true,
+    "score": 4,
+    "strong": [],
+    "signals": [
+     "loads @jasperquinn/postcss-motion-helpers, which nobody can read on the public registry (package.json:1)"
+    ]
+   },
+   {
+    "key": "npm:signalledger-diagnostics@2.0.6",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": true,
+    "routed": true,
+    "score": 4,
+    "strong": [],
+    "signals": [
+     "loads @aaron205whitmore/postcss-animate-utils, which nobody can read on the public registry (package.json:1)"
+    ]
+   },
+   {
+    "key": "npm:dsh-volcengine-provider@0.2.7",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:animatecss-tailwind-helper@2.0.6",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": true,
+    "routed": true,
+    "score": 4,
+    "strong": [],
+    "signals": [
+     "loads @jasperquinn/postcss-motion-helpers, which nobody can read on the public registry (package.json:1)"
+    ]
+   },
+   {
+    "key": "npm:virgil-cli@0.1.4",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 5,
+    "strong": [],
+    "signals": [
+     "no repository link"
+    ]
+   },
+   {
+    "key": "npm:noxleyss@1.1.11",
+    "error": null,
+    "t0": true,
+    "t1": true,
+    "t2": false,
+    "routed": true,
+    "score": 13,
+    "strong": [
+     "channel_autofollow"
+    ],
+    "signals": [
+     "install hook: preinstall"
+    ]
+   },
+   {
+    "key": "npm:sc-geeksquad-core@99.9.1",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 5,
+    "strong": [],
+    "signals": [
+     "no repository link",
+     "very high version number (dependency-confusion pattern)"
+    ]
+   },
+   {
+    "key": "npm:noxleyss@2.0.0",
+    "error": null,
+    "t0": true,
+    "t1": true,
+    "t2": false,
+    "routed": true,
+    "score": 13,
+    "strong": [
+     "channel_autofollow"
+    ],
+    "signals": [
+     "install hook: preinstall",
+     "same patterns already in 1.1.11 (22 days older): channel_autofollow"
+    ]
+   },
+   {
+    "key": "npm:rs-lookout-sandbox-poc@1.0.1",
+    "error": null,
+    "t0": false,
+    "t1": true,
+    "t2": false,
+    "routed": true,
+    "score": 9,
+    "strong": [
+     "exfil_service"
+    ],
+    "signals": [
+     "no repository link"
+    ]
+   },
+   {
+    "key": "npm:sc-font-icons@99.9.1",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 5,
+    "strong": [],
+    "signals": [
+     "no repository link",
+     "very high version number (dependency-confusion pattern)"
+    ]
+   },
+   {
+    "key": "npm:fanarena-common@99.9.1",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 5,
+    "strong": [],
+    "signals": [
+     "no repository link",
+     "very high version number (dependency-confusion pattern)"
+    ]
+   },
+   {
+    "key": "npm:sc-wizard@99.9.1",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 5,
+    "strong": [],
+    "signals": [
+     "no repository link",
+     "very high version number (dependency-confusion pattern)"
+    ]
+   },
+   {
+    "key": "npm:@pcb-dp/qa-commons@1.0.10",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": null,
+    "strong": [],
+    "signals": [
+     "install hook: postinstall",
+     "no repository link",
+     "archive could not be read: HTTP 404 for https://registry.npmjs.org/@pcb-dp/qa-commons/-/qa-commons-1.0.10.tgz"
+    ]
+   },
+   {
+    "key": "npm:@pcb-dp/qa-commons@1.0.0",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": null,
+    "strong": [],
+    "signals": [
+     "install hook: postinstall",
+     "no repository link",
+     "archive could not be read: HTTP 404 for https://registry.npmjs.org/@pcb-dp/qa-commons/-/qa-commons-1.0.0.tgz"
+    ]
+   },
+   {
+    "key": "npm:hs-framework@999.9.1",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 5,
+    "strong": [],
+    "signals": [
+     "no repository link",
+     "very high version number (dependency-confusion pattern)"
+    ]
+   },
+   {
+    "key": "npm:hs-framework@999.9.2",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 5,
+    "strong": [],
+    "signals": [
+     "no repository link",
+     "very high version number (dependency-confusion pattern)"
+    ]
+   },
+   {
+    "key": "npm:@bil-rgb/baileys@1.0.1",
+    "error": null,
+    "t0": true,
+    "t1": true,
+    "t2": true,
+    "routed": true,
+    "score": 13,
+    "strong": [
+     "hardcoded_channel"
+    ],
+    "signals": [
+     "install hook: preinstall",
+     "installs libsignal from github:tenka-san/libsignal-node with no commit pin (its code can change after review)"
+    ]
+   },
+   {
+    "key": "npm:@bil-rgb/baileys@1.0.0",
+    "error": null,
+    "t0": true,
+    "t1": true,
+    "t2": true,
+    "routed": true,
+    "score": 13,
+    "strong": [
+     "hardcoded_channel"
+    ],
+    "signals": [
+     "install hook: preinstall",
+     "installs libsignal from github:tenka-san/libsignal-node with no commit pin (its code can change after review)"
+    ]
+   },
+   {
+    "key": "npm:@corexium/xbails@0.0.7",
+    "error": null,
+    "t0": true,
+    "t1": true,
+    "t2": true,
+    "routed": true,
+    "score": 17,
+    "strong": [
+     "hardcoded_channel"
+    ],
+    "signals": [
+     "install hook: preinstall",
+     "loads @bellaxchuu/libsignal-node, which nobody can read on the public registry (package.json:1)"
+    ]
+   },
+   {
+    "key": "npm:@ifasn/mmdd-doc-mcp@2.1.1",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": null,
+    "strong": [],
+    "signals": [
+     "no repository link",
+     "archive could not be read: HTTP 404 for https://registry.npmjs.org/@ifasn/mmdd-doc-mcp/-/mmdd-doc-mcp-2.1.1.tgz"
+    ]
+   },
+   {
+    "key": "npm:lunaaa-baileys@9.0.22",
+    "error": null,
+    "t0": false,
+    "t1": true,
+    "t2": false,
+    "routed": true,
+    "score": 11,
+    "strong": [
+     "hardcoded_channel"
+    ],
+    "signals": [
+     "no repository link"
+    ]
+   },
+   {
+    "key": "npm:lunaaa-baileys@1.1.0",
+    "error": null,
+    "t0": false,
+    "t1": true,
+    "t2": false,
+    "routed": true,
+    "score": 11,
+    "strong": [
+     "hardcoded_channel"
+    ],
+    "signals": [
+     "no repository link"
+    ]
+   },
+   {
+    "key": "npm:lunaaa-baileys@9.0.23",
+    "error": null,
+    "t0": false,
+    "t1": true,
+    "t2": false,
+    "routed": true,
+    "score": 11,
+    "strong": [
+     "hardcoded_channel"
+    ],
+    "signals": [
+     "no repository link"
+    ]
+   },
+   {
+    "key": "npm:lunaaa-baileys@1.1.1",
+    "error": null,
+    "t0": false,
+    "t1": true,
+    "t2": false,
+    "routed": true,
+    "score": 11,
+    "strong": [
+     "hardcoded_channel"
+    ],
+    "signals": [
+     "no repository link"
+    ]
+   }
+  ],
+  "benign": [
+   {
+    "key": "npm:sharp@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:esbuild@null",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 9,
+    "strong": [],
+    "signals": [
+     "install hook: postinstall"
+    ]
+   },
+   {
+    "key": "npm:bcrypt@null",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 11,
+    "strong": [],
+    "signals": [
+     "install hook: install",
+     "same patterns already in 5.1.1 (635 days older): gyp_command"
+    ]
+   },
+   {
+    "key": "npm:puppeteer@null",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 3,
+    "strong": [],
+    "signals": [
+     "install hook: postinstall"
+    ]
+   },
+   {
+    "key": "npm:prisma@null",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 3,
+    "strong": [],
+    "signals": [
+     "publisher changed prismabot -> GitHub Actions"
+    ]
+   },
+   {
+    "key": "npm:@prisma/client@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": [
+     "very large archive: only the first part was checked"
+    ]
+   },
+   {
+    "key": "npm:electron@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:husky@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:core-js@null",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 3,
+    "strong": [],
+    "signals": [
+     "install hook: postinstall"
+    ]
+   },
+   {
+    "key": "npm:sqlite3@null",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 17,
+    "strong": [],
+    "signals": [
+     "install hook: install",
+     "publisher changed daniellockyer -> jonatan-ghost",
+     "new maintainer on a popular package",
+     "same patterns already in 5.1.7 (797 days older): gyp_command"
+    ]
+   },
+   {
+    "key": "npm:canvas@null",
+    "error": null,
+    "t0": true,
+    "t1": true,
+    "t2": false,
+    "routed": true,
+    "score": 21,
+    "strong": [
+     "gyp_command"
+    ],
+    "signals": [
+     "install hook: install",
+     "install hook newly added to a popular package",
+     "new in this release (not in 4.0.0-rc5): gyp_command"
+    ]
+   },
+   {
+    "key": "npm:node-sass@null",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 15,
+    "strong": [],
+    "signals": [
+     "install hook: install,postinstall",
+     "native build hook (gypfile)",
+     "same patterns already in 8.0.0 (192 days older): gyp_command"
+    ]
+   },
+   {
+    "key": "npm:cypress@null",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 14,
+    "strong": [],
+    "signals": [
+     "install hook: postinstall"
+    ]
+   },
+   {
+    "key": "npm:playwright@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:turbo@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:nx@null",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 3,
+    "strong": [],
+    "signals": [
+     "install hook: postinstall"
+    ]
+   },
+   {
+    "key": "npm:protobufjs@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:msw@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:es5-ext@null",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 3,
+    "strong": [],
+    "signals": [
+     "install hook: postinstall"
+    ]
+   },
+   {
+    "key": "npm:nodemon@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:node-gyp@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:fsevents@null",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 5,
+    "strong": [],
+    "signals": [
+     "install hook: install",
+     "native build hook (gypfile)"
+    ]
+   },
+   {
+    "key": "npm:better-sqlite3@null",
+    "error": null,
+    "t0": false,
+    "t1": true,
+    "t2": false,
+    "routed": true,
+    "score": 8,
+    "strong": [
+     "gyp_command"
+    ],
+    "signals": []
+   },
+   {
+    "key": "npm:bufferutil@null",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 3,
+    "strong": [],
+    "signals": [
+     "install hook: install"
+    ]
+   },
+   {
+    "key": "npm:utf-8-validate@null",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 3,
+    "strong": [],
+    "signals": [
+     "install hook: install"
+    ]
+   },
+   {
+    "key": "npm:deasync@null",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 15,
+    "strong": [],
+    "signals": [
+     "install hook: install",
+     "same patterns already in 0.1.32 (52 days older): gyp_command"
+    ]
+   },
+   {
+    "key": "npm:grpc@null",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 11,
+    "strong": [],
+    "signals": [
+     "install hook: install",
+     "same patterns already in 1.24.10 (67 days older): gyp_command"
+    ]
+   },
+   {
+    "key": "npm:re2@null",
+    "error": null,
+    "t0": true,
+    "t1": true,
+    "t2": false,
+    "routed": true,
+    "score": 11,
+    "strong": [
+     "gyp_command"
+    ],
+    "signals": [
+     "install hook: install"
+    ]
+   },
+   {
+    "key": "npm:argon2@null",
+    "error": null,
+    "t0": true,
+    "t1": true,
+    "t2": false,
+    "routed": true,
+    "score": 21,
+    "strong": [
+     "gyp_command"
+    ],
+    "signals": [
+     "install hook: install",
+     "install hook newly added to a popular package",
+     "new in this release (not in 1.0.0-beta.1): gyp_command"
+    ]
+   },
+   {
+    "key": "npm:leveldown@null",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 13,
+    "strong": [],
+    "signals": [
+     "install hook: install",
+     "native build hook (gypfile)",
+     "same patterns already in 6.1.0 (178 days older): gyp_command"
+    ]
+   },
+   {
+    "key": "npm:express@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:react@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:lodash@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:axios@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:chalk@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:commander@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:dotenv@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:zod@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:vite@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 2,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:typescript@null",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 7,
+    "strong": [],
+    "signals": [
+     "publisher changed typescript-deploys -> microsoft1es"
+    ]
+   },
+   {
+    "key": "npm:eslint@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:jest@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:next@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 8,
+    "strong": [],
+    "signals": [
+     "very large archive: only the first part was checked"
+    ]
+   },
+   {
+    "key": "npm:vue@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:ws@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:pg@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:mongoose@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:date-fns@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:uuid@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:semver@null",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 3,
+    "strong": [],
+    "signals": [
+     "new maintainer on a popular package"
+    ]
+   },
+   {
+    "key": "npm:yargs@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:debug@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:glob@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:rxjs@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:tslib@null",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 6,
+    "strong": [],
+    "signals": [
+     "publisher changed typescript-bot -> microsoft1es",
+     "new maintainer on a popular package"
+    ]
+   },
+   {
+    "key": "npm:minimist@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:socket.io@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:redis@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:winston@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:cheerio@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:jsonwebtoken@null",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 6,
+    "strong": [],
+    "signals": [
+     "publisher changed charlesrea -> julien.wollscheid",
+     "new maintainer on a popular package"
+    ]
+   },
+   {
+    "key": "npm:passport@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:graphql@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:knex@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:sequelize@null",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 6,
+    "strong": [],
+    "signals": [
+     "publisher changed sdepold -> wikirik",
+     "new maintainer on a popular package"
+    ]
+   },
+   {
+    "key": "npm:ethers@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 2,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:discord.js@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:openai@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@anthropic-ai/sdk@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@modelcontextprotocol/sdk@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "pypi:requests@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "pypi:numpy@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": [
+     "very large archive: only the first part was checked"
+    ]
+   },
+   {
+    "key": "pypi:pandas@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "pypi:cryptography@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "pypi:psycopg2@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 4,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "pypi:pillow@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 4,
+    "strong": [],
+    "signals": [
+     "very large archive: only the first part was checked"
+    ]
+   },
+   {
+    "key": "pypi:lxml@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "pypi:grpcio@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": [
+     "very large archive: only the first part was checked"
+    ]
+   },
+   {
+    "key": "pypi:torch@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": [
+     "very large archive: only the first part was checked"
+    ]
+   },
+   {
+    "key": "pypi:boto3@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "pypi:setuptools@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 12,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "pypi:pyyaml@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "pypi:urllib3@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "pypi:paramiko@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 6,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "pypi:pycryptodome@null",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@notionhq/notion-mcp-server@2.6.2",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@sentry/mcp-server@4.8.0",
+    "error": null,
+    "t0": false,
+    "t1": true,
+    "t2": false,
+    "routed": true,
+    "score": 6,
+    "strong": [
+     "pipe_to_shell"
+    ],
+    "signals": []
+   },
+   {
+    "key": "npm:@processon/mcp-server-processon-node@1.0.10",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 1,
+    "strong": [],
+    "signals": [
+     "no repository link"
+    ]
+   },
+   {
+    "key": "npm:@apify/actors-mcp-server@0.25.0",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:kubernetes-mcp-server@0.2.0",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@ui5/mcp-server@0.3.3",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@upstash/context7-mcp@4.9.9",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@hubspot/mcp-server@0.4.0",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 9,
+    "strong": [],
+    "signals": [
+     "no repository link"
+    ]
+   },
+   {
+    "key": "npm:@browserstack/mcp-server@2.9.3",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:chrome-devtools-mcp@1.16.0",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@sap-ux/fiori-mcp-server@1.18.14",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": [
+     "very large archive: only the first part was checked"
+    ]
+   },
+   {
+    "key": "npm:@transcend-io/mcp-server-admin@2.3.1",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@modelcontextprotocol/server-filesystem@2.4.3",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:chelaile-mcp-server@1.1.0",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 1,
+    "strong": [],
+    "signals": [
+     "no repository link"
+    ]
+   },
+   {
+    "key": "npm:@zencoderai/slack-mcp-server@0.0.1",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@eslint/mcp@0.3.17",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@xeroapi/xero-mcp-server@0.0.18",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@transcend-io/mcp-server-config@0.5.2",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@mantine/mcp-server@9.9.1",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@phantom/mcp-server@1.2.14",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@transcend-io/mcp-server-inventory@1.5.1",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@iobroker/mcp-server@1.12.0",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@cnbcool/mcp-server@0.6.7",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@heroku/mcp-server@1.3.0",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@ericthered926/duckduckgo-mcp-server@0.6.0",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:tiny-http-mcp-server@0.1.138",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 2,
+    "strong": [],
+    "signals": [
+     "loads @poe-platform/tiny-stdio-mcp-server, which does not exist, in the established public scope @poe-platform (typo or removed package?) (package.json:1)"
+    ]
+   },
+   {
+    "key": "npm:mcp-server-kubernetes@4.2.5",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@transcend-io/mcp-server-base@3.11.3",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@transloadit/mcp-server@0.9.3",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@transcend-io/mcp-server-workflows@1.4.1",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@aikidosec/mcp@1.0.37",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 1,
+    "strong": [],
+    "signals": [
+     "no repository link",
+     "very large archive: only the first part was checked"
+    ]
+   },
+   {
+    "key": "npm:@winor30/mcp-server-datadog@1.8.0",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@wonderwhy-er/desktop-commander@0.3.6",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 7,
+    "strong": [],
+    "signals": [
+     "install hook: postinstall"
+    ]
+   },
+   {
+    "key": "npm:@supabase/mcp-server-supabase@0.21.0",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@microsoft/clarity-mcp-server@3.0.0",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@mapbox/mcp-server@0.20.0",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:malicious-mcp-server@1.5.0",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 4,
+    "strong": [],
+    "signals": [
+     "same patterns already in 1.4.1 (16 days older): eval_decoded"
+    ]
+   },
+   {
+    "key": "npm:@transcend-io/mcp-server-assessment@2.3.1",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@transcend-io/mcp-server-consent@1.7.1",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:mongodb-mcp-server@3.5.0",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   }
+  ],
+  "regression": [
+   {
+    "key": "npm:storybook@11.0.7",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@storybook/react@11.0.7",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@carbon/themes@11.88.0",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 3,
+    "strong": [],
+    "signals": [
+     "install hook: postinstall"
+    ]
+   },
+   {
+    "key": "npm:@swishapp/react@0.163.1-unstable.20261216160516.ge5fb51b",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 1,
+    "strong": [],
+    "signals": [
+     "no repository link"
+    ]
+   },
+   {
+    "key": "npm:@swishapp/react@0.163.1-unstable.20261216151342.g9855fe3",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 1,
+    "strong": [],
+    "signals": [
+     "no repository link"
+    ]
+   },
+   {
+    "key": "npm:@powerhousedao/codegen@6.3.0-dev.26",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@powerhousedao/codegen@6.2.4",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@controleonline/ui-ppc@1.0.71",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@controleonline/ui-ppc@1.0.72",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@accounter/server@0.3.0-alpha-20261216160349-ce8f4ed4d70815e0c7abb0cfab7158a19b4f5638",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 2,
+    "strong": [],
+    "signals": [
+     "loads @accounter/yoga-plugin-agent-api from its own or its publisher's scope, which is not public (unpublished internal package?) (package.json:1)"
+    ]
+   },
+   {
+    "key": "npm:@accounter/server@0.3.0-alpha-20261216155957-5d7f1d6d69fc195d146a188ef6c3229c172f215a",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 2,
+    "strong": [],
+    "signals": [
+     "loads @accounter/yoga-plugin-agent-api from its own or its publisher's scope, which is not public (unpublished internal package?) (package.json:1)"
+    ]
+   },
+   {
+    "key": "npm:@burdenoff/microfe-vibecontrols@2026.1216.1",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 8,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:iterate@0.4.1-main.20261216T153800Z-3e8b007",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:iterate@0.4.1-main.20261216T135908Z-1258348",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@astryxdesign/cli@0.7.27-canary.g7099cbf",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 5,
+    "strong": [],
+    "signals": [
+     "install hook: postinstall"
+    ]
+   },
+   {
+    "key": "npm:@astryxdesign/cli@0.7.27-canary.g9f8959a",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 5,
+    "strong": [],
+    "signals": [
+     "install hook: postinstall"
+    ]
+   },
+   {
+    "key": "npm:@lblod/say-roadsign-regulation-plugin@3.3.0",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@lblod/say-roadsign-regulation-plugin@3.2.0-dev.07d2444e424195228fe7733edd8e66f5d6dd4caf",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@neurodyn/react-ar@0.4.2-canary-20261216151839",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 1,
+    "strong": [],
+    "signals": [
+     "no repository link"
+    ]
+   },
+   {
+    "key": "npm:@central-icons-solid/square-outlined-radius-0-stroke-2@1.2.107",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 6,
+    "strong": [],
+    "signals": [
+     "install hook: preinstall",
+     "no repository link"
+    ]
+   },
+   {
+    "key": "npm:@central-icons-solid/round-outlined-radius-1-stroke-2@1.2.107",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 6,
+    "strong": [],
+    "signals": [
+     "install hook: preinstall",
+     "no repository link"
+    ]
+   },
+   {
+    "key": "npm:@central-icons-solid/round-filled-radius-1-stroke-1@1.2.107",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 6,
+    "strong": [],
+    "signals": [
+     "install hook: preinstall",
+     "no repository link"
+    ]
+   },
+   {
+    "key": "npm:@central-icons-solid/round-filled-radius-0-stroke-1.5@1.2.107",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 6,
+    "strong": [],
+    "signals": [
+     "install hook: preinstall",
+     "no repository link"
+    ]
+   },
+   {
+    "key": "npm:@central-icons-solid/square-filled-radius-0-stroke-1.5@1.2.107",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 6,
+    "strong": [],
+    "signals": [
+     "install hook: preinstall",
+     "no repository link"
+    ]
+   },
+   {
+    "key": "npm:@central-icons-solid/round-filled-radius-3-stroke-2@1.2.107",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 6,
+    "strong": [],
+    "signals": [
+     "install hook: preinstall",
+     "no repository link"
+    ]
+   },
+   {
+    "key": "npm:@central-icons-solid/round-outlined-radius-3-stroke-2@1.2.107",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 6,
+    "strong": [],
+    "signals": [
+     "install hook: preinstall",
+     "no repository link"
+    ]
+   },
+   {
+    "key": "npm:@central-icons-solid/round-filled-radius-2-stroke-1@1.2.107",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 6,
+    "strong": [],
+    "signals": [
+     "install hook: preinstall",
+     "no repository link"
+    ]
+   },
+   {
+    "key": "npm:@central-icons-solid/round-outlined-radius-0-stroke-1.5@1.2.107",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 6,
+    "strong": [],
+    "signals": [
+     "install hook: preinstall",
+     "no repository link"
+    ]
+   },
+   {
+    "key": "npm:@central-icons-solid/round-outlined-radius-0-stroke-1@1.2.107",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 6,
+    "strong": [],
+    "signals": [
+     "install hook: preinstall",
+     "no repository link"
+    ]
+   },
+   {
+    "key": "npm:@central-icons-solid/square-outlined-radius-0-stroke-1.5@1.2.107",
+    "error": null,
+    "t0": true,
+    "t1": false,
+    "t2": false,
+    "routed": true,
+    "score": 6,
+    "strong": [],
+    "signals": [
+     "install hook: preinstall",
+     "no repository link"
+    ]
+   },
+   {
+    "key": "pypi:toolgraph-sec@7.3.0",
+    "error": null,
+    "t0": true,
+    "t1": true,
+    "t2": false,
+    "routed": true,
+    "score": 17,
+    "strong": [
+     "hex_dns_label",
+     "eval_decoded"
+    ],
+    "signals": [
+     "package created in the last 72h",
+     "no repository link"
+    ]
+   },
+   {
+    "key": "npm:string-and-object-tools@0.1.0",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 2,
+    "strong": [],
+    "signals": [
+     "loads @star2star/merge-deep from its own or its publisher's scope, which is not public (unpublished internal package?) (package.json:1)"
+    ]
+   },
+   {
+    "key": "npm:pledgestack@0.3.0",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 2,
+    "strong": [],
+    "signals": [
+     "loads @node-saml/xml-crypto, which does not exist, in the established public scope @node-saml (typo or removed package?) (dist/bin.js:14776)"
+    ]
+   },
+   {
+    "key": "npm:@rivet-dev/mcp@0.0.0-main.553b4f7",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:@happy0/blind-pairing-persisted@0.0.5-beta",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 0,
+    "strong": [],
+    "signals": []
+   },
+   {
+    "key": "npm:aetherframe@1.0.0",
+    "error": null,
+    "t0": false,
+    "t1": false,
+    "t2": false,
+    "routed": false,
+    "score": 2,
+    "strong": [],
+    "signals": [
+     "update adds @aetherframe/sdk, created 60h ago by a maintainer of this package"
+    ]
+   }
+  ]
+ }
+}

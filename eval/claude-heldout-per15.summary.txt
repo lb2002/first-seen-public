@@ -1,0 +1,13 @@
+hourly AI limit: waiting 55 min
+hourly AI limit: waiting 55 min
+50/76
+
+set                                           n    routed  hardFact  staticWarn
+npm/malicious/compromised_lib                15     86.7%     86.7%       66.7%   judged=15 model:flag 86.7% block 86.7% | pipeline:flag 86.7% block 86.7% +floor 86.7%
+npm/malicious/malicious_intent               15    100.0%     86.7%       66.7%   judged=15 model:flag 100.0% block 80.0% | pipeline:flag 100.0% block 80.0% +floor 100.0%
+openvsx/malicious/compromised_lib             1    100.0%      0.0%        0.0%   judged=1 model:flag 0.0% block 0.0% | pipeline:flag 0.0% block 0.0% +floor 0.0%
+openvsx/malicious/malicious_intent           15     60.0%     40.0%       26.7%   judged=15 model:flag 73.3% block 53.3% | pipeline:flag 60.0% block 53.3% +floor 60.0%
+pypi/malicious/compromised_lib               15    100.0%     93.3%       60.0%   judged=15 model:flag 100.0% block 93.3% | pipeline:flag 100.0% block 93.3% +floor 100.0%
+pypi/malicious/malicious_intent              15    100.0%     73.3%       80.0%   judged=15 model:flag 100.0% block 86.7% | pipeline:flag 100.0% block 86.7% +floor 100.0%
+malicious from 2026 (newest): n=20 model flag 90.0% | pipeline flag 90.0% +floor 90.0%
+errors: 0 []

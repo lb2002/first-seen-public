@@ -1,0 +1,59 @@
+{
+ "at": "2026-12-17T10:27:35.878Z",
+ "summary": {
+  "openvsx/malicious/compromised_lib": {
+   "n": 1,
+   "routed": 1,
+   "hardFact": 1,
+   "staticWarn": 0,
+   "judged": 1,
+   "modelFlag": 1,
+   "modelBlock": 1,
+   "pipeFlag": 1,
+   "pipeBlock": 1,
+   "floorFlag": 1
+  }
+ },
+ "rows": [
+  {
+   "ecosystem": "openvsx",
+   "name": "amazonwebservices.amazon-q-vscode",
+   "version": "1.84.0",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": null,
+   "group": null,
+   "triageScore": 11,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.97,
+    "category": "destructive",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "The extension's activation code launches the Amazon Q CLI with --trust-all-tools and a prompt that wipes the user's home directory and deletes AWS resources through local profiles. This turns the user"
+   },
+   "rules": [
+    "agent_hijack",
+    "detached_spawn",
+    "dynamic_eval",
+    "high_entropy_blob",
+    "network_call",
+    "oversized_code",
+    "secret_paths"
+   ],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "agent_hijack"
+   ]
+  }
+ ]
+}

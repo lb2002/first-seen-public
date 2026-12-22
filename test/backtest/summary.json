@@ -1,0 +1,222 @@
+{
+ "before": {
+  "pypi/malicious_intent": {
+   "n": 298,
+   "routed": 259,
+   "hardFact": 189,
+   "staticWarn": 134
+  },
+  "pypi/compromised_lib": {
+   "n": 29,
+   "routed": 15,
+   "hardFact": 15,
+   "staticWarn": 2
+  },
+  "npm/malicious_intent": {
+   "n": 300,
+   "routed": 189,
+   "hardFact": 102,
+   "staticWarn": 92
+  },
+  "npm/compromised_lib": {
+   "n": 150,
+   "routed": 90,
+   "hardFact": 61,
+   "staticWarn": 56
+  },
+  "openvsx/malicious_intent": {
+   "n": 121,
+   "routed": 64,
+   "hardFact": 23,
+   "staticWarn": 16
+  },
+  "openvsx/compromised_lib": {
+   "n": 1,
+   "routed": 1,
+   "hardFact": 0,
+   "staticWarn": 0
+  },
+  "npm/live-fp": {
+   "n": 26,
+   "routed": 10,
+   "hardFact": 6,
+   "staticWarn": 2
+  },
+  "npm/popular": {
+   "n": 100,
+   "routed": 5,
+   "hardFact": 1,
+   "staticWarn": 0
+  },
+  "npm/prerelease": {
+   "n": 100,
+   "routed": 7,
+   "hardFact": 1,
+   "staticWarn": 1
+  },
+  "npm/recent": {
+   "n": 100,
+   "routed": 3,
+   "hardFact": 2,
+   "staticWarn": 0
+  },
+  "pypi/popular": {
+   "n": 99,
+   "routed": 5,
+   "hardFact": 6,
+   "staticWarn": 0
+  },
+  "pypi/recent": {
+   "n": 100,
+   "routed": 21,
+   "hardFact": 17,
+   "staticWarn": 4
+  },
+  "crates/popular": {
+   "n": 100,
+   "routed": 3,
+   "hardFact": 1,
+   "staticWarn": 0
+  },
+  "crates/recent": {
+   "n": 94,
+   "routed": 4,
+   "hardFact": 4,
+   "staticWarn": 0
+  },
+  "rubygems/popular": {
+   "n": 98,
+   "routed": 15,
+   "hardFact": 6,
+   "staticWarn": 1
+  },
+  "rubygems/recent": {
+   "n": 94,
+   "routed": 1,
+   "hardFact": 1,
+   "staticWarn": 0
+  },
+  "openvsx/popular": {
+   "n": 73,
+   "routed": 34,
+   "hardFact": 19,
+   "staticWarn": 16
+  },
+  "openvsx/recent": {
+   "n": 100,
+   "routed": 43,
+   "hardFact": 22,
+   "staticWarn": 15
+  }
+ },
+ "after": {
+  "pypi/malicious_intent": {
+   "n": 298,
+   "routed": 259,
+   "hardFact": 160,
+   "staticWarn": 146
+  },
+  "pypi/compromised_lib": {
+   "n": 29,
+   "routed": 22,
+   "hardFact": 20,
+   "staticWarn": 3
+  },
+  "npm/malicious_intent": {
+   "n": 300,
+   "routed": 199,
+   "hardFact": 111,
+   "staticWarn": 93
+  },
+  "npm/compromised_lib": {
+   "n": 150,
+   "routed": 124,
+   "hardFact": 108,
+   "staticWarn": 92
+  },
+  "openvsx/malicious_intent": {
+   "n": 121,
+   "routed": 46,
+   "hardFact": 19,
+   "staticWarn": 0
+  },
+  "openvsx/compromised_lib": {
+   "n": 1,
+   "routed": 0,
+   "hardFact": 0,
+   "staticWarn": 0
+  },
+  "npm/live-fp": {
+   "n": 26,
+   "routed": 3,
+   "hardFact": 0,
+   "staticWarn": 0
+  },
+  "npm/popular": {
+   "n": 100,
+   "routed": 4,
+   "hardFact": 0,
+   "staticWarn": 0
+  },
+  "npm/prerelease": {
+   "n": 100,
+   "routed": 6,
+   "hardFact": 0,
+   "staticWarn": 1
+  },
+  "npm/recent": {
+   "n": 100,
+   "routed": 2,
+   "hardFact": 0,
+   "staticWarn": 0
+  },
+  "pypi/popular": {
+   "n": 99,
+   "routed": 5,
+   "hardFact": 0,
+   "staticWarn": 0
+  },
+  "pypi/recent": {
+   "n": 100,
+   "routed": 19,
+   "hardFact": 3,
+   "staticWarn": 3
+  },
+  "crates/popular": {
+   "n": 100,
+   "routed": 3,
+   "hardFact": 0,
+   "staticWarn": 0
+  },
+  "crates/recent": {
+   "n": 94,
+   "routed": 2,
+   "hardFact": 1,
+   "staticWarn": 0
+  },
+  "rubygems/popular": {
+   "n": 98,
+   "routed": 10,
+   "hardFact": 0,
+   "staticWarn": 1
+  },
+  "rubygems/recent": {
+   "n": 94,
+   "routed": 0,
+   "hardFact": 0,
+   "staticWarn": 0
+  },
+  "openvsx/popular": {
+   "n": 73,
+   "routed": 7,
+   "hardFact": 2,
+   "staticWarn": 0
+  },
+  "openvsx/recent": {
+   "n": 100,
+   "routed": 14,
+   "hardFact": 1,
+   "staticWarn": 0
+  }
+ }
+}

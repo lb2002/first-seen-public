@@ -1,0 +1,13 @@
+{
+  "_note": "Demo PR 9 (f0-errors + .mcp.json + CI workflow, branch SEC-1-support-bot-agent) is linked to SEC-1. freshPackage empty = the newest PyPI upload when the script starts. Edit URLs here before recording. Pages that need a login (Bitbucket, Jira, Rovo) use the Chrome profile in video/.profile: run `node video/scenes.mjs --login` once and sign in by hand.",
+  "bitbucketPr": "https://bitbucket.org/first-seen/first-seen-demo/pull-requests/9",
+  "bitbucketRepo": "https://bitbucket.org/first-seen/first-seen-demo",
+  "jiraIssue": "https://first-seen-dev.atlassian.net/browse/SEC-1",
+  "jiraAdmin": "https://first-seen-dev.atlassian.net/jira/settings/apps/40876ed7-60aa-4523-b5e8-397bf15fd809/b73da939-fb0d-4ac8-9039-cf14fb929b19",
+  "rovo": "https://one-atlas-uatr.atlassian.net/",
+  "findsPage": "https://lb2002.github.io/first-seen-ledger/",
+  "ossfPr": "https://github.com/ossf/malicious-packages/pull/1978",
+  "freshPackage": "",
+  "liveScanned": "",
+  "demoPackage": "f0-errors"
+}

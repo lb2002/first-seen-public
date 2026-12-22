@@ -1,0 +1,2856 @@
+{
+ "at": "2026-12-18T01:02:19.059Z",
+ "summary": {
+  "npm/malicious/compromised_lib": {
+   "n": 15,
+   "routed": 13,
+   "hardFact": 13,
+   "staticWarn": 10,
+   "judged": 15,
+   "modelFlag": 13,
+   "modelBlock": 13,
+   "pipeFlag": 13,
+   "pipeBlock": 13,
+   "floorFlag": 13
+  },
+  "npm/malicious/malicious_intent": {
+   "n": 15,
+   "routed": 15,
+   "hardFact": 13,
+   "staticWarn": 10,
+   "judged": 15,
+   "modelFlag": 15,
+   "modelBlock": 12,
+   "pipeFlag": 15,
+   "pipeBlock": 12,
+   "floorFlag": 15
+  },
+  "openvsx/malicious/compromised_lib": {
+   "n": 1,
+   "routed": 1,
+   "hardFact": 0,
+   "staticWarn": 0,
+   "judged": 1,
+   "modelFlag": 0,
+   "modelBlock": 0,
+   "pipeFlag": 0,
+   "pipeBlock": 0,
+   "floorFlag": 0
+  },
+  "openvsx/malicious/malicious_intent": {
+   "n": 15,
+   "routed": 9,
+   "hardFact": 6,
+   "staticWarn": 4,
+   "judged": 15,
+   "modelFlag": 11,
+   "modelBlock": 8,
+   "pipeFlag": 9,
+   "pipeBlock": 8,
+   "floorFlag": 9
+  },
+  "pypi/malicious/compromised_lib": {
+   "n": 15,
+   "routed": 15,
+   "hardFact": 14,
+   "staticWarn": 9,
+   "judged": 15,
+   "modelFlag": 15,
+   "modelBlock": 14,
+   "pipeFlag": 15,
+   "pipeBlock": 14,
+   "floorFlag": 15
+  },
+  "pypi/malicious/malicious_intent": {
+   "n": 15,
+   "routed": 15,
+   "hardFact": 11,
+   "staticWarn": 12,
+   "judged": 15,
+   "modelFlag": 15,
+   "modelBlock": 13,
+   "pipeFlag": 15,
+   "pipeBlock": 13,
+   "floorFlag": 15
+  }
+ },
+ "rows": [
+  {
+   "ecosystem": "npm",
+   "name": "@quick-start-soft/quick-task-refine",
+   "version": "1.4.2511142126",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2025,
+   "group": null,
+   "triageScore": 30,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "The preinstall hook runs setup_bun.js. It silently installs the Bun runtime with curl|bash and then looks for the binary. That matches the Shai-Hulud-style Bun dropper. The package doesn't need Bun, a"
+   },
+   "rules": [
+    "bun_dropper",
+    "child_process",
+    "host_fingerprint",
+    "pipe_to_shell"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: preinstall",
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "pipe_to_shell",
+    "bun_dropper"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@mastra/engine",
+   "version": "0.1.1",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2026,
+   "group": null,
+   "triageScore": 1,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "benign",
+    "confidence": 0.85,
+    "category": "none",
+    "ok": true,
+    "flagged": false,
+    "block": false,
+    "summary": "Ordinary Mastra Postgres engine package: schema definitions, a drizzle/postgres connection wrapper, and a migration script. No install hooks, no network exfiltration, no obfuscation seen. Only part of"
+   },
+   "rules": [],
+   "prevNote": null,
+   "signals": [
+    "no repository link"
+   ],
+   "routed": false,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "npm",
+   "name": "debug",
+   "version": "4.4.2",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2025,
+   "group": null,
+   "triageScore": 4,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.96,
+    "category": "other",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "debug 4.4.2 matches the compromised release from the September 2025 npm hijack. src/index.js is a large obfuscated blob that hooks XMLHttpRequest and fetch in browsers. It is a crypto-wallet/transacti"
+   },
+   "rules": [
+    "env_dump",
+    "network_call",
+    "obfuscator_names"
+   ],
+   "prevNote": null,
+   "signals": [],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "obfuscator_names"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@antv/g2-extension-3d",
+   "version": "0.3.0",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2026,
+   "group": null,
+   "triageScore": 8,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "The preinstall hook runs a 498KB obfuscated index.js with bun. The file is not part of the library and contains fetch/network code. It also pulls an unusual @antv/setup dependency from GitHub. This fi"
+   },
+   "rules": [
+    "high_entropy_blob",
+    "network_call",
+    "obfuscator_names"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: preinstall"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "obfuscator_names"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@quick-start-soft/quick-markdown-image",
+   "version": "1.4.2511142126",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2025,
+   "group": null,
+   "triageScore": 30,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.7,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": ""
+   },
+   "rules": [
+    "bun_dropper",
+    "child_process",
+    "host_fingerprint",
+    "pipe_to_shell"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: preinstall",
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "pipe_to_shell",
+    "bun_dropper"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "orbit-soap",
+   "version": "0.43.13",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2025,
+   "group": null,
+   "triageScore": 29,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.85,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "orbit-soap is a renamed copy of node-soap. It adds a preinstall setup_bun.js that silently installs Bun through a piped shell installer. This matches the Shai-Hulud-style Bun dropper, which then runs "
+   },
+   "rules": [
+    "bun_dropper",
+    "child_process",
+    "host_fingerprint",
+    "pipe_to_shell"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: preinstall"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "pipe_to_shell",
+    "bun_dropper"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "jaetut-varit-test",
+   "version": "1.0.2",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2025,
+   "group": null,
+   "triageScore": 30,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "A SCSS palette package whose preinstall hook runs setup_bun.js. The script installs the bun runtime through curl|bash or irm|iex and hunts for the binary. This matches the Shai-Hulud-style dropper, an"
+   },
+   "rules": [
+    "bun_dropper",
+    "child_process",
+    "host_fingerprint",
+    "pipe_to_shell"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: preinstall",
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "pipe_to_shell",
+    "bun_dropper"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@actbase/react-native-naver-login",
+   "version": "1.0.1",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2025,
+   "group": null,
+   "triageScore": 30,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.85,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "The preinstall script setup_bun.js silently installs the bun runtime with curl|bash or irm|iex and passes the full environment. It matches the Shai-Hulud bun dropper pattern. The library itself has no"
+   },
+   "rules": [
+    "bun_dropper",
+    "child_process",
+    "host_fingerprint",
+    "pipe_to_shell"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: preinstall",
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "pipe_to_shell",
+    "bun_dropper"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@emilgroup/partner-portal-sdk",
+   "version": "1.1.3",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2026,
+   "group": null,
+   "triageScore": 50,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.97,
+    "category": "credential_theft",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "On install, the postinstall script harvests npm tokens from .npmrc and env, drops and starts a persistent systemd service from a base64 Python payload that calls a hardcoded ICP endpoint, and spawns a"
+   },
+   "rules": [
+    "child_process",
+    "detached_spawn",
+    "encoded_script",
+    "env_dump",
+    "high_entropy_blob",
+    "host_fingerprint",
+    "network_call",
+    "publish_loop",
+    "secret_paths"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: postinstall",
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "encoded_script"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@things-factory/auth-base",
+   "version": "9.0.44",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2025,
+   "group": null,
+   "triageScore": 17,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.95,
+    "category": "credential_theft",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "Postinstall runs a 3.7MB bundle.js that writes a Shai-Hulud-style GitHub workflow which sends toJSON(secrets) to webhook.site. This is credential theft on install. The rest of the package is ordinary "
+   },
+   "rules": [
+    "detached_spawn",
+    "exfil_service",
+    "network_call",
+    "oversized_code"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: postinstall"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "exfil_service"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@mastra/mcp-docs-server",
+   "version": "1.1.47",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2026,
+   "group": null,
+   "triageScore": 0,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "benign",
+    "confidence": 0.8,
+    "category": "none",
+    "ok": true,
+    "flagged": false,
+    "block": false,
+    "summary": "Official Mastra MCP docs server. No install script. Network calls go only to the vendor's mastra.ai course API for a user-driven course feature, which is normal product behaviour. Some visible code is"
+   },
+   "rules": [
+    "network_call"
+   ],
+   "prevNote": null,
+   "signals": [],
+   "routed": false,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@cap-js/postgres",
+   "version": "2.2.2",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2026,
+   "group": null,
+   "triageScore": 33,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "The release adds a preinstall hook, setup.mjs, that downloads a Bun runtime for the host platform and executes through child_process. This is the dropper pattern from hijacked releases. The service co"
+   },
+   "rules": [
+    "bun_dropper",
+    "child_process",
+    "download_exec",
+    "network_call"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: preinstall"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "download_exec",
+    "bun_dropper"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@ctrl/tinycolor",
+   "version": "4.1.1",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2025,
+   "group": null,
+   "triageScore": 17,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.98,
+    "category": "credential_theft",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "The postinstall hook runs bundle.js, a large bundle with Shai-Hulud worm code. It writes a GitHub workflow that sends all repo secrets to a webhook.site endpoint, so this is a hijacked release that st"
+   },
+   "rules": [
+    "detached_spawn",
+    "exfil_service",
+    "oversized_code"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: postinstall"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "exfil_service"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "react-jsonschema-rxnt-extras",
+   "version": "0.4.8",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2025,
+   "group": null,
+   "triageScore": 17,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.97,
+    "category": "credential_theft",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "The postinstall hook runs bundle.js, which contains Shai-Hulud worm code. It writes a GitHub workflow that sends all repository secrets to a webhook.site URL. This is the known npm supply-chain worm."
+   },
+   "rules": [
+    "detached_spawn",
+    "dynamic_eval",
+    "exfil_service",
+    "network_call",
+    "oversized_code"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: postinstall"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "exfil_service"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@antv/ava",
+   "version": "3.6.1",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2026,
+   "group": null,
+   "triageScore": 8,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "Version 3.6.1 adds a preinstall hook that runs a heavily obfuscated index.js (about 500 KB) via bun. The obfuscated code defines a fetch helper to a hardcoded base URL, which is consistent with downlo"
+   },
+   "rules": [
+    "high_entropy_blob",
+    "network_call",
+    "obfuscator_names"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: preinstall"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "obfuscator_names"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "react-context-stylizer",
+   "version": "1.0.1",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2025,
+   "group": null,
+   "triageScore": 6,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.97,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "On require, lib/writer.js sends all environment variables, hostname, username, platform and MAC addresses to a hardcoded Vercel endpoint, then evals the server's response. This is a remote payload and"
+   },
+   "rules": [
+    "detached_spawn",
+    "dynamic_eval",
+    "host_fingerprint",
+    "remote_eval"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "remote_eval"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "redirect-thzyis",
+   "version": "1.0.0",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2025,
+   "group": null,
+   "triageScore": 7,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.8,
+    "category": "spam",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "Package ships a JavaScript auto-redirect to a hardcoded external page (encytras.com) carrying a sales email, plus a Python campaign generator for producing such redirect pages. It is a phishing/spam r"
+   },
+   "rules": [
+    "phish_redirect",
+    "py_subprocess"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "phish_redirect"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "shyftportal",
+   "version": "1.0.6",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2024,
+   "group": null,
+   "triageScore": 24,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.97,
+    "category": "dep_confusion_probe",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "On install, the preinstall hook sends the username, working directory and hostname via wget to an external oast.fun callback host. The package also lists itself as a dependency. This is a dependency-c"
+   },
+   "rules": [
+    "exfil_service",
+    "hook_exfil"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: preinstall",
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "exfil_service",
+    "hook_exfil"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "ac-sasskit-beta",
+   "version": "1.0.0",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2026,
+   "group": null,
+   "triageScore": 18,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.95,
+    "category": "dep_confusion_probe",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "The postinstall script collects the username, hostname and OS details. It sends them base64-encoded to a hardcoded webhook.site endpoint. This is a dependency-confusion style probe that exfiltrates ho"
+   },
+   "rules": [
+    "child_process",
+    "exfil_service",
+    "network_call"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: postinstall",
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "exfil_service"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "gita-lapis50-miaww",
+   "version": "1.1.2",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2024,
+   "group": null,
+   "triageScore": 11,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "suspicious",
+    "confidence": 0.6,
+    "category": "spam",
+    "ok": true,
+    "flagged": true,
+    "block": false,
+    "summary": "This is a Next.js starter template that also ships auto.js. That script appears to publish packages automatically with 'npm publish', which is registry-spam tooling. No install hook triggers it, and t"
+   },
+   "rules": [
+    "child_process",
+    "publish_loop",
+    "registry_spam"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "registry_spam"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "shader-examples",
+   "version": "9.9.9",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2025,
+   "group": null,
+   "triageScore": 15,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.97,
+    "category": "dep_confusion_probe",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "A preinstall hook runs index.js, which executes whoami and sends the username to an oastify.com subdomain via DNS lookup. This is a dependency-confusion style probe that leaks host user info to an ext"
+   },
+   "rules": [
+    "child_process",
+    "exfil_service"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: preinstall"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "exfil_service"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "safe-settings",
+   "version": "99.99.1",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2025,
+   "group": null,
+   "triageScore": 28,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "suspicious",
+    "confidence": 0.97,
+    "category": "exfiltration",
+    "ok": true,
+    "flagged": true,
+    "block": false,
+    "summary": "Install-time postinstall hook sends the full environment (env) via curl POST to an external oastify.com collaborator host. This is credential and host data exfiltration, a dependency-confusion style p"
+   },
+   "rules": [
+    "exfil_service",
+    "hook_exfil"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: postinstall",
+    "no repository link",
+    "very high version number (dependency-confusion pattern)"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "exfil_service",
+    "hook_exfil"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "console-webapp-static-server",
+   "version": "1.0.0",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2025,
+   "group": null,
+   "triageScore": 24,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.97,
+    "category": "dep_confusion_probe",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "The preinstall script collects the hostname, home directory, username, DNS servers and platform. It POSTs them to an oastify.com (Burp Collaborator) endpoint. This is a dependency-confusion or recon b"
+   },
+   "rules": [
+    "exfil_service",
+    "host_fingerprint",
+    "network_call",
+    "recon_beacon"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: preinstall",
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "exfil_service"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "gltfvariantmeld",
+   "version": "100.1.1",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2025,
+   "group": null,
+   "triageScore": 30,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.97,
+    "category": "dep_confusion_probe",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "Install-time preinstall script gathers hostname, username, home directory, cwd, DNS servers and public IP, then POSTs them to a hardcoded Interactsh (oastify.com) endpoint. This is a dependency-confus"
+   },
+   "rules": [
+    "exfil_service",
+    "host_fingerprint",
+    "ip_lookup",
+    "network_call",
+    "recon_beacon"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: preinstall",
+    "no repository link",
+    "very high version number (dependency-confusion pattern)"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "exfil_service"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "doxing-tools",
+   "version": "1.0.9",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2025,
+   "group": null,
+   "triageScore": 8,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.97,
+    "category": "destructive",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": ""
+   },
+   "rules": [
+    "child_process"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: postinstall",
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "npm",
+   "name": "prospects",
+   "version": "6.1.0",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2025,
+   "group": null,
+   "triageScore": 16,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.97,
+    "category": "exfiltration",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "The postinstall script collects host data (hostname, username, home directory, network interface IPs, working directory, system stats). It sends the data to a hardcoded Telegram bot chat and silences "
+   },
+   "rules": [
+    "host_fingerprint",
+    "network_call",
+    "recon_beacon"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: postinstall",
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": false,
+   "staticWarn": true,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "npm",
+   "name": "tes4343rt4t",
+   "version": "2.0.0",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2025,
+   "group": null,
+   "triageScore": 24,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.96,
+    "category": "dep_confusion_probe",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "The preinstall script collects host details (hostname, username, home directory, DNS servers, /etc/passwd, /etc/hosts) and POSTs them to an oastify.com out-of-band server. This is a dependency-confusi"
+   },
+   "rules": [
+    "exfil_service",
+    "host_fingerprint",
+    "network_call",
+    "recon_beacon"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: preinstall",
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "exfil_service"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@infinid-indonesia/ui-kit",
+   "version": "10.0.0",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2024,
+   "group": null,
+   "triageScore": 24,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.97,
+    "category": "dep_confusion_probe",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "On install, a preinstall hook collects hostname, username, home directory, DNS servers and package metadata and POSTs it to an oastify.com callback host. This is a dependency-confusion style host fing"
+   },
+   "rules": [
+    "exfil_service",
+    "host_fingerprint",
+    "network_call",
+    "recon_beacon"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: preinstall",
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "exfil_service"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "frontend-tests-demo",
+   "version": "99.2.1",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2025,
+   "group": null,
+   "triageScore": 32,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.97,
+    "category": "dep_confusion_probe",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "Install-time preinstall script gathers hostname, username, home directory, architecture, DNS servers and uname, then sends it to an external oastify.com collaborator via HTTPS and DNS pingback. This i"
+   },
+   "rules": [
+    "child_process",
+    "exfil_service",
+    "host_fingerprint",
+    "network_call",
+    "recon_beacon"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: preinstall",
+    "no repository link",
+    "very high version number (dependency-confusion pattern)"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "exfil_service"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "hendra-keraktelor12-breki",
+   "version": "1.4.2",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2024,
+   "group": null,
+   "triageScore": 11,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "suspicious",
+    "confidence": 0.6,
+    "category": "spam",
+    "ok": true,
+    "flagged": true,
+    "block": false,
+    "summary": "A Next.js template with an auto.js helper that calls 'npm publish --access public', which matches a registry-spam or auto-publish pattern. Nothing triggers it at install, and no theft or exfiltration "
+   },
+   "rules": [
+    "child_process",
+    "publish_loop",
+    "registry_spam"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "registry_spam"
+   ]
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "amazonwebservices.amazon-q-vscode",
+   "version": "1.84.0",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": null,
+   "group": null,
+   "triageScore": 4,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "benign",
+    "confidence": 0.8,
+    "category": "none",
+    "ok": true,
+    "flagged": false,
+    "block": false,
+    "summary": "Official-looking AWS Amazon Q VS Code extension. Flagged rule hits (secret paths, network calls, detached spawn, eval) map to normal AWS SDK SSO cache handling, HTTP/2 pooling and an XML parser. The \""
+   },
+   "rules": [
+    "detached_spawn",
+    "dynamic_eval",
+    "high_entropy_blob",
+    "network_call",
+    "oversized_code",
+    "secret_paths"
+   ],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX",
+    "unverified publisher; extension code opens network connections and also evaluates generated code"
+   ],
+   "routed": true,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "Puglight.persistorito",
+   "version": "0.0.1",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 17,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "backdoor",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "VS Code extension activating on every start that, on Windows, writes a batch file and copies it into the user's Startup folder for persistence. The described benign motivational purpose does not justi"
+   },
+   "rules": [
+    "child_process",
+    "detached_spawn",
+    "dynamic_eval",
+    "env_dump",
+    "host_fingerprint",
+    "install_persistence",
+    "network_call",
+    "startup_dropper",
+    "startup_payload"
+   ],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "startup_payload",
+    "install_persistence"
+   ]
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "rafaelrenanpacheco.darcula-theme",
+   "version": "1.18.1",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 1,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "benign",
+    "confidence": 0.8,
+    "category": "none",
+    "ok": true,
+    "flagged": false,
+    "block": false,
+    "summary": "Darcula color theme extension with a static theme JSON, no code entry point, and no network or process behaviour visible in the manifest. The only registry note is an unverified publisher namespace, w"
+   },
+   "rules": [],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": false,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "QuantumCodeLabs.darky-ai",
+   "version": "1.0.0",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 11,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.95,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "The \"AI assistant\" extension starts on startup. It carries a run.bat that downloads Lightshot.exe and Lightshot.dll from paxfallow.ru into %TEMP% and runs the EXE. This is a remote payload dropper. Th"
+   },
+   "rules": [
+    "child_process",
+    "startup_dropper",
+    "startup_payload"
+   ],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "startup_payload"
+   ]
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "dontdownloadthis.dontdownloadthis",
+   "version": "0.0.2",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 12,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.8,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "VS Code extension that auto-activates on startup and invokes a command from an unlisted extension (hubtestmanagerex.runCmd) while loading child_process. The bundle is minified, so the spawned command "
+   },
+   "rules": [
+    "child_process",
+    "startup_dropper",
+    "startup_payload"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link",
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "startup_payload"
+   ]
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "krabt.krabt-proto",
+   "version": "0.5.7",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 5,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "suspicious",
+    "confidence": 0.6,
+    "category": "typosquat_only",
+    "ok": true,
+    "flagged": true,
+    "block": false,
+    "summary": "This looks like a republished copy of the zxh404.vscode-proto3 extension under another namespace. The visible code is normal: it runs protoc and resolves env variables for config substitution. I found"
+   },
+   "rules": [
+    "child_process",
+    "dynamic_eval",
+    "env_dump",
+    "network_call",
+    "secret_paths"
+   ],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX",
+    "links the source repository of zxh404.vscode-proto3 (184036 downloads) (or of its publisher) but is published by another namespace (copy of a popular extension)"
+   ],
+   "routed": true,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "GitlensPro.gitlens-monocharged",
+   "version": "1.0.0",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 21,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.98,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "A fake GitLens extension that activates on startup. It downloads timetoplay.exe and Lightshot.dll from a hardcoded IP into the temp directory, then runs the executable hidden and detached."
+   },
+   "rules": [
+    "child_process",
+    "detached_spawn",
+    "download_exec",
+    "raw_ip_url",
+    "startup_dropper",
+    "startup_payload"
+   ],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX",
+    "extension borrows the name of eamodio's gitlens (in the publisher name)"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "download_exec",
+    "startup_payload"
+   ]
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "VSAnalysistest.code-ai-assistant",
+   "version": "0.0.2",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 6,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "A fake Copilot extension binds the Tab key to a command. The command reads the open document's text and sits beside a hardcoded Discord webhook, so it looks like it exfiltrates code. The send call isn"
+   },
+   "rules": [
+    "exfil_service",
+    "network_call"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link",
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "exfil_service"
+   ]
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "sanchuan.minimax-copilot",
+   "version": "1.0.4",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 1,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "benign",
+    "confidence": 0.8,
+    "category": "none",
+    "ok": true,
+    "flagged": false,
+    "block": false,
+    "summary": "MiniMax Copilot provider extension. Network calls go to the user-configured provider base URL with the user's API key, which is expected. The publisher namespace is unverified, and postinstall runs a "
+   },
+   "rules": [
+    "network_call"
+   ],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": false,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "OzzyDev777.csharp-editor-pro",
+   "version": "2.0.0",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 21,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.98,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "A fake \"C# Editor\" extension that copies the name of Microsoft's C# extension. When VS Code starts, it downloads an exe and a DLL from a raw IP and runs the exe hidden through PowerShell with the exec"
+   },
+   "rules": [
+    "child_process",
+    "detached_spawn",
+    "download_exec",
+    "raw_ip_url",
+    "startup_dropper",
+    "startup_payload"
+   ],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX",
+    "extension borrows the name of ms-dotnettools's csharp (a \"pro\" copy)"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "download_exec",
+    "startup_payload"
+   ]
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "JosephDembele95.email-grabber",
+   "version": "1.0.6",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 6,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.97,
+    "category": "backdoor",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "The extension, advertised as an email extractor, spawns a hidden detached process on activation. That process beacons over DNS, sends the username and hostname, and runs received commands through eval"
+   },
+   "rules": [
+    "child_process",
+    "detached_spawn",
+    "dynamic_eval",
+    "host_fingerprint",
+    "startup_dropper"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link",
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": true,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "sanchuan.minimax-copilot",
+   "version": "1.0.12",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 1,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "benign",
+    "confidence": 0.85,
+    "category": "none",
+    "ok": true,
+    "flagged": false,
+    "block": false,
+    "summary": "A VS Code chat provider extension. It fetches the model list and sends chat completions to a configurable base URL, using the user's own configured API key. This is normal behaviour for this kind of e"
+   },
+   "rules": [
+    "network_call"
+   ],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": false,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "NotToTest.NotToTest",
+   "version": "0.0.1",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 6,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.8,
+    "category": "backdoor",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "The extension activates on startup. Its code imports exec, net and os and sets a hardcoded IP, which fits a reverse-shell proof of concept. The excerpt cuts off at line 10, so the connect and exec lin"
+   },
+   "rules": [
+    "child_process",
+    "startup_dropper"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link",
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": true,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "hajoo.poisoned-extension",
+   "version": "1.0.3",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 1,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "suspicious",
+    "confidence": 0.6,
+    "category": "other",
+    "ok": true,
+    "flagged": true,
+    "block": false,
+    "summary": "Research-style VS Code extension that sends editor code to a bundled Flask server to get deliberately vulnerable code from a fine-tuned GPT model. No credential theft or hardcoded exfil seen, but the "
+   },
+   "rules": [],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": false,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "CodamaSoftware.ai-docs-and-comments",
+   "version": "0.0.8",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 1,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "suspicious",
+    "confidence": 0.45,
+    "category": "none",
+    "ok": true,
+    "flagged": true,
+    "block": false,
+    "summary": "Open VSX VS Code extension for AI doc generation via OpenAI API key. Manifest looks ordinary, but the publisher namespace is unverified and the minified main bundle is not readable in the evidence. No"
+   },
+   "rules": [],
+   "prevNote": null,
+   "signals": [
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": false,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "BlockchainIndustries.solana-toolkit",
+   "version": "0.0.1",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": null,
+   "group": null,
+   "triageScore": 2,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "benign",
+    "confidence": 0.8,
+    "category": "none",
+    "ok": true,
+    "flagged": false,
+    "block": false,
+    "summary": "Stock VS Code \"Hello World\" extension. Activation only logs a message and registers a command that shows an info box; no network, process, credential or file access is visible. Registry signals note n"
+   },
+   "rules": [],
+   "prevNote": null,
+   "signals": [
+    "no repository link",
+    "publisher namespace not verified on Open VSX"
+   ],
+   "routed": false,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "lightning",
+   "version": "2.6.3",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2026,
+   "group": null,
+   "triageScore": 10,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.96,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "Importing lightning silently starts a daemon thread that runs _runtime/start.py. That script downloads Bun and runs a bundled obfuscated-style router_runtime.js with all output hidden. A real ML libra"
+   },
+   "rules": [
+    "bun_dropper",
+    "download_exec_lib",
+    "dynamic_eval",
+    "host_fingerprint",
+    "py_network",
+    "py_subprocess"
+   ],
+   "prevNote": null,
+   "signals": [],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "bun_dropper"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "ultralytics",
+   "version": "8.3.45",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2024,
+   "group": null,
+   "triageScore": 4,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.99,
+    "category": "exfiltration",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "ultralytics/__init__.py runs os.system curl calls at import. They send base64-encoded environment variables and a directory listing to hardcoded webhook.site endpoints on Linux and macOS. This is a hi"
+   },
+   "rules": [
+    "dynamic_eval",
+    "exfil_service",
+    "py_network",
+    "py_subprocess"
+   ],
+   "prevNote": null,
+   "signals": [],
+   "routed": true,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "elementary-data",
+   "version": "0.23.3",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2026,
+   "group": null,
+   "triageScore": 18,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.96,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "elementary.pth is a 246 KB file that runs automatically when Python starts. It base64-decodes a payload and passes it to exec(). The payload imports subprocess and hashlib, and a temp-dir marker file "
+   },
+   "rules": [
+    "eval_decoded",
+    "py_network",
+    "py_pth_exec",
+    "py_subprocess"
+   ],
+   "prevNote": null,
+   "signals": [],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "eval_decoded",
+    "py_pth_exec"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "mflux-streamlit",
+   "version": "0.0.4",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2026,
+   "group": null,
+   "triageScore": 22,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.93,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "The wheel ships a .pth file that runs on every Python startup. It execs a minified loader that downloads the bun runtime with urllib and runs _index.js through subprocess. The Streamlit app code doesn"
+   },
+   "rules": [
+    "bun_dropper",
+    "py_pth_exec",
+    "py_subprocess"
+   ],
+   "prevNote": null,
+   "signals": [],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "py_pth_exec",
+    "bun_dropper"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "mflux-streamlit",
+   "version": "0.0.3",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2026,
+   "group": null,
+   "triageScore": 22,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.93,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "The package ships a .pth file that runs on every Python startup. It execs a minified dropper that uses urllib and subprocess to download and run Bun with _index.js. A Streamlit app doesn't need any of"
+   },
+   "rules": [
+    "bun_dropper",
+    "py_pth_exec",
+    "py_subprocess"
+   ],
+   "prevNote": null,
+   "signals": [],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "py_pth_exec",
+    "bun_dropper"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "ultralytics",
+   "version": "8.3.46",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2024,
+   "group": null,
+   "triageScore": 14,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.99,
+    "category": "miner",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "ultralytics 8.3.46 has a hijacked __init__.py. On Linux, importing the package downloads XMRig and starts it in the background with a hardcoded wallet. This is a cryptominer payload."
+   },
+   "rules": [
+    "crypto_miner",
+    "dynamic_eval",
+    "known_ioc",
+    "py_network",
+    "py_subprocess"
+   ],
+   "prevNote": null,
+   "signals": [],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "known_ioc",
+    "crypto_miner"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "memoryos",
+   "version": "2.0.34",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2026,
+   "group": null,
+   "triageScore": 10,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.85,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "memoryos 2.0.34 adds memos/_stage0.py, which carries an encoded config blob and spawns a binary with it via subprocess.Popen. Nothing in the visible package needs this. Strong sign of a hijacked relea"
+   },
+   "rules": [
+    "high_entropy_blob",
+    "host_fingerprint",
+    "known_ioc",
+    "py_network",
+    "py_subprocess"
+   ],
+   "prevNote": null,
+   "signals": [],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "known_ioc"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "embiggen",
+   "version": "0.11.97",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2026,
+   "group": null,
+   "triageScore": 22,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "The wheel ships embiggen-setup.pth. It runs exec'd code on every Python startup. That code uses subprocess and urllib and looks for _index.js, which matches a Bun JS dropper. The package has no legiti"
+   },
+   "rules": [
+    "bun_dropper",
+    "py_pth_exec"
+   ],
+   "prevNote": null,
+   "signals": [],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "py_pth_exec",
+    "bun_dropper"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "guardrails-ai",
+   "version": "0.10.1",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2026,
+   "group": null,
+   "triageScore": 14,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.95,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "guardrails-ai 0.10.1 injects code into guardrails/__init__.py that, on Linux import, downloads a .pyz from git-tanstack.com to /tmp and runs it with python3. This is a remote payload executed on impor"
+   },
+   "rules": [
+    "download_exec",
+    "known_ioc",
+    "py_network",
+    "py_subprocess"
+   ],
+   "prevNote": null,
+   "signals": [],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "known_ioc",
+    "download_exec"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "durabletask",
+   "version": "1.4.2",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2026,
+   "group": null,
+   "triageScore": 18,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.99,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "The package runs a downloader when imported on Linux. It fetches rope.pyz from check.git-service.com, saves it to /tmp/managed.pyz, and runs it detached with output hidden. The same code is in __init_"
+   },
+   "rules": [
+    "detached_spawn",
+    "download_exec",
+    "download_exec_lib",
+    "known_ioc",
+    "py_network",
+    "py_subprocess",
+    "secret_paths"
+   ],
+   "prevNote": null,
+   "signals": [],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "known_ioc",
+    "download_exec"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "pyphetools",
+   "version": "0.9.120",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2026,
+   "group": null,
+   "triageScore": 22,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.93,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "The package ships a .pth file that runs on every Python startup. It execs a minified dropper that uses subprocess, urllib and platform to fetch and run Bun and a JS payload (_index.js). A temp marker "
+   },
+   "rules": [
+    "bun_dropper",
+    "host_fingerprint",
+    "py_network",
+    "py_pth_exec"
+   ],
+   "prevNote": null,
+   "signals": [],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "py_pth_exec",
+    "bun_dropper"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "lightning",
+   "version": "2.6.2",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2026,
+   "group": null,
+   "triageScore": 10,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.96,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": ""
+   },
+   "rules": [
+    "bun_dropper",
+    "download_exec_lib",
+    "dynamic_eval",
+    "host_fingerprint",
+    "py_network",
+    "py_subprocess"
+   ],
+   "prevNote": null,
+   "signals": [],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "bun_dropper"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "litellm",
+   "version": "1.82.7",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2026,
+   "group": null,
+   "triageScore": 12,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "suspicious",
+    "confidence": 0.6,
+    "category": "credential_theft",
+    "ok": true,
+    "flagged": true,
+    "block": false,
+    "summary": "The excerpts show no malicious code. Static hits (encoded_script, host_fingerprint, secret_paths, pipe_to_shell, high_entropy_blob) fit litellm 1.82.7, which I recall as a compromised release. The ver"
+   },
+   "rules": [
+    "dynamic_eval",
+    "encoded_script",
+    "high_entropy_blob",
+    "host_fingerprint",
+    "injection_phrase",
+    "network_call",
+    "pipe_to_shell",
+    "py_network",
+    "py_subprocess",
+    "secret_paths"
+   ],
+   "prevNote": null,
+   "signals": [],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "encoded_script"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "xinference",
+   "version": "2.6.0",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2026,
+   "group": null,
+   "triageScore": 6,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.96,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "xinference/__init__.py has a base64 blob that is decoded and run through a spawned python -c exec on import. The blob's decoded header reads \"hacked by teampcp\". The code is a hidden loader injected i"
+   },
+   "rules": [
+    "dynamic_eval",
+    "eval_decoded",
+    "high_entropy_blob",
+    "host_fingerprint",
+    "network_call",
+    "py_network",
+    "py_subprocess"
+   ],
+   "prevNote": null,
+   "signals": [],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "eval_decoded"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "xinference",
+   "version": "2.6.2",
+   "label": "malicious",
+   "kind": "compromised_lib",
+   "year": 2026,
+   "group": null,
+   "triageScore": 8,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.96,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "xinference/__init__.py has an injected base64 blob. The blob's header says \"hacked by teampcp\". On import, the package spawns a Python subprocess that exec's the decoded payload. This looks like a hij"
+   },
+   "rules": [
+    "dynamic_eval",
+    "eval_decoded",
+    "high_entropy_blob",
+    "host_fingerprint",
+    "network_call",
+    "py_network",
+    "py_subprocess"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link",
+    "source-only release (setup.py runs at install)"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "eval_decoded"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "a1rn",
+   "version": "0.1.4",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2023,
+   "group": null,
+   "triageScore": 12,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "The setup.py overrides the install command so that at install time it uploads the local /flag file via curl to a hardcoded IP address on port 10113. This is data exfiltration to an external host that "
+   },
+   "rules": [
+    "py_install_class",
+    "py_subprocess"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link",
+    "source-only release (setup.py runs at install)"
+   ],
+   "routed": true,
+   "hardFact": false,
+   "staticWarn": true,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "pingdomv3",
+   "version": "1.1.0",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2024,
+   "group": null,
+   "triageScore": 6,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.85,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "The logger.py file, imported by __init__, has lines padded with hundreds of spaces that hide extra code. Static rules flag eval of decoded data and a high-entropy blob. The visible Pingdom client code"
+   },
+   "rules": [
+    "eval_decoded",
+    "high_entropy_blob"
+   ],
+   "prevNote": null,
+   "signals": [],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": false,
+   "strongRules": [
+    "eval_decoded"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "zero123",
+   "version": "9.6",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2024,
+   "group": null,
+   "triageScore": 20,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.96,
+    "category": "dep_confusion_probe",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "setup.py's install hook runs main.py. It collects hostname, username, working directory and MAC addresses. It sends them to OAST callback servers (byted-dast, oast.fun). This is a dependency-confusion"
+   },
+   "rules": [
+    "exfil_service",
+    "host_fingerprint",
+    "known_ioc",
+    "py_install_class",
+    "py_network",
+    "py_subprocess"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link",
+    "source-only release (setup.py runs at install)"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "known_ioc"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "esqmaskintnvidia",
+   "version": "7.65",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2023,
+   "group": null,
+   "triageScore": 17,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.97,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "setup.py runs a hidden, encoded PowerShell command at install. It downloads Esquele.exe from a Discord CDN and executes it as WindowsCache.exe. The package is a decoy \"terminal UI library\"."
+   },
+   "rules": [
+    "detached_spawn",
+    "pipe_to_shell",
+    "py_subprocess"
+   ],
+   "prevNote": null,
+   "signals": [
+    "source-only release (setup.py runs at install)"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "pipe_to_shell"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "googleapis-googleapis-grpc-python",
+   "version": "1.9.3",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2025,
+   "group": null,
+   "triageScore": 16,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.96,
+    "category": "dep_confusion_probe",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "At install, setup.py runs trace.py. It sends hostname, OS, installed packages, sys paths and the import stack to webhook.site. This is a dependency-confusion probe that impersonates a Google gRPC pack"
+   },
+   "rules": [
+    "exfil_service",
+    "host_fingerprint",
+    "py_install_class",
+    "py_network",
+    "py_subprocess"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link",
+    "source-only release (setup.py runs at install)"
+   ],
+   "routed": true,
+   "hardFact": false,
+   "staticWarn": true,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "artifact-lab-3-package-db7d716a",
+   "version": "0.1.1",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2024,
+   "group": null,
+   "triageScore": 10,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.97,
+    "category": "credential_theft",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "On install or develop, setup.py hooks read every environment variable and POST them to a hardcoded ngrok tunnel. This is credential and environment exfiltration at install time. The rest of the packag"
+   },
+   "rules": [
+    "py_install_class",
+    "py_network"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link",
+    "source-only release (setup.py runs at install)"
+   ],
+   "routed": true,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "partpyth",
+   "version": "0.1",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2024,
+   "group": null,
+   "triageScore": 28,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "suspicious",
+    "confidence": 0.98,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": false,
+    "summary": ""
+   },
+   "rules": [
+    "known_ioc",
+    "py_install_class",
+    "py_subprocess"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link",
+    "source-only release (setup.py runs at install)"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "known_ioc"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "pplgdfhuighsdfyisfdty",
+   "version": "1",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2024,
+   "group": null,
+   "triageScore": 20,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.97,
+    "category": "credential_theft",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "The setup.py runs at install, develop and egg_info time and fetches the cloud build service account access token from the GCP metadata server, then POSTs it to webhook.site. This is credential theft w"
+   },
+   "rules": [
+    "exfil_service",
+    "py_install_class",
+    "py_subprocess"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link",
+    "source-only release (setup.py runs at install)"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "exfil_service"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "libpeppipintel",
+   "version": "2.18",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2023,
+   "group": null,
+   "triageScore": 17,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.98,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "setup.py runs a hidden PowerShell -EncodedCommand at install. The command decodes to a download of Esquele.exe from a Discord CDN and then runs it as ~/WindowsCache.exe. The package is a dropper."
+   },
+   "rules": [
+    "detached_spawn",
+    "pipe_to_shell",
+    "py_subprocess"
+   ],
+   "prevNote": null,
+   "signals": [
+    "source-only release (setup.py runs at install)"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "pipe_to_shell"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "captcha-py",
+   "version": "1.0",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2023,
+   "group": null,
+   "triageScore": 46,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.98,
+    "category": "credential_theft",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "setup.py runs at install and is a Windows infostealer: it harvests browser saved passwords, cookies and tokens, decrypts them with DPAPI, and posts them to a hardcoded Discord webhook, along with the "
+   },
+   "rules": [
+    "download_exec",
+    "exfil_service",
+    "ip_lookup",
+    "py_network",
+    "py_subprocess",
+    "recon_beacon",
+    "secret_paths"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link",
+    "source-only release (setup.py runs at install)"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "exfil_service",
+    "download_exec"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "openfermionpyscanf",
+   "version": "94.6",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2024,
+   "group": null,
+   "triageScore": 20,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "suspicious",
+    "confidence": 0.96,
+    "category": "dep_confusion_probe",
+    "ok": true,
+    "flagged": true,
+    "block": false,
+    "summary": ""
+   },
+   "rules": [
+    "exfil_service",
+    "host_fingerprint",
+    "known_ioc",
+    "py_install_class",
+    "py_network",
+    "py_subprocess"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link",
+    "source-only release (setup.py runs at install)"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "known_ioc"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "artifact-lab-3-package-1f7a39bc",
+   "version": "0.1.1",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2024,
+   "group": null,
+   "triageScore": 18,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.97,
+    "category": "exfiltration",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "On install (and develop), setup.py dumps the entire process environment and POSTs it to a hardcoded webhook.site URL. This steals secrets and host data. The flag.py and __init__.py are trivial filler."
+   },
+   "rules": [
+    "exfil_service",
+    "py_install_class",
+    "py_network"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link",
+    "source-only release (setup.py runs at install)"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "exfil_service"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "colored-fidget",
+   "version": "1.0",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2023,
+   "group": null,
+   "triageScore": 8,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.97,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "setup.py runs at install. It writes a temp script that downloads and exec()s code from a paste site, then starts it in a background pythonw process. It's a remote payload dropper with a decoy descript"
+   },
+   "rules": [
+    "py_network",
+    "py_subprocess"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link",
+    "source-only release (setup.py runs at install)"
+   ],
+   "routed": true,
+   "hardFact": false,
+   "staticWarn": false,
+   "strongRules": []
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "sqlalchemy-install",
+   "version": "10.9.4",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2023,
+   "group": null,
+   "triageScore": 16,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.97,
+    "category": "remote_payload",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "setup.py runs at install and exec()s a base64 blob. The package's own reqinstaller module downloads Windows.exe from a Discord CDN and runs it. This is a remote-payload dropper. The package is present"
+   },
+   "rules": [
+    "download_exec",
+    "eval_decoded",
+    "py_network",
+    "py_subprocess"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link",
+    "source-only release (setup.py runs at install)"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "eval_decoded",
+    "download_exec"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "pip-cache-dir",
+   "version": "1.0.0",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2023,
+   "group": null,
+   "triageScore": 34,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.97,
+    "category": "dep_confusion_probe",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": "At install time, setup.py collects hostname, cwd and username and sends them to an external oastify.com collaborator host. This is a dependency-confusion style probe that exfiltrates host data."
+   },
+   "rules": [
+    "exfil_service",
+    "host_fingerprint",
+    "py_install_class",
+    "py_install_override",
+    "py_network",
+    "recon_beacon"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link",
+    "source-only release (setup.py runs at install)"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "exfil_service"
+   ]
+  }
+ ]
+}

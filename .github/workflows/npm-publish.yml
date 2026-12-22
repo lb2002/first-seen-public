@@ -1,0 +1,49 @@
+# Publishes the npm package "first-seen" (CLI + agent guard) without any stored token:
+# npm Trusted Publishing (GitHub Actions OIDC). Release = push a tag cli-v<version> that matches package.json.
+# One-time setup on npm (maintainer, with 2FA): npm trust github first-seen --file npm-publish.yml --repo lb2002/first-seen --allow-publish
+name: npm publish (first-seen CLI)
+on:
+  push:
+    tags: ['cli-v*']
+  workflow_dispatch:
+permissions:
+  contents: read
+  id-token: write   # OIDC token for npm Trusted Publishing; no NPM_TOKEN secret exists or is needed
+concurrency: { group: npm-publish, cancel-in-progress: false }
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+      - run: npm install -g npm@latest   # trusted publishing needs npm >= 11.5.1
+      - name: Tag must match package.json version
+        if: startsWith(github.ref, 'refs/tags/')
+        run: |
+          v=$(node -p "require('./package.json').version")
+          [ "${GITHUB_REF_NAME}" = "cli-v$v" ] || { echo "tag ${GITHUB_REF_NAME} != cli-v$v"; exit 1; }
+      - name: Skip if this version is already on npm
+        id: check
+        run: |
+          v=$(node -p "require('./package.json').version")
+          if npm view "first-seen@$v" version >/dev/null 2>&1; then echo "first-seen@$v already published"; echo "skip=1" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.check.outputs.skip != '1'
+        run: npm ci
+      - if: steps.check.outputs.skip != '1'
+        run: npm test
+      - if: steps.check.outputs.skip != '1'
+        name: Build and smoke-test dist-cli
+        run: |
+          node scripts/build-cli.mjs
+          cd dist-cli && npm install --omit=dev --no-audit --no-fund
+          v=$(node -p "require('./package.json').version")
+          [ "$(node bin/first-seen.mjs --version)" = "$v" ] || { echo "version mismatch"; exit 1; }
+          rm -rf node_modules package-lock.json
+      - if: steps.check.outputs.skip != '1'
+        name: Publish (OIDC, no token)
+        working-directory: dist-cli
+        run: npm publish --access public

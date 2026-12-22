@@ -1,0 +1,63 @@
+# First Seen for Bitbucket: custom merge check that blocks a pull request adding new malware
+# (npm, PyPI, MCP server configs, GitHub Actions). Same engine as the Jira/Rovo app in the repo root.
+# Build: bash scripts/build-bitbucket.sh, then run forge commands inside bitbucket/.
+modules:
+  bitbucket:mergeCheck:
+    - key: first-seen-merge-check
+      function: merge-check
+      name: First Seen dependency check
+      description: Blocks the merge when a pull request adds a malicious npm or PyPI package, MCP server or GitHub Action.
+      triggers:
+        - on-code-pushed
+        - on-merge
+  bitbucket:workspaceSettingsMenuPage:
+    - key: first-seen-settings
+      title: First Seen
+      render: native
+      resource: settings-page
+      resolver:
+        function: settings-resolver
+  consumer:
+    - key: scan-consumer
+      queue: scan-queue
+      function: scan-worker
+  llm:
+    - key: first-seen-llm
+      model:
+        - claude
+  function:
+    - key: merge-check
+      handler: forge/mergeCheck.run
+    - key: scan-worker
+      handler: forge/bbWorker.run
+      timeoutSeconds: 900
+    - key: settings-resolver
+      handler: forge/settings.handler
+resources:
+  - key: settings-page
+    path: src/frontend/settings.jsx
+permissions:
+  scopes:
+    - read:pullrequest:bitbucket
+    - write:pullrequest:bitbucket
+    - read:repository:bitbucket
+    - storage:app
+  external:
+    fetch:
+      backend:
+        - address: https://registry.npmjs.org
+        - address: https://pypi.org
+        - address: https://files.pythonhosted.org
+        - address: https://api.osv.dev
+        - address: https://raw.githubusercontent.com
+        - address: https://crates.io
+        - address: https://static.crates.io
+        - address: https://rubygems.org
+        - address: https://open-vsx.org
+        - address: https://openvsx.eclipsecontent.org
+        # Forge web trigger of the First Seen Jira app (Jira connection, see bitbucket-src/forge/jiraLink.js)
+        - address: https://*.hello.atlassian-dev.net
+app:
+  runtime:
+    name: nodejs24.x
+  id: ari:cloud:ecosystem::app/7ea712b8-3475-4b74-9913-e279b1eb5fa7

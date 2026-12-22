@@ -1,0 +1,4998 @@
+{
+ "built": "2026-12-15T06:19:41.987Z",
+ "malicious": [
+  {
+   "ecosystem": "npm",
+   "name": "m98vip",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-29T16:16:18.248246+00:00",
+   "earliest_public": "2026-10-29T15:37:27Z",
+   "ids": [
+    "MAL-2026-18391",
+    "GHSA-gp92-xqcg-876c"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dowload_ebok_nur_mal_schnell_das_mammut_retten_by_knut_kruger_eva_schoffmann_davidov_ouz6t",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-29T22:14:18.632199+00:00",
+   "earliest_public": "2026-10-29T22:14:16Z",
+   "ids": [
+    "MAL-2026-18400",
+    "GHSA-5cmc-vx46-22wx"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "789bet",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-29T16:04:18.242257+00:00",
+   "earliest_public": "2026-10-29T15:34:56.054000Z",
+   "ids": [
+    "MAL-2026-18382",
+    "GHSA-cccw-qphx-7whg"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dowload_ebok_el_piso_mil_el_piso_mil_1_by_katharine_mcgee_h1llc",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-29T22:14:18.632199+00:00",
+   "earliest_public": "2026-10-29T22:14:09.499000Z",
+   "ids": [
+    "MAL-2026-18398",
+    "GHSA-j272-m9j4-g3v9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "m98bet",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-29T16:18:18.604061+00:00",
+   "earliest_public": "2026-10-29T15:36:15.493000Z",
+   "ids": [
+    "MAL-2026-18389",
+    "GHSA-6ggw-hqvq-8wcm"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dowload_ebok_reiki_sviluppa_e_usa_lenergia_reiki_by_matt_harvey_9q55p",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-29T22:14:18.632199+00:00",
+   "earliest_public": "2026-10-29T22:14:16Z",
+   "ids": [
+    "MAL-2026-18401",
+    "GHSA-h86m-7gvf-j79h"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animatecss-tailwind-luminary",
+   "version": "2.0.7",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:07:36.055498+00:00",
+   "earliest_public": "2026-10-29T14:37:06.774423Z",
+   "ids": [
+    "MAL-2026-18071"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "tailwindcss-effect-lab",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:07:36.055498+00:00",
+   "earliest_public": "2026-10-29T14:37:05.608316Z",
+   "ids": [
+    "MAL-2026-18087"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@webapp-shared/login-vmok",
+   "version": "0.1.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T10:45:35.988935+00:00",
+   "earliest_public": "2026-10-28T06:30:28Z",
+   "ids": [
+    "GHSA-cmqx-q58q-9m8p"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animatecss-tailwind-vectrix",
+   "version": "2.0.7",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:07:36.055498+00:00",
+   "earliest_public": "2026-10-29T14:14:31.865976Z",
+   "ids": [
+    "MAL-2026-18074"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animate-twcss-bridge",
+   "version": "2.0.6",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:07:36.055498+00:00",
+   "earliest_public": "2026-10-29T14:37:06.731975Z",
+   "ids": [
+    "MAL-2026-18066"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animate-twcss-pack",
+   "version": "2.0.6",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:07:36.055498+00:00",
+   "earliest_public": "2026-10-29T14:37:07.121541Z",
+   "ids": [
+    "MAL-2026-18067"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animate-tailwind-kit",
+   "version": "3.0.4",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:07:36.055498+00:00",
+   "earliest_public": "2026-10-29T14:37:06.233057Z",
+   "ids": [
+    "MAL-2026-18065"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "tailwind-css-keyframes",
+   "version": "1.0.7",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:07:36.055498+00:00",
+   "earliest_public": "2026-10-29T14:37:06.383980Z",
+   "ids": [
+    "MAL-2026-18081"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@webapp-shared/login-vmok",
+   "version": "3.0.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T10:45:35.988935+00:00",
+   "earliest_public": "2026-10-28T06:30:28Z",
+   "ids": [
+    "MAL-2026-18356",
+    "GHSA-cmqx-q58q-9m8p"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "tailwind-fabric",
+   "version": "3.0.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:07:36.055498+00:00",
+   "earliest_public": "2026-10-29T14:14:38.137157Z",
+   "ids": [
+    "MAL-2026-18082"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animatecss-tailwind-binary",
+   "version": "2.0.6",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:07:36.055498+00:00",
+   "earliest_public": "2026-10-29T14:37:06.354354Z",
+   "ids": [
+    "MAL-2026-18068"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "claims-acct-unlock",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T10:45:35.988935+00:00",
+   "earliest_public": "2026-10-30T09:31:22Z",
+   "ids": [
+    "GHSA-73xg-497j-5qqr"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "adorn",
+   "version": "0.1.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:07:36.055498+00:00",
+   "earliest_public": "2019-11-18T18:06:59.571000Z",
+   "ids": [
+    "MAL-2025-14109"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "tailwind-animaflow-kit",
+   "version": "2.0.6",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:07:36.055498+00:00",
+   "earliest_public": "2026-10-29T14:37:06.882042Z",
+   "ids": [
+    "MAL-2026-18077"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animatecss-tailwind-vectrix",
+   "version": "2.0.6",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:07:36.055498+00:00",
+   "earliest_public": "2026-10-29T14:14:31.865976Z",
+   "ids": [
+    "MAL-2026-18074"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dowload_ebok_armageddon_by_max_hastings_kv3s4",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T10:43:06.937318+00:00",
+   "earliest_public": "2026-10-29T22:14:16Z",
+   "ids": [
+    "MAL-2026-18397",
+    "GHSA-p6mc-228w-6q75"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "tailwindcss-visual-kit",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:07:36.055498+00:00",
+   "earliest_public": "2026-10-29T14:37:05.638849Z",
+   "ids": [
+    "MAL-2026-18090"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "tailwind-fabric",
+   "version": "3.0.4",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:07:36.055498+00:00",
+   "earliest_public": "2026-10-29T14:14:38.137157Z",
+   "ids": [
+    "MAL-2026-18082"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animate-tailwind-kit",
+   "version": "3.0.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:07:36.055498+00:00",
+   "earliest_public": "2026-10-29T14:37:06.233057Z",
+   "ids": [
+    "MAL-2026-18065"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animatecss-tailwind-luminary",
+   "version": "2.0.6",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:07:36.055498+00:00",
+   "earliest_public": "2026-10-29T14:37:06.774423Z",
+   "ids": [
+    "MAL-2026-18071"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "adorn",
+   "version": "0.1.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:07:36.055498+00:00",
+   "earliest_public": "2019-11-18T18:06:59.571000Z",
+   "ids": [
+    "MAL-2025-14109"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animatecss-tailwind-graphic",
+   "version": "2.0.6",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:07:36.055498+00:00",
+   "earliest_public": "2026-10-29T14:37:06.436137Z",
+   "ids": [
+    "MAL-2026-18069"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@webapp-shared/login-vmok",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T10:45:35.988935+00:00",
+   "earliest_public": "2026-10-28T06:30:28Z",
+   "ids": [
+    "GHSA-cmqx-q58q-9m8p"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "tailwind-animatecss-kit",
+   "version": "2.0.6",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:07:36.055498+00:00",
+   "earliest_public": "2026-10-29T14:37:06.971918Z",
+   "ids": [
+    "MAL-2026-18079"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "version": "0.12.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T05:23:36Z",
+   "ids": [
+    "GHSA-r4m9-8735-g966"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "version": "0.14.2",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T05:23:36Z",
+   "ids": [
+    "GHSA-r4m9-8735-g966"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@k18k/entrypoint-sdk-linux-x64",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:11:14.532856+00:00",
+   "earliest_public": "2026-10-23T21:47:09Z",
+   "ids": [
+    "GHSA-9fhg-r3w6-g7r4"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "version": "0.14.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T05:23:36Z",
+   "ids": [
+    "GHSA-r4m9-8735-g966"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "agentenact",
+   "version": "0.1.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-10-27T21:39:03Z",
+   "ids": [
+    "GHSA-7p7m-8jmq-qp93"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "version": "0.7.7",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T05:23:36Z",
+   "ids": [
+    "GHSA-r4m9-8735-g966"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "version": "1.4.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-10-26T07:33:14Z",
+   "ids": [
+    "GHSA-rmc5-cxrx-5fh9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "version": "0.7.9",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T05:23:36Z",
+   "ids": [
+    "GHSA-r4m9-8735-g966"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@k18k/entrypoint-sdk-darwin-arm64",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:11:14.532856+00:00",
+   "earliest_public": "2026-10-23T22:05:57Z",
+   "ids": [
+    "GHSA-8wf7-8825-99q7"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "b20miner",
+   "version": "0.2.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:11:14.532856+00:00",
+   "earliest_public": "2026-10-28T23:16:46Z",
+   "ids": [
+    "GHSA-fw7x-6chc-4244"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "signalledger-bridge",
+   "version": "2.0.6",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T14:14:39.242255Z",
+   "ids": [
+    "MAL-2026-18075"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "version": "0.15.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T05:23:36Z",
+   "ids": [
+    "GHSA-r4m9-8735-g966"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-native",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:11:14.532856+00:00",
+   "earliest_public": "2026-10-26T02:17:08Z",
+   "ids": [
+    "GHSA-x94m-hxm5-m298"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "version": "0.11.2-probe-b",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T05:23:36Z",
+   "ids": [
+    "GHSA-r4m9-8735-g966"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animatecss-tailwind-plugin",
+   "version": "2.0.6",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:11:14.532856+00:00",
+   "earliest_public": "2026-10-29T14:14:39.894581Z",
+   "ids": [
+    "MAL-2026-18072"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "version": "0.12.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T05:23:36Z",
+   "ids": [
+    "GHSA-r4m9-8735-g966"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "version": "1.10.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-10-26T07:33:14Z",
+   "ids": [
+    "GHSA-rmc5-cxrx-5fh9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "skillward",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-23T13:55:03Z",
+   "ids": [
+    "GHSA-9wgc-5pgr-25p3"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "version": "0.14.3",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T05:23:36Z",
+   "ids": [
+    "GHSA-r4m9-8735-g966"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "version": "1.6.0-rc.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-10-26T07:33:14Z",
+   "ids": [
+    "GHSA-rmc5-cxrx-5fh9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "version": "1.6.0-rc.2",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-10-26T07:33:14Z",
+   "ids": [
+    "GHSA-rmc5-cxrx-5fh9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-volcengine-provider",
+   "version": "0.2.2",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T09:28:33Z",
+   "ids": [
+    "GHSA-8hr2-m7vq-fhpg"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "b20miner",
+   "version": "0.3.2",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:11:14.532856+00:00",
+   "earliest_public": "2026-10-28T23:16:46Z",
+   "ids": [
+    "GHSA-fw7x-6chc-4244"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "version": "1.9.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-10-26T07:33:14Z",
+   "ids": [
+    "GHSA-rmc5-cxrx-5fh9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-volcengine-provider",
+   "version": "0.1.0-beta.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T09:28:33Z",
+   "ids": [
+    "GHSA-8hr2-m7vq-fhpg"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "numbors",
+   "version": "1.5.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-26T02:39:49Z",
+   "ids": [
+    "GHSA-682c-pwqm-7gxv"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "ctf-agent",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:11:14.532856+00:00",
+   "earliest_public": "2026-10-26T20:42:32Z",
+   "ids": [
+    "GHSA-2j3v-rjgw-5wgg"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "b20miner",
+   "version": "0.1.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:11:14.532856+00:00",
+   "earliest_public": "2026-10-28T23:16:46Z",
+   "ids": [
+    "GHSA-fw7x-6chc-4244"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "version": "1.11.0-rc.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-10-26T07:33:14Z",
+   "ids": [
+    "GHSA-rmc5-cxrx-5fh9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "version": "0.13.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T05:23:36Z",
+   "ids": [
+    "GHSA-r4m9-8735-g966"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animatecss-tailwind-presets",
+   "version": "2.0.3",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:11:14.532856+00:00",
+   "earliest_public": "2026-10-29T14:14:39.616066Z",
+   "ids": [
+    "MAL-2026-18073"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-volcengine-provider",
+   "version": "0.1.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T09:28:33Z",
+   "ids": [
+    "GHSA-8hr2-m7vq-fhpg"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-volcengine-provider",
+   "version": "0.2.6",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T09:28:33Z",
+   "ids": [
+    "GHSA-8hr2-m7vq-fhpg"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "version": "0.12.4",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T05:23:36Z",
+   "ids": [
+    "GHSA-r4m9-8735-g966"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-vm-tester",
+   "version": "0.1.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-27T20:02:26Z",
+   "ids": [
+    "GHSA-84fw-gj66-p5v3"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "version": "1.4.0-rc.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-10-26T07:33:14Z",
+   "ids": [
+    "GHSA-rmc5-cxrx-5fh9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-vm-tester",
+   "version": "0.1.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-27T20:02:26Z",
+   "ids": [
+    "GHSA-84fw-gj66-p5v3"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "version": "0.15.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T05:23:36Z",
+   "ids": [
+    "GHSA-r4m9-8735-g966"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "b20miner",
+   "version": "0.2.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:11:14.532856+00:00",
+   "earliest_public": "2026-10-28T23:16:46Z",
+   "ids": [
+    "GHSA-fw7x-6chc-4244"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "b20miner",
+   "version": "0.1.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:11:14.532856+00:00",
+   "earliest_public": "2026-10-28T23:16:46Z",
+   "ids": [
+    "GHSA-fw7x-6chc-4244"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "version": "0.9.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T05:23:36Z",
+   "ids": [
+    "GHSA-r4m9-8735-g966"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "orqiva-runtime-win32-x64",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-23T21:50:34Z",
+   "ids": [
+    "GHSA-8j59-g9mq-7hf9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "version": "0.9.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T05:23:36Z",
+   "ids": [
+    "GHSA-r4m9-8735-g966"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@k18k/entrypoint-sdk-darwin-x64",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:11:14.532856+00:00",
+   "earliest_public": "2026-10-23T21:44:03Z",
+   "ids": [
+    "GHSA-j58m-rwhr-923h"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "numbors",
+   "version": "1.6.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-26T02:39:49Z",
+   "ids": [
+    "GHSA-682c-pwqm-7gxv"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-vm-tester",
+   "version": "0.1.6",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-27T20:02:26Z",
+   "ids": [
+    "GHSA-84fw-gj66-p5v3"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "version": "1.11.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-10-26T07:33:14Z",
+   "ids": [
+    "GHSA-rmc5-cxrx-5fh9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animatecss-tailwind-presets",
+   "version": "1.0.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:11:14.532856+00:00",
+   "earliest_public": "2026-10-29T14:14:39.616066Z",
+   "ids": [
+    "MAL-2026-18073"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "version": "0.13.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T05:23:36Z",
+   "ids": [
+    "GHSA-r4m9-8735-g966"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "version": "1.3.0-rc.2",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-10-26T07:33:14Z",
+   "ids": [
+    "GHSA-rmc5-cxrx-5fh9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "version": "1.6.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-10-26T07:33:14Z",
+   "ids": [
+    "GHSA-rmc5-cxrx-5fh9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "version": "1.9.2",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-10-26T07:33:14Z",
+   "ids": [
+    "GHSA-rmc5-cxrx-5fh9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "version": "0.12.3",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T05:23:36Z",
+   "ids": [
+    "GHSA-r4m9-8735-g966"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "version": "1.5.0-rc.3",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-10-26T07:33:14Z",
+   "ids": [
+    "GHSA-rmc5-cxrx-5fh9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "version": "0.11.1-probe.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T05:23:36Z",
+   "ids": [
+    "GHSA-r4m9-8735-g966"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "version": "1.7.0-rc.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-10-26T07:33:14Z",
+   "ids": [
+    "GHSA-rmc5-cxrx-5fh9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "overarch-windows-x64-yr",
+   "version": "0.8.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-24T04:13:43Z",
+   "ids": [
+    "GHSA-v5v8-j5gm-pq8v"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-volcengine-provider",
+   "version": "0.2.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T09:28:33Z",
+   "ids": [
+    "GHSA-8hr2-m7vq-fhpg"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "version": "1.9.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-10-26T07:33:14Z",
+   "ids": [
+    "GHSA-rmc5-cxrx-5fh9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-vm-tester",
+   "version": "0.1.7",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-27T20:02:26Z",
+   "ids": [
+    "GHSA-84fw-gj66-p5v3"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "version": "0.8.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T05:23:36Z",
+   "ids": [
+    "GHSA-r4m9-8735-g966"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "version": "1.10.0-rc.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-10-26T07:33:14Z",
+   "ids": [
+    "GHSA-rmc5-cxrx-5fh9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-volcengine-provider",
+   "version": "0.2.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T09:28:33Z",
+   "ids": [
+    "GHSA-8hr2-m7vq-fhpg"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "version": "0.7.8",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T05:23:36Z",
+   "ids": [
+    "GHSA-r4m9-8735-g966"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "signalledger-diagnostics",
+   "version": "2.0.6",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T14:14:38.357261Z",
+   "ids": [
+    "MAL-2026-18076"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-volcengine-provider",
+   "version": "0.2.7",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T09:28:33Z",
+   "ids": [
+    "GHSA-8hr2-m7vq-fhpg"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "identity-two-factor",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T09:31:29Z",
+   "ids": [
+    "GHSA-2hrq-h3vj-5wxm"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "version": "1.7.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-10-26T07:33:14Z",
+   "ids": [
+    "GHSA-rmc5-cxrx-5fh9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "version": "1.3.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-10-26T07:33:14Z",
+   "ids": [
+    "GHSA-rmc5-cxrx-5fh9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "version": "1.6.0-rc.3",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-10-26T07:33:14Z",
+   "ids": [
+    "GHSA-rmc5-cxrx-5fh9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "version": "0.14.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T05:23:36Z",
+   "ids": [
+    "GHSA-r4m9-8735-g966"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "version": "1.8.0-rc.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-10-26T07:33:14Z",
+   "ids": [
+    "GHSA-rmc5-cxrx-5fh9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-vm-tester",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-27T20:02:26Z",
+   "ids": [
+    "GHSA-84fw-gj66-p5v3"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "b20miner",
+   "version": "0.2.3",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:11:14.532856+00:00",
+   "earliest_public": "2026-10-28T23:16:46Z",
+   "ids": [
+    "GHSA-fw7x-6chc-4244"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "version": "0.8.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T05:23:36Z",
+   "ids": [
+    "GHSA-r4m9-8735-g966"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "animatecss-tailwind-helper",
+   "version": "2.0.6",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:11:14.532856+00:00",
+   "earliest_public": "2026-10-29T14:14:39.966093Z",
+   "ids": [
+    "MAL-2026-18070"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "virgil-cli",
+   "version": "0.1.4",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-10-29T13:37:18.217662Z",
+   "ids": [
+    "MAL-2026-17630"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "version": "0.11.2-probe-a",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T05:23:36Z",
+   "ids": [
+    "GHSA-r4m9-8735-g966"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "version": "0.12.2",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T05:23:36Z",
+   "ids": [
+    "GHSA-r4m9-8735-g966"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "version": "1.5.0-rc.2",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-10-26T07:33:14Z",
+   "ids": [
+    "GHSA-rmc5-cxrx-5fh9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "version": "0.12.5",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T05:23:36Z",
+   "ids": [
+    "GHSA-r4m9-8735-g966"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "version": "1.5.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-10-26T07:33:14Z",
+   "ids": [
+    "GHSA-rmc5-cxrx-5fh9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-volcengine-provider",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T09:28:33Z",
+   "ids": [
+    "GHSA-8hr2-m7vq-fhpg"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-redteam-mode",
+   "version": "0.9.2",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:08:31.182528+00:00",
+   "earliest_public": "2026-10-29T05:23:36Z",
+   "ids": [
+    "GHSA-r4m9-8735-g966"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "b20miner",
+   "version": "0.2.2",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:11:14.532856+00:00",
+   "earliest_public": "2026-10-28T23:16:46Z",
+   "ids": [
+    "GHSA-fw7x-6chc-4244"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "version": "1.8.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-10-26T07:33:14Z",
+   "ids": [
+    "GHSA-rmc5-cxrx-5fh9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@worca/app",
+   "version": "1.9.0-rc.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-10-26T07:33:14Z",
+   "ids": [
+    "GHSA-rmc5-cxrx-5fh9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "agentenact",
+   "version": "0.1.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-10-27T21:39:03Z",
+   "ids": [
+    "GHSA-7p7m-8jmq-qp93"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "noxleyss",
+   "version": "1.1.11",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T12:14:36.512159+00:00",
+   "earliest_public": "2026-10-29T13:37:18.585890Z",
+   "ids": [
+    "MAL-2026-17402"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@jm-telefonica/multibrand-components",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T12:14:36.512159+00:00",
+   "earliest_public": "2026-10-25T15:31:36Z",
+   "ids": [
+    "GHSA-xrpm-2w69-j2r7"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@factoryz/apollo",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T12:14:36.512159+00:00",
+   "earliest_public": "2026-10-25T15:31:36Z",
+   "ids": [
+    "GHSA-8wg4-rwxf-cv7v"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@futurae-public/adaptive-js",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T12:14:36.512159+00:00",
+   "earliest_public": "2026-10-25T15:31:36Z",
+   "ids": [
+    "GHSA-79qp-32qv-632x"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "sc-geeksquad-core",
+   "version": "99.9.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T12:17:01.046123+00:00",
+   "earliest_public": "2026-08-05T13:08:53.322400Z",
+   "ids": [
+    "MAL-2026-12435"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "noxleyss",
+   "version": "2.0.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T12:14:36.512159+00:00",
+   "earliest_public": "2026-10-29T13:37:18.585890Z",
+   "ids": [
+    "MAL-2026-17402"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "rs-lookout-sandbox-poc",
+   "version": "1.0.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T12:17:01.046123+00:00",
+   "earliest_public": "2026-10-20T18:46:13.674706Z",
+   "ids": [
+    "MAL-2026-18109"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "sc-font-icons",
+   "version": "99.9.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T12:17:01.046123+00:00",
+   "earliest_public": "2026-08-05T14:19:42.547221Z",
+   "ids": [
+    "MAL-2026-12800"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@postex/common",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T12:14:36.512159+00:00",
+   "earliest_public": "2026-10-25T15:31:36Z",
+   "ids": [
+    "GHSA-cxq5-px5q-3gm4"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@fmr-ap153177/apex-kit-icons",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T12:14:36.512159+00:00",
+   "earliest_public": "2026-10-25T15:31:36Z",
+   "ids": [
+    "GHSA-vw9v-ghxv-m2gw"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "fanarena-common",
+   "version": "99.9.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T12:17:01.046123+00:00",
+   "earliest_public": "2026-10-20T04:20:16.090068Z",
+   "ids": [
+    "MAL-2026-18063"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@generic-means/ing-feat-scanner-libs",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T12:14:36.512159+00:00",
+   "earliest_public": "2026-10-25T15:31:36Z",
+   "ids": [
+    "GHSA-3qv7-4fg6-54gp"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "sc-wizard",
+   "version": "99.9.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T12:17:01.046123+00:00",
+   "earliest_public": "2026-10-20T03:47:10.361366Z",
+   "ids": [
+    "MAL-2026-18062"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@pcb-dp/qa-commons",
+   "version": "1.0.10",
+   "label": "malicious",
+   "flagged_at": "2026-10-29T23:25:46.795026+00:00",
+   "earliest_public": "2026-10-30T18:05:50.271000Z",
+   "ids": [
+    "GHSA-w4v4-fj9q-cfj5"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@pcb-dp/qa-commons",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T10:45:35.988935+00:00",
+   "earliest_public": "2026-10-30T18:05:50.271000Z",
+   "ids": [
+    "GHSA-w4v4-fj9q-cfj5"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@pcb-dp/qa-commons",
+   "version": "1.0.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-29T16:00:30.550331+00:00",
+   "earliest_public": "2026-10-30T18:05:50.271000Z",
+   "ids": [
+    "GHSA-w4v4-fj9q-cfj5"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "tefeest-npm-com-test",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T10:45:35.988935+00:00",
+   "earliest_public": "2026-10-30T18:04:34Z",
+   "ids": [
+    "GHSA-w7c9-wmgh-2r69"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "tabby-fknat",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T17:19:29.634579+00:00",
+   "earliest_public": "2026-10-30T15:30:35Z",
+   "ids": [
+    "GHSA-2qvg-983g-prh5"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dependencykfeg",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T10:45:35.988935+00:00",
+   "earliest_public": "2026-10-30T18:04:33Z",
+   "ids": [
+    "GHSA-7p3p-8gfg-8grq"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@sxm-content-creators/tools-ds",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T10:45:35.988935+00:00",
+   "earliest_public": "2026-10-30T18:06:12.196000Z",
+   "ids": [
+    "GHSA-x4jx-pc3h-93v6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@mamans2973/maman",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-31T17:30:15.035039+00:00",
+   "earliest_public": "2026-10-31T16:09:39Z",
+   "ids": [
+    "GHSA-fg5w-8hhw-8j6h"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-volcengine-provider",
+   "version": "0.2.9",
+   "label": "malicious",
+   "flagged_at": "2026-10-31T22:08:19.443912+00:00",
+   "earliest_public": "2026-10-29T09:28:33Z",
+   "ids": [
+    "GHSA-8hr2-m7vq-fhpg"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "hs-framework",
+   "version": "999.9.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-28T17:18:09.926158+00:00",
+   "earliest_public": "2026-11-01T08:14:47.376631Z",
+   "ids": [
+    "MAL-2026-18434"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "hs-framework",
+   "version": "999.9.2",
+   "label": "malicious",
+   "flagged_at": "2026-10-28T17:48:10.193502+00:00",
+   "earliest_public": "2026-11-01T08:14:47.376631Z",
+   "ids": [
+    "MAL-2026-18434"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "hs-framework",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T14:13:27.268864+00:00",
+   "earliest_public": "2026-11-01T09:30:27Z",
+   "ids": [
+    "GHSA-mmpx-xm69-xmv9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "atlassian-wallboard-plugin",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-01T19:23:18.364188+00:00",
+   "earliest_public": "2026-11-01T18:30:25Z",
+   "ids": [
+    "GHSA-vj43-6r45-847h"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-screenshot-native",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-02T00:26:44.172725+00:00",
+   "earliest_public": "2026-11-01T22:50:30Z",
+   "ids": [
+    "GHSA-6f53-8jrf-3x9j"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@bil-rgb/baileys",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-02T03:24:02.983050+00:00",
+   "earliest_public": "2026-11-02T03:30:37Z",
+   "ids": [
+    "GHSA-9xq2-7mfg-rrmx"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@bil-rgb/baileys",
+   "version": "1.0.1",
+   "label": "malicious",
+   "flagged_at": "2026-11-02T03:24:02.983050+00:00",
+   "earliest_public": "2026-11-02T02:17:04.198949Z",
+   "ids": [
+    "MAL-2026-18441",
+    "GHSA-9xq2-7mfg-rrmx"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@bil-rgb/baileys",
+   "version": "1.0.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-02T03:24:02.983050+00:00",
+   "earliest_public": "2026-11-02T02:17:04.198949Z",
+   "ids": [
+    "MAL-2026-18441",
+    "GHSA-9xq2-7mfg-rrmx"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "sol-wallet-adapter",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-02T02:34:23.212000+00:00",
+   "earliest_public": "2026-11-02T06:31:28Z",
+   "ids": [
+    "GHSA-j62h-2r3r-ggh9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "calculator-preinstall-chain-demo",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-01T01:23:34.926363+00:00",
+   "earliest_public": "2026-11-02T06:31:27Z",
+   "ids": [
+    "GHSA-5mwr-h84x-47h6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "ms-client-portal",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-31T13:10:22.507060+00:00",
+   "earliest_public": "2026-11-02T06:31:28Z",
+   "ids": [
+    "GHSA-q9p6-j8q4-8qh9"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "calculator-preinstall-hook-demo",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-01T01:23:34.926363+00:00",
+   "earliest_public": "2026-11-02T06:31:28Z",
+   "ids": [
+    "GHSA-p373-68vj-fvrh"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "wallet-adapter-base",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-01T21:34:22.724078+00:00",
+   "earliest_public": "2026-11-02T06:31:28Z",
+   "ids": [
+    "GHSA-r89f-jjgp-3q97"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "contracts-upgradeable",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-02T02:30:30.750912+00:00",
+   "earliest_public": "2026-11-02T06:31:28Z",
+   "ids": [
+    "GHSA-v7f8-27g9-qx88"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "scdn-jquery",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-02T06:25:51.217248+00:00",
+   "earliest_public": "2026-11-02T06:31:28Z",
+   "ids": [
+    "GHSA-543q-wq5f-hmgh"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "claims-ac1",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-01T19:23:18.364188+00:00",
+   "earliest_public": "2026-11-02T06:31:28Z",
+   "ids": [
+    "GHSA-3x3m-5j3w-83rj"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "axelarjs-sdk",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-01T02:22:19.833669+00:00",
+   "earliest_public": "2026-11-02T06:31:28Z",
+   "ids": [
+    "GHSA-69w5-x7cm-v78h"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@mobile-platform/magnetic-components",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-31T01:14:03.630168+00:00",
+   "earliest_public": "2026-11-02T06:31:28Z",
+   "ids": [
+    "GHSA-q54x-hhg5-963x"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "atlassian-wallboard-plugin1",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-01T19:23:18.364188+00:00",
+   "earliest_public": "2026-11-02T13:34:28Z",
+   "ids": [
+    "GHSA-frgx-cf5w-vxr5"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "persona-ai-sdk",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-02T12:32:29.850810+00:00",
+   "earliest_public": "2026-11-02T11:02:02Z",
+   "ids": [
+    "GHSA-2v69-q2gc-qm5j"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@bigdevin55/calculator-install-hook",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-01T01:23:34.926363+00:00",
+   "earliest_public": "2026-11-02T16:14:44.434000Z",
+   "ids": [
+    "MAL-2026-18466",
+    "GHSA-v4v4-v74v-86vq"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "tailwindcss-animate-bridge",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T12:17:01.046123+00:00",
+   "earliest_public": "2026-11-02T15:50:44Z",
+   "ids": [
+    "GHSA-4q2f-q5qq-w9cm"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "pandafortunerush",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-31T05:15:49.076538+00:00",
+   "earliest_public": "2026-11-02T17:17:45Z",
+   "ids": [
+    "GHSA-m4h2-gmhc-mhcp"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "bfvkjmeikpwhqxc",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T18:14:37.408045+00:00",
+   "earliest_public": "2026-11-02T17:32:07Z",
+   "ids": [
+    "GHSA-pg3x-mr83-5crv"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "internal-renderers",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-31T05:15:49.076538+00:00",
+   "earliest_public": "2026-11-02T17:17:45Z",
+   "ids": [
+    "GHSA-whfc-859g-h5j3"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@ifasn/mmdd-doc-mcp",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-31T15:19:44.492311+00:00",
+   "earliest_public": "2026-11-02T21:31:27Z",
+   "ids": [
+    "GHSA-4h5p-w547-9qmv"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@corexium/xbails",
+   "version": "0.0.7",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T04:26:27.225935+00:00",
+   "earliest_public": "2026-11-03T03:37:00.579908Z",
+   "ids": [
+    "MAL-2026-18491"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "luna-baileys",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T23:30:30.096444+00:00",
+   "earliest_public": "2026-11-03T06:46:31Z",
+   "ids": [
+    "GHSA-45rq-6v9r-4475"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@atedone/workspace-context",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-31T01:14:03.630168+00:00",
+   "earliest_public": "2026-11-03T06:31:20Z",
+   "ids": [
+    "GHSA-39ch-q3p3-3j33"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@corexium/xbails",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T04:26:27.225935+00:00",
+   "earliest_public": "2026-11-03T06:31:20Z",
+   "ids": [
+    "GHSA-w544-4xh4-3m6v"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "paidwithtab",
+   "version": "0.4.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T08:35:09.316869+00:00",
+   "earliest_public": "2026-11-03T06:27:47Z",
+   "ids": [
+    "GHSA-vwm6-r9cc-qg37"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "paidwithtab",
+   "version": "0.4.2",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T08:35:09.316869+00:00",
+   "earliest_public": "2026-11-03T06:27:47Z",
+   "ids": [
+    "GHSA-vwm6-r9cc-qg37"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "paidwithtab",
+   "version": "2.3.1",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T08:35:09.316869+00:00",
+   "earliest_public": "2026-11-03T06:27:47Z",
+   "ids": [
+    "GHSA-vwm6-r9cc-qg37"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "paidwithtab",
+   "version": "0.4.1",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T08:35:09.316869+00:00",
+   "earliest_public": "2026-11-03T06:27:47Z",
+   "ids": [
+    "GHSA-vwm6-r9cc-qg37"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "paidwithtab",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T08:35:09.316869+00:00",
+   "earliest_public": "2026-11-03T06:27:47Z",
+   "ids": [
+    "GHSA-vwm6-r9cc-qg37"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "paidwithtab",
+   "version": "2.2.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T08:35:09.316869+00:00",
+   "earliest_public": "2026-11-03T06:27:47Z",
+   "ids": [
+    "GHSA-vwm6-r9cc-qg37"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "paidwithtab",
+   "version": "2.3.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T08:35:09.316869+00:00",
+   "earliest_public": "2026-11-03T06:27:47Z",
+   "ids": [
+    "GHSA-vwm6-r9cc-qg37"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "paidwithtab",
+   "version": "2.4.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T08:35:09.316869+00:00",
+   "earliest_public": "2026-11-03T06:27:47Z",
+   "ids": [
+    "GHSA-vwm6-r9cc-qg37"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "paidwithtab",
+   "version": "2.3.2",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T08:35:09.316869+00:00",
+   "earliest_public": "2026-11-03T06:27:47Z",
+   "ids": [
+    "GHSA-vwm6-r9cc-qg37"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-moss-console",
+   "version": "1.1.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T09:28:12.617885+00:00",
+   "earliest_public": "2026-11-03T07:25:58Z",
+   "ids": [
+    "GHSA-cw2g-cxwh-wqqm"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-moss-console",
+   "version": "1.2.1",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T09:28:12.617885+00:00",
+   "earliest_public": "2026-11-03T07:25:58Z",
+   "ids": [
+    "GHSA-cw2g-cxwh-wqqm"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-moss-console",
+   "version": "1.0.1",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T09:28:12.617885+00:00",
+   "earliest_public": "2026-11-03T07:25:58Z",
+   "ids": [
+    "GHSA-cw2g-cxwh-wqqm"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-moss-console",
+   "version": "1.0.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T09:28:12.617885+00:00",
+   "earliest_public": "2026-11-03T07:25:58Z",
+   "ids": [
+    "GHSA-cw2g-cxwh-wqqm"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-moss-console",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T09:28:12.617885+00:00",
+   "earliest_public": "2026-11-03T07:25:58Z",
+   "ids": [
+    "GHSA-cw2g-cxwh-wqqm"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-moss-console",
+   "version": "1.2.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T09:28:12.617885+00:00",
+   "earliest_public": "2026-11-03T07:25:58Z",
+   "ids": [
+    "GHSA-cw2g-cxwh-wqqm"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-moss-console",
+   "version": "3.0.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T09:28:12.617885+00:00",
+   "earliest_public": "2026-11-03T07:25:58Z",
+   "ids": [
+    "GHSA-cw2g-cxwh-wqqm"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "vibes-plug",
+   "version": "3.9.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T11:27:24.257741+00:00",
+   "earliest_public": "2026-11-03T09:21:40Z",
+   "ids": [
+    "GHSA-xfv7-hqg2-67x3"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-moss-wallpaper",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T11:27:24.257741+00:00",
+   "earliest_public": "2026-11-03T10:01:57Z",
+   "ids": [
+    "GHSA-rgvh-3r77-gg9c"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "vibes-plug",
+   "version": "4.2.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T11:27:24.257741+00:00",
+   "earliest_public": "2026-11-03T09:21:40Z",
+   "ids": [
+    "GHSA-xfv7-hqg2-67x3"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "vibes-plug",
+   "version": "4.2.1",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T11:27:24.257741+00:00",
+   "earliest_public": "2026-11-03T09:21:40Z",
+   "ids": [
+    "GHSA-xfv7-hqg2-67x3"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "version": "1.1.6",
+   "label": "malicious",
+   "flagged_at": "2026-11-01T21:26:23.347432+00:00",
+   "earliest_public": "2026-11-03T12:27:37Z",
+   "ids": [
+    "GHSA-v25g-rj4q-4q96"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "version": "1.1.14",
+   "label": "malicious",
+   "flagged_at": "2026-11-02T21:50:23.565026+00:00",
+   "earliest_public": "2026-11-03T12:27:37Z",
+   "ids": [
+    "GHSA-v25g-rj4q-4q96"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "version": "1.1.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-01T13:20:24.539114+00:00",
+   "earliest_public": "2026-11-03T12:27:37Z",
+   "ids": [
+    "GHSA-v25g-rj4q-4q96"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "version": "1.0.1",
+   "label": "malicious",
+   "flagged_at": "2026-11-01T10:06:23.509655+00:00",
+   "earliest_public": "2026-11-03T12:27:37Z",
+   "ids": [
+    "GHSA-v25g-rj4q-4q96"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "version": "1.1.12",
+   "label": "malicious",
+   "flagged_at": "2026-11-02T14:54:23.977807+00:00",
+   "earliest_public": "2026-11-03T12:27:37Z",
+   "ids": [
+    "GHSA-v25g-rj4q-4q96"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "version": "1.0.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-01T07:58:19.487904+00:00",
+   "earliest_public": "2026-11-03T12:27:37Z",
+   "ids": [
+    "GHSA-v25g-rj4q-4q96"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "version": "1.1.1",
+   "label": "malicious",
+   "flagged_at": "2026-11-01T13:42:20.381694+00:00",
+   "earliest_public": "2026-11-03T12:27:37Z",
+   "ids": [
+    "GHSA-v25g-rj4q-4q96"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "version": "1.1.9",
+   "label": "malicious",
+   "flagged_at": "2026-11-02T10:56:20.268348+00:00",
+   "earliest_public": "2026-11-03T12:27:37Z",
+   "ids": [
+    "GHSA-v25g-rj4q-4q96"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "version": "1.1.13",
+   "label": "malicious",
+   "flagged_at": "2026-11-02T16:38:19.754124+00:00",
+   "earliest_public": "2026-11-03T12:27:37Z",
+   "ids": [
+    "GHSA-v25g-rj4q-4q96"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "version": "1.1.5",
+   "label": "malicious",
+   "flagged_at": "2026-11-01T19:24:19.708545+00:00",
+   "earliest_public": "2026-11-03T12:27:37Z",
+   "ids": [
+    "GHSA-v25g-rj4q-4q96"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "version": "1.0.2",
+   "label": "malicious",
+   "flagged_at": "2026-11-01T11:20:26.356360+00:00",
+   "earliest_public": "2026-11-03T12:27:37Z",
+   "ids": [
+    "GHSA-v25g-rj4q-4q96"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "version": "1.1.8",
+   "label": "malicious",
+   "flagged_at": "2026-11-02T08:30:28.409371+00:00",
+   "earliest_public": "2026-11-03T12:27:37Z",
+   "ids": [
+    "GHSA-v25g-rj4q-4q96"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "version": "1.1.7",
+   "label": "malicious",
+   "flagged_at": "2026-11-02T07:34:25.464481+00:00",
+   "earliest_public": "2026-11-03T12:27:37Z",
+   "ids": [
+    "GHSA-v25g-rj4q-4q96"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "version": "1.1.3",
+   "label": "malicious",
+   "flagged_at": "2026-11-01T16:24:19.633155+00:00",
+   "earliest_public": "2026-11-03T12:27:37Z",
+   "ids": [
+    "GHSA-v25g-rj4q-4q96"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "version": "1.1.17",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T10:44:19.598148+00:00",
+   "earliest_public": "2026-11-03T12:27:37Z",
+   "ids": [
+    "GHSA-v25g-rj4q-4q96"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.129",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.190",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.185",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.143",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.175",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.110",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.149",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.168",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.198",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.98",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.101",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.161",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.191",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.140",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.142",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.173",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.96",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.123",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.116",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.181",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.117",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.133",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.108",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.138",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.147",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.97",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.112",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.195",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.115",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.136",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.170",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.128",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.137",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.194",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.182",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.93",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.119",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.130",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.158",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.157",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.132",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.105",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.114",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.188",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.145",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.111",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.95",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.144",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.187",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.122",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.127",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.151",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.166",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.171",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.124",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.109",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.125",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.148",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.179",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.107",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.159",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.160",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.153",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.139",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.94",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.100",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.156",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.121",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.164",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.169",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.193",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.99",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.184",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.176",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.163",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.197",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.154",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.141",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.104",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.102",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.152",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.134",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.135",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.118",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.162",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.113",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.106",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.126",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.167",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.131",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.183",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.120",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.155",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.165",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.177",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.196",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.172",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.150",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.178",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.186",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.103",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.192",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.146",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.189",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "blitzstrike",
+   "version": "2.4.174",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T13:34:52.557885+00:00",
+   "earliest_public": "2026-11-03T11:25:54Z",
+   "ids": [
+    "GHSA-g8hc-9fqj-qjj6"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nulio-connector",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T14:28:39.648406+00:00",
+   "earliest_public": "2026-11-03T12:27:37Z",
+   "ids": [
+    "GHSA-v25g-rj4q-4q96"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@ifasn/mmdd-doc-mcp",
+   "version": "2.1.1",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T16:50:25.952605+00:00",
+   "earliest_public": "2026-11-02T21:31:27Z",
+   "ids": [
+    "GHSA-4h5p-w547-9qmv"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "passwordcrackv2",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-11-03T22:10:36Z",
+   "ids": [
+    "GHSA-pqwv-7rr5-v32f"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "passwordcracker",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T11:13:46.778719+00:00",
+   "earliest_public": "2026-11-03T22:10:36Z",
+   "ids": [
+    "GHSA-5crh-hjrq-j9p4"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@ifasn/ms-doc-mcp",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T15:22:20.395143+00:00",
+   "earliest_public": "2026-11-04T06:32:52Z",
+   "ids": [
+    "GHSA-556m-xfwj-7wff"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "filipt",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-02T19:28:20.039866+00:00",
+   "earliest_public": "2026-11-04T17:28:45Z",
+   "ids": [
+    "GHSA-56fp-mx7r-63x8"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@adminide-stack/yantra-help-browser",
+   "version": "12.0.192-alpha.2",
+   "label": "malicious",
+   "flagged_at": "2026-11-04T21:29:23.904679+00:00",
+   "earliest_public": "2026-11-04T19:47:01Z",
+   "ids": [
+    "GHSA-7wfq-2q8j-q4xj"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "cdeops",
+   "version": "13.5.33",
+   "label": "malicious",
+   "flagged_at": "2026-11-04T21:29:23.904679+00:00",
+   "earliest_public": "2026-11-04T19:46:05Z",
+   "ids": [
+    "GHSA-4rxj-jcfq-cpm2"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "cdeops",
+   "version": "13.5.32",
+   "label": "malicious",
+   "flagged_at": "2026-11-04T21:29:23.904679+00:00",
+   "earliest_public": "2026-11-04T19:46:05Z",
+   "ids": [
+    "GHSA-4rxj-jcfq-cpm2"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@adminide-stack/yantra-help-browser",
+   "version": "12.0.195",
+   "label": "malicious",
+   "flagged_at": "2026-11-04T21:29:23.904679+00:00",
+   "earliest_public": "2026-11-04T19:47:01Z",
+   "ids": [
+    "GHSA-7wfq-2q8j-q4xj"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "cdeops",
+   "version": "13.5.30-alpha.64",
+   "label": "malicious",
+   "flagged_at": "2026-11-04T21:29:23.904679+00:00",
+   "earliest_public": "2026-11-04T19:46:05Z",
+   "ids": [
+    "GHSA-4rxj-jcfq-cpm2"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@adminide-stack/yantra-help-browser",
+   "version": "12.0.192",
+   "label": "malicious",
+   "flagged_at": "2026-11-04T21:29:23.904679+00:00",
+   "earliest_public": "2026-11-04T19:47:01Z",
+   "ids": [
+    "GHSA-7wfq-2q8j-q4xj"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@adminide-stack/yantra-help-browser",
+   "version": "12.0.193-alpha.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-04T21:29:23.904679+00:00",
+   "earliest_public": "2026-11-04T19:47:01Z",
+   "ids": [
+    "GHSA-7wfq-2q8j-q4xj"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "cdeops",
+   "version": "13.5.37",
+   "label": "malicious",
+   "flagged_at": "2026-11-04T21:29:23.904679+00:00",
+   "earliest_public": "2026-11-04T19:46:05Z",
+   "ids": [
+    "GHSA-4rxj-jcfq-cpm2"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@adminide-stack/forms-core",
+   "version": "5.1.9-alpha.2",
+   "label": "malicious",
+   "flagged_at": "2026-11-04T21:29:23.904679+00:00",
+   "earliest_public": "2026-11-04T19:46:25Z",
+   "ids": [
+    "GHSA-qrh3-jr62-6rfm"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@adminide-stack/forms-core",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-04T21:29:23.904679+00:00",
+   "earliest_public": "2026-11-04T19:46:25Z",
+   "ids": [
+    "GHSA-qrh3-jr62-6rfm"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "cdeops",
+   "version": "13.5.25-alpha.1",
+   "label": "malicious",
+   "flagged_at": "2026-11-04T21:29:23.904679+00:00",
+   "earliest_public": "2026-11-04T19:46:05Z",
+   "ids": [
+    "GHSA-4rxj-jcfq-cpm2"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@adminide-stack/forms-core",
+   "version": "5.1.9-alpha.14",
+   "label": "malicious",
+   "flagged_at": "2026-11-04T21:29:23.904679+00:00",
+   "earliest_public": "2026-11-04T19:46:25Z",
+   "ids": [
+    "GHSA-qrh3-jr62-6rfm"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@adminide-stack/forms-core",
+   "version": "5.1.9-alpha.4",
+   "label": "malicious",
+   "flagged_at": "2026-11-04T21:29:23.904679+00:00",
+   "earliest_public": "2026-11-04T19:46:25Z",
+   "ids": [
+    "GHSA-qrh3-jr62-6rfm"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "cdeops",
+   "version": "13.5.29",
+   "label": "malicious",
+   "flagged_at": "2026-11-04T21:29:23.904679+00:00",
+   "earliest_public": "2026-11-04T19:46:05Z",
+   "ids": [
+    "GHSA-4rxj-jcfq-cpm2"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "cdeops",
+   "version": "13.5.30-alpha.66",
+   "label": "malicious",
+   "flagged_at": "2026-11-04T21:29:23.904679+00:00",
+   "earliest_public": "2026-11-04T19:46:05Z",
+   "ids": [
+    "GHSA-4rxj-jcfq-cpm2"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "cdeops",
+   "version": "13.5.26-alpha.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-04T21:29:23.904679+00:00",
+   "earliest_public": "2026-11-04T19:46:05Z",
+   "ids": [
+    "GHSA-4rxj-jcfq-cpm2"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@adminide-stack/yantra-help-browser",
+   "version": "12.0.193",
+   "label": "malicious",
+   "flagged_at": "2026-11-04T21:29:23.904679+00:00",
+   "earliest_public": "2026-11-04T19:47:01Z",
+   "ids": [
+    "GHSA-7wfq-2q8j-q4xj"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "cdeops",
+   "version": "13.5.27-alpha.2",
+   "label": "malicious",
+   "flagged_at": "2026-11-04T21:29:23.904679+00:00",
+   "earliest_public": "2026-11-04T19:46:05Z",
+   "ids": [
+    "GHSA-4rxj-jcfq-cpm2"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@adminide-stack/yantra-help-browser",
+   "version": "12.0.192-alpha.1",
+   "label": "malicious",
+   "flagged_at": "2026-11-04T21:29:23.904679+00:00",
+   "earliest_public": "2026-11-04T19:47:01Z",
+   "ids": [
+    "GHSA-7wfq-2q8j-q4xj"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@adminide-stack/yantra-help-browser",
+   "version": "12.0.192-alpha.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-04T21:29:23.904679+00:00",
+   "earliest_public": "2026-11-04T19:47:01Z",
+   "ids": [
+    "GHSA-7wfq-2q8j-q4xj"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "lunaaa-baileys",
+   "version": "9.0.22",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T12:14:36.512159+00:00",
+   "earliest_public": "2026-11-05T05:00:44Z",
+   "ids": [
+    "MAL-2026-18690"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "lunaaa-baileys",
+   "version": "1.1.0",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T12:14:36.512159+00:00",
+   "earliest_public": "2026-11-05T05:00:44Z",
+   "ids": [
+    "MAL-2026-18690"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "lunaaa-baileys",
+   "version": "9.0.23",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T12:14:36.512159+00:00",
+   "earliest_public": "2026-11-05T05:00:44Z",
+   "ids": [
+    "MAL-2026-18690"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "lunaaa-baileys",
+   "version": "1.1.1",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T12:14:36.512159+00:00",
+   "earliest_public": "2026-11-05T05:00:44Z",
+   "ids": [
+    "MAL-2026-18690"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "version": "2.4.1",
+   "label": "malicious",
+   "flagged_at": "2026-11-02T10:22:19.509937+00:00",
+   "earliest_public": "2026-11-05T05:19:35Z",
+   "ids": [
+    "GHSA-q7g7-jwp5-cvgh"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "version": "2.4.3",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T10:04:19.917288+00:00",
+   "earliest_public": "2026-11-05T05:19:35Z",
+   "ids": [
+    "GHSA-q7g7-jwp5-cvgh"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "version": "2.7.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-04T10:10:22.906533+00:00",
+   "earliest_public": "2026-11-05T05:19:35Z",
+   "ids": [
+    "GHSA-q7g7-jwp5-cvgh"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "version": "2.2.4",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T10:43:06.937318+00:00",
+   "earliest_public": "2026-11-05T05:19:35Z",
+   "ids": [
+    "GHSA-q7g7-jwp5-cvgh"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "version": "3.0.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-04T13:28:22.660664+00:00",
+   "earliest_public": "2026-11-05T05:19:35Z",
+   "ids": [
+    "GHSA-q7g7-jwp5-cvgh"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "version": "2.4.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-02T08:08:22.265586+00:00",
+   "earliest_public": "2026-11-05T05:19:35Z",
+   "ids": [
+    "GHSA-q7g7-jwp5-cvgh"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "version": "2.6.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-04T06:10:21.288324+00:00",
+   "earliest_public": "2026-11-05T05:19:35Z",
+   "ids": [
+    "GHSA-q7g7-jwp5-cvgh"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "version": "2.4.2",
+   "label": "malicious",
+   "flagged_at": "2026-11-03T09:34:19.510212+00:00",
+   "earliest_public": "2026-11-05T05:19:35Z",
+   "ids": [
+    "GHSA-q7g7-jwp5-cvgh"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@axo_cuy/baileyss",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-02T03:24:02.983050+00:00",
+   "earliest_public": "2026-11-05T06:34:44Z",
+   "ids": [
+    "GHSA-4xm7-j9vm-7cfq"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "lunaaa-baileys",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-10-30T12:14:36.512159+00:00",
+   "earliest_public": "2026-11-05T06:34:44Z",
+   "ids": [
+    "GHSA-rr77-wr29-jh28"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "version": "2.2.1",
+   "label": "malicious",
+   "flagged_at": "2026-11-05T07:28:08.424234+00:00",
+   "earliest_public": "2026-11-05T05:19:35Z",
+   "ids": [
+    "GHSA-q7g7-jwp5-cvgh"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "version": "2.0.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-05T07:28:08.424234+00:00",
+   "earliest_public": "2026-11-05T05:19:35Z",
+   "ids": [
+    "GHSA-q7g7-jwp5-cvgh"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-05T07:28:08.424234+00:00",
+   "earliest_public": "2026-11-05T05:19:35Z",
+   "ids": [
+    "GHSA-q7g7-jwp5-cvgh"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "version": "2.2.2",
+   "label": "malicious",
+   "flagged_at": "2026-11-05T07:28:08.424234+00:00",
+   "earliest_public": "2026-11-05T05:19:35Z",
+   "ids": [
+    "GHSA-q7g7-jwp5-cvgh"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "version": "2.1.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-05T07:28:08.424234+00:00",
+   "earliest_public": "2026-11-05T05:19:35Z",
+   "ids": [
+    "GHSA-q7g7-jwp5-cvgh"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "version": "2.0.1",
+   "label": "malicious",
+   "flagged_at": "2026-11-05T07:28:08.424234+00:00",
+   "earliest_public": "2026-11-05T05:19:35Z",
+   "ids": [
+    "GHSA-q7g7-jwp5-cvgh"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "version": "2.2.3",
+   "label": "malicious",
+   "flagged_at": "2026-11-05T07:28:08.424234+00:00",
+   "earliest_public": "2026-11-05T05:19:35Z",
+   "ids": [
+    "GHSA-q7g7-jwp5-cvgh"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "synapse-hub",
+   "version": "2.2.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-05T07:28:08.424234+00:00",
+   "earliest_public": "2026-11-05T05:19:35Z",
+   "ids": [
+    "GHSA-q7g7-jwp5-cvgh"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-purge",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-05T17:33:31.742412+00:00",
+   "earliest_public": "2026-11-05T17:03:44Z",
+   "ids": [
+    "GHSA-w7xp-2vj9-g24m"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@gemshell/win32-x64",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-05T23:31:24.622202+00:00",
+   "earliest_public": "2026-11-05T21:57:54Z",
+   "ids": [
+    "GHSA-fq5g-5qrm-crjh"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@nuri.yavuz.tr.2/my-unique-pinger",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-06T00:30:36.667310+00:00",
+   "earliest_public": "2026-11-06T00:31:39Z",
+   "ids": [
+    "GHSA-w25j-c6g4-mhwq"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@solana/web3.js",
+   "version": "3.2.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-06T22:10:21.184729+00:00",
+   "earliest_public": "2024-12-04T00:35:04.451926Z",
+   "ids": [
+    "MAL-2024-11183"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "modelsdesk",
+   "version": "0.4.1",
+   "label": "malicious",
+   "flagged_at": "2026-11-06T23:31:34.186124+00:00",
+   "earliest_public": "2026-11-06T21:30:03Z",
+   "ids": [
+    "GHSA-6r42-frvg-f73q"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "modelsdesk",
+   "version": "0.2.1",
+   "label": "malicious",
+   "flagged_at": "2026-11-06T23:31:34.186124+00:00",
+   "earliest_public": "2026-11-06T21:30:03Z",
+   "ids": [
+    "GHSA-6r42-frvg-f73q"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "modelsdesk",
+   "version": "0.3.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-06T23:31:34.186124+00:00",
+   "earliest_public": "2026-11-06T21:30:03Z",
+   "ids": [
+    "GHSA-6r42-frvg-f73q"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "kampodine",
+   "version": "0.2.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-06T23:31:34.186124+00:00",
+   "earliest_public": "2026-11-06T21:27:59Z",
+   "ids": [
+    "GHSA-j6x3-5wfw-v23f"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "kampodine",
+   "version": "0.2.1",
+   "label": "malicious",
+   "flagged_at": "2026-11-06T23:31:34.186124+00:00",
+   "earliest_public": "2026-11-06T21:27:59Z",
+   "ids": [
+    "GHSA-j6x3-5wfw-v23f"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "kampodine",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-06T23:31:34.186124+00:00",
+   "earliest_public": "2026-11-06T21:27:59Z",
+   "ids": [
+    "GHSA-j6x3-5wfw-v23f"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "modelsdesk",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-06T23:31:34.186124+00:00",
+   "earliest_public": "2026-11-06T21:30:03Z",
+   "ids": [
+    "GHSA-6r42-frvg-f73q"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "modelsdesk",
+   "version": "0.2.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-06T23:31:34.186124+00:00",
+   "earliest_public": "2026-11-06T21:30:03Z",
+   "ids": [
+    "GHSA-6r42-frvg-f73q"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "kampodine",
+   "version": "0.3.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-06T23:31:34.186124+00:00",
+   "earliest_public": "2026-11-06T21:27:59Z",
+   "ids": [
+    "GHSA-j6x3-5wfw-v23f"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "kampodine",
+   "version": "0.4.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-06T23:31:34.186124+00:00",
+   "earliest_public": "2026-11-06T21:27:59Z",
+   "ids": [
+    "GHSA-j6x3-5wfw-v23f"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "kampodine",
+   "version": "0.2.2",
+   "label": "malicious",
+   "flagged_at": "2026-11-06T23:31:34.186124+00:00",
+   "earliest_public": "2026-11-06T21:27:59Z",
+   "ids": [
+    "GHSA-j6x3-5wfw-v23f"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "modelsdesk",
+   "version": "0.4.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-06T23:31:34.186124+00:00",
+   "earliest_public": "2026-11-06T21:30:03Z",
+   "ids": [
+    "GHSA-6r42-frvg-f73q"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "kampodine",
+   "version": "0.1.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-06T23:31:34.186124+00:00",
+   "earliest_public": "2026-11-06T21:27:59Z",
+   "ids": [
+    "GHSA-j6x3-5wfw-v23f"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "kampodine",
+   "version": "0.6.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-06T23:31:34.186124+00:00",
+   "earliest_public": "2026-11-06T21:27:59Z",
+   "ids": [
+    "GHSA-j6x3-5wfw-v23f"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "modelsdesk",
+   "version": "0.1.0",
+   "label": "malicious",
+   "flagged_at": "2026-11-06T23:31:34.186124+00:00",
+   "earliest_public": "2026-11-06T21:30:03Z",
+   "ids": [
+    "GHSA-6r42-frvg-f73q"
+   ]
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dsh-notify-focus",
+   "version": "0.0.0-stage",
+   "label": "malicious",
+   "flagged_at": "2026-11-07T10:37:33.496940+00:00",
+   "earliest_public": "2026-11-07T08:25:08Z",
+   "ids": [
+    "GHSA-xf64-9h92-4jxq"
+   ]
+  }
+ ],
+ "benign": [
+  {
+   "ecosystem": "npm",
+   "name": "sharp",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "esbuild",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "bcrypt",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "puppeteer",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "prisma",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@prisma/client",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "electron",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "husky",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "core-js",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "sqlite3",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "canvas",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "node-sass",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "cypress",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "playwright",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "turbo",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nx",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "protobufjs",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "msw",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "es5-ext",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "nodemon",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "node-gyp",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "fsevents",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "better-sqlite3",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "bufferutil",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "utf-8-validate",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "deasync",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "grpc",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "re2",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "argon2",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "leveldown",
+   "version": null,
+   "label": "benign",
+   "hard": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "express",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "react",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "lodash",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "axios",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "chalk",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "commander",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dotenv",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "zod",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "vite",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "typescript",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "eslint",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "jest",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "next",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "vue",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "ws",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "pg",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "mongoose",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "date-fns",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "uuid",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "semver",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "yargs",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "debug",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "glob",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "rxjs",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "tslib",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "minimist",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "socket.io",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "redis",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "winston",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "cheerio",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "jsonwebtoken",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "passport",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "graphql",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "knex",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "sequelize",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "ethers",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "discord.js",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "openai",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anthropic-ai/sdk",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@modelcontextprotocol/sdk",
+   "version": null,
+   "label": "benign",
+   "hard": false
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "requests",
+   "version": null,
+   "label": "benign"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "numpy",
+   "version": null,
+   "label": "benign"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "pandas",
+   "version": null,
+   "label": "benign"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "cryptography",
+   "version": null,
+   "label": "benign"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "psycopg2",
+   "version": null,
+   "label": "benign"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "pillow",
+   "version": null,
+   "label": "benign"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "lxml",
+   "version": null,
+   "label": "benign"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "grpcio",
+   "version": null,
+   "label": "benign"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "torch",
+   "version": null,
+   "label": "benign"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "boto3",
+   "version": null,
+   "label": "benign"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "setuptools",
+   "version": null,
+   "label": "benign"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "pyyaml",
+   "version": null,
+   "label": "benign"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "urllib3",
+   "version": null,
+   "label": "benign"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "paramiko",
+   "version": null,
+   "label": "benign"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "pycryptodome",
+   "version": null,
+   "label": "benign"
+  }
+ ],
+ "recent": [
+  {
+   "ecosystem": "npm",
+   "name": "@notionhq/notion-mcp-server",
+   "version": "2.6.2",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@sentry/mcp-server",
+   "version": "4.8.0",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@processon/mcp-server-processon-node",
+   "version": "1.0.10",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@apify/actors-mcp-server",
+   "version": "0.25.0",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "kubernetes-mcp-server",
+   "version": "0.2.0",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@ui5/mcp-server",
+   "version": "0.3.3",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@upstash/context7-mcp",
+   "version": "4.9.9",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@hubspot/mcp-server",
+   "version": "0.4.0",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@browserstack/mcp-server",
+   "version": "2.9.3",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "chrome-devtools-mcp",
+   "version": "1.16.0",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@sap-ux/fiori-mcp-server",
+   "version": "1.18.14",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@transcend-io/mcp-server-admin",
+   "version": "2.3.1",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@modelcontextprotocol/server-filesystem",
+   "version": "2.4.3",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "chelaile-mcp-server",
+   "version": "1.1.0",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@zencoderai/slack-mcp-server",
+   "version": "0.0.1",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@eslint/mcp",
+   "version": "0.3.17",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@xeroapi/xero-mcp-server",
+   "version": "0.0.18",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@transcend-io/mcp-server-config",
+   "version": "0.5.2",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@mantine/mcp-server",
+   "version": "9.9.1",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@phantom/mcp-server",
+   "version": "1.2.14",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@transcend-io/mcp-server-inventory",
+   "version": "1.5.1",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@iobroker/mcp-server",
+   "version": "1.12.0",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@cnbcool/mcp-server",
+   "version": "0.6.7",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@heroku/mcp-server",
+   "version": "1.3.0",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@ericthered926/duckduckgo-mcp-server",
+   "version": "0.6.0",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "tiny-http-mcp-server",
+   "version": "0.1.138",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "mcp-server-kubernetes",
+   "version": "4.2.5",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@transcend-io/mcp-server-base",
+   "version": "3.11.3",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@transloadit/mcp-server",
+   "version": "0.9.3",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@transcend-io/mcp-server-workflows",
+   "version": "1.4.1",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@aikidosec/mcp",
+   "version": "1.0.37",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@winor30/mcp-server-datadog",
+   "version": "1.8.0",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@wonderwhy-er/desktop-commander",
+   "version": "0.3.6",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@supabase/mcp-server-supabase",
+   "version": "0.21.0",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@microsoft/clarity-mcp-server",
+   "version": "3.0.0",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@mapbox/mcp-server",
+   "version": "0.20.0",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "malicious-mcp-server",
+   "version": "1.5.0",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@transcend-io/mcp-server-assessment",
+   "version": "2.3.1",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@transcend-io/mcp-server-consent",
+   "version": "1.7.1",
+   "label": "unlabeled-mcp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "mongodb-mcp-server",
+   "version": "3.5.0",
+   "label": "unlabeled-mcp"
+  }
+ ]
+}

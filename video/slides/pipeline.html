@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8"><title>First Seen: how it works</title>
+<style>
+html,body{margin:0;height:100%;background:#0b1220;color:#e8edf5;font-family:"Segoe UI",system-ui,sans-serif}
+.wrap{height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:70px}
+.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:center;max-width:1840px}
+.st{padding:16px 20px;border-radius:12px;background:#1a2540;font-size:25px;font-weight:600;opacity:0;transform:translateY(12px);transition:all .5s}
+.st.on{opacity:1;transform:none}
+.st.claude{background:#6b4fd8}.st.block{background:#e5484d}
+.ar{font-size:28px;color:#5d6b86;opacity:0;transition:opacity .5s}.ar.on{opacity:1}
+.logo{font-size:84px;font-weight:800;letter-spacing:-1px;opacity:0;transition:opacity 1s}
+.sub{font-size:32px;color:#c3cde0;opacity:0;transition:opacity 1s}
+.small{font-size:26px;color:#8d9ab3;opacity:0;transition:opacity 1s}
+.on{opacity:1}
+</style></head><body><div class="wrap">
+<div class="row" id="r"></div>
+<div class="logo" id="logo">First Seen</div>
+<div class="sub" id="sub">Built on Forge: Bitbucket merge checks · Jira · Rovo · rovo:mcp · Forge LLM</div>
+<div class="small" id="small">Free · MIT · also runs locally (npx first-seen)</div>
+</div><script>
+const steps=['Triage','Static rules','Phantom deps','Evidence bundle','Claude','Citation check','Block'];
+const r=document.getElementById('r');const els=[];
+steps.forEach((s,i)=>{if(i){const a=document.createElement('div');a.className='ar';a.textContent='→';r.appendChild(a);els.push(a)}
+const d=document.createElement('div');d.className='st'+(s==='Claude'?' claude':s==='Block'?' block':'');d.textContent=s;r.appendChild(d);els.push(d)});
+els.forEach((e,i)=>setTimeout(()=>e.classList.add('on'),300+i*450));
+const t=300+els.length*450+400;
+['logo','sub','small'].forEach((id,i)=>setTimeout(()=>document.getElementById(id).classList.add('on'),t+i*700));
+</script></body></html>

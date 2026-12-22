@@ -1,0 +1,11 @@
+50/214
+100/214
+150/214
+200/214
+
+set                                           n    routed  hardFact  staticWarn
+openvsx/benign/popular                       73     12.3%      2.7%        0.0% 
+openvsx/benign/recent                       100     21.0%      2.0%        0.0% 
+openvsx/malicious/compromised_lib             1    100.0%    100.0%        0.0% 
+openvsx/malicious/malicious_intent           40     57.5%     37.5%       20.0% 
+errors: 0 []

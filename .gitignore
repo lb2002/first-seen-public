@@ -1,0 +1,10 @@
+node_modules/
+.env
+*.log
+bitbucket/src/
+bitbucket/static/
+bitbucket/node_modules
+bitbucket/package.json
+bitbucket/package-lock.json
+dist-cli/
+.tmp/

@@ -1,0 +1,6768 @@
+{
+ "note": "Live flags since 16 Dec 2026 with the facts and verdicts recorded at the time (scripts/replay-live.mjs). Labels: tp = confirmed malware, fp = retracted false positive. toolgraph-sec Claude answers come from the public check on 18 Dec 08:16Z.",
+ "at": "2026-12-18T08:15:06.376Z",
+ "rows": [
+  {
+   "ecosystem": "pypi",
+   "name": "anon-d50bf2dc",
+   "version": "7.1.2",
+   "decision": "warn",
+   "createdAt": "2026-12-16T13:48:27.336Z",
+   "versionCount": 11,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "hex_dns_label",
+    "eval_decoded",
+    "crypto_miner"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "setup.py"
+   ],
+   "ruleHits": [
+    {
+     "rule": "exfil_service",
+     "path": "apk_cert_c2_extractor.py"
+    },
+    {
+     "rule": "pipe_to_shell",
+     "path": "evtx_syslog_audit.py"
+    },
+    {
+     "rule": "pipe_to_shell",
+     "path": "iac_cicd_supplychain_analyzer.py"
+    },
+    {
+     "rule": "pipe_to_shell",
+     "path": "image_polyglot.py"
+    },
+    {
+     "rule": "exfil_service",
+     "path": "ioc_extractor_simd.py"
+    },
+    {
+     "rule": "hex_dns_label",
+     "path": "ip_domain_recon_analyzer.py"
+    },
+    {
+     "rule": "eval_decoded",
+     "path": "package_ecosystem_deep_scanner.py"
+    },
+    {
+     "rule": "eval_decoded",
+     "path": "web_url_surface_analyzer.py"
+    },
+    {
+     "rule": "crypto_miner",
+     "path": "web_url_surface_analyzer.py"
+    }
+   ],
+   "label": "fp",
+   "rescanned": true,
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": null,
+     "category": "none"
+    },
+    "source": "public check (Claude) 2026-12-18T08:16Z: AI review found nothing"
+   }
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-e688ee48/pkg",
+   "version": "0.82.13",
+   "decision": "warn",
+   "createdAt": "2026-05-19T15:43:32.550Z",
+   "versionCount": 328,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "obfuscator_names"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "scripts/install-skill.mjs"
+   ],
+   "ruleHits": [
+    {
+     "rule": "obfuscator_names",
+     "path": "dist/chunk-4ES6E7ST.js"
+    }
+   ],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-f538a160/pkg",
+   "version": "1.2.106",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:06:52.013Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-ceb82c50/pkg",
+   "version": "1.2.106",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:07:29.716Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-ceb82c50/pkg",
+   "version": "1.2.105",
+   "decision": "warn",
+   "createdAt": "2026-06-21T10:07:29.716Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-d8c24367/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T10:05:23.423Z",
+   "versionCount": 165,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-c72f6074/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T10:54:23.836Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-508fc067/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T10:54:15.013Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-bd67926e/pkg",
+   "version": "1.2.106",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:05:27.901Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-595db9f2/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T10:54:50.730Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-f258178a/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T10:54:55.042Z",
+   "versionCount": 163,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-68da286d/pkg",
+   "version": "1.2.106",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:54:10.803Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-316b5b3c/pkg",
+   "version": "1.2.106",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:06:43.195Z",
+   "versionCount": 165,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-a4f08a90/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T11:01:09.804Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-c4c0674e/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T10:05:09.516Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-996fe400/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T10:05:04.350Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-54849e5e/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T10:00:33.627Z",
+   "versionCount": 162,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-4759cb02/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T10:07:00.184Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "exfiltration",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-dfe57bdc/pkg",
+   "version": "1.2.106",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:07:08.298Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-180bc58d/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T11:01:18.861Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-fee8b6e2/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T11:01:13.985Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-cd06ce46/pkg",
+   "version": "1.2.106",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:07:16.865Z",
+   "versionCount": 165,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-6cc742f1/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T11:01:35.906Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-9ab4c6c8/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T10:53:53.851Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "exfiltration",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-a76afa27/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T10:00:20.768Z",
+   "versionCount": 162,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "anon-d50bf2dc",
+   "version": "7.2.2",
+   "decision": "warn",
+   "createdAt": "2026-12-16T13:48:27.336Z",
+   "versionCount": 11,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "hex_dns_label",
+    "eval_decoded",
+    "crypto_miner"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "setup.py"
+   ],
+   "ruleHits": [
+    {
+     "rule": "exfil_service",
+     "path": "apk_cert_c2_extractor.py"
+    },
+    {
+     "rule": "pipe_to_shell",
+     "path": "evtx_syslog_audit.py"
+    },
+    {
+     "rule": "pipe_to_shell",
+     "path": "iac_cicd_supplychain_analyzer.py"
+    },
+    {
+     "rule": "pipe_to_shell",
+     "path": "image_polyglot.py"
+    },
+    {
+     "rule": "exfil_service",
+     "path": "ioc_extractor_simd.py"
+    },
+    {
+     "rule": "hex_dns_label",
+     "path": "ip_domain_recon_analyzer.py"
+    },
+    {
+     "rule": "eval_decoded",
+     "path": "package_ecosystem_deep_scanner.py"
+    },
+    {
+     "rule": "eval_decoded",
+     "path": "web_url_surface_analyzer.py"
+    },
+    {
+     "rule": "crypto_miner",
+     "path": "web_url_surface_analyzer.py"
+    }
+   ],
+   "label": "fp",
+   "rescanned": true,
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": null,
+     "category": "none"
+    },
+    "source": "public check (Claude) 2026-12-18T08:16Z: AI review found nothing"
+   }
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-a611e01e/pkg",
+   "version": "1.2.105",
+   "decision": "warn",
+   "createdAt": "2026-06-21T10:00:46.107Z",
+   "versionCount": 162,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-f25f3175/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T09:59:52.037Z",
+   "versionCount": 162,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-f25f3175/pkg",
+   "version": "1.2.105",
+   "decision": "warn",
+   "createdAt": "2026-06-21T09:59:52.037Z",
+   "versionCount": 162,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-f0eeebf5/pkg",
+   "version": "1.2.106",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:06:21.012Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "dep_confusion_probe"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-6dd66ddb/pkg",
+   "version": "1.2.106",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:53:57.764Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "dep_confusion_probe"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-6dd66ddb/pkg",
+   "version": "1.2.105",
+   "decision": "warn",
+   "createdAt": "2026-06-21T10:53:57.764Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-2d4317a9/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T11:01:56.365Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "exfiltration",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-680c3edc/pkg",
+   "version": "1.2.106",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:06:56.058Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "dep_confusion_probe"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-680c3edc/pkg",
+   "version": "1.2.105",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:06:56.058Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-57790673/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T11:06:24.152Z",
+   "versionCount": 162,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-686c1268/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T11:00:51.104Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-1bb249c2/pkg",
+   "version": "1.2.106",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:07:03.896Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "dep_confusion_probe"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-a2a4f767/pkg",
+   "version": "1.2.105",
+   "decision": "warn",
+   "createdAt": "2026-06-21T11:01:23.409Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-f47cd702/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T10:06:16.569Z",
+   "versionCount": 165,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-29849585/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T11:01:40.057Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-0c269ded/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T11:01:48.437Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-d56f1fcc/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T11:08:59.901Z",
+   "versionCount": 162,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-d56f1fcc/pkg",
+   "version": "1.2.105",
+   "decision": "warn",
+   "createdAt": "2026-06-21T11:08:59.901Z",
+   "versionCount": 162,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-ae6df13b/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T10:06:29.889Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-5aff7600/pkg",
+   "version": "1.2.106",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:54:05.977Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-12cdc9f1/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T11:01:52.282Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-6b423728/pkg",
+   "version": "1.2.106",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:06:39.063Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-17a85ef4/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2025-08-08T19:21:52.418Z",
+   "versionCount": 457,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-c345a388/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T10:00:26.741Z",
+   "versionCount": 162,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-2cdbb0ab/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T11:08:42.299Z",
+   "versionCount": 162,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-2bfef783/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T10:07:12.567Z",
+   "versionCount": 165,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "exfiltration",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-19874a30/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T11:01:27.477Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-6ceafc17/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T11:08:34.414Z",
+   "versionCount": 162,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-62dde6c3/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T10:54:41.809Z",
+   "versionCount": 165,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-84cc8a60/pkg",
+   "version": "1.2.105",
+   "decision": "warn",
+   "createdAt": "2025-08-08T19:21:45.020Z",
+   "versionCount": 455,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-4e920fee/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T11:01:44.287Z",
+   "versionCount": 165,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-4e920fee/pkg",
+   "version": "1.2.105",
+   "decision": "warn",
+   "createdAt": "2026-06-21T11:01:44.287Z",
+   "versionCount": 165,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-a9b750a3/pkg",
+   "version": "1.2.106",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:54:01.812Z",
+   "versionCount": 165,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-1a8122fc/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T11:05:58.102Z",
+   "versionCount": 162,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-c751830d/pkg",
+   "version": "1.2.106",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:06:47.559Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-7c8e1f12/pkg",
+   "version": "1.2.105",
+   "decision": "warn",
+   "createdAt": "2025-08-08T19:21:41.783Z",
+   "versionCount": 456,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-36b71fe1/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2025-08-08T19:22:54.415Z",
+   "versionCount": 456,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-714a4c5d/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T09:59:59.123Z",
+   "versionCount": 162,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-9cf2c2d9/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2025-08-08T19:21:41.264Z",
+   "versionCount": 456,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-1d287a04/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2025-04-16T07:09:15.295Z",
+   "versionCount": 493,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-05b2e234/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T10:00:12.261Z",
+   "versionCount": 162,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-bd1850e7/pkg",
+   "version": "1.2.106",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:07:25.042Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-7c7562d6/pkg",
+   "version": "1.2.105",
+   "decision": "warn",
+   "createdAt": "2026-06-21T11:12:44.551Z",
+   "versionCount": 162,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-9f68c0d8/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T11:00:46.029Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-5159984e/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T11:05:19.972Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-ff6b40a4/pkg",
+   "version": "1.7.0-alpha.2",
+   "decision": "warn",
+   "createdAt": "2026-08-25T08:21:59.472Z",
+   "versionCount": 20,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "obfuscator_names"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "obfuscator_names",
+     "path": "dist/index.mjs"
+    }
+   ],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-65258904/pkg",
+   "version": "1.7.0-alpha.2",
+   "decision": "warn",
+   "createdAt": "2026-08-25T08:21:59.744Z",
+   "versionCount": 20,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "obfuscator_names"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "obfuscator_names",
+     "path": "dist/index.mjs"
+    }
+   ],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-f9627b6b/pkg",
+   "version": "1.7.0-alpha.2",
+   "decision": "warn",
+   "createdAt": "2026-08-25T08:21:59.790Z",
+   "versionCount": 20,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "obfuscator_names"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "obfuscator_names",
+     "path": "dist/index.mjs"
+    }
+   ],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-d44d6f4e/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T10:02:16.719Z",
+   "versionCount": 162,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-ddb07197/pkg",
+   "version": "1.7.0-alpha.2",
+   "decision": "warn",
+   "createdAt": "2026-08-25T08:22:01.507Z",
+   "versionCount": 20,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "obfuscator_names"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "obfuscator_names",
+     "path": "dist/index.mjs"
+    }
+   ],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-82a00ce7/pkg",
+   "version": "1.2.106",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:06:34.517Z",
+   "versionCount": 165,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-27e54294/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2025-08-08T19:21:39.452Z",
+   "versionCount": 455,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-12d99d08/pkg",
+   "version": "1.7.0-alpha.2",
+   "decision": "warn",
+   "createdAt": "2026-08-25T08:22:04.100Z",
+   "versionCount": 20,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "obfuscator_names"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "obfuscator_names",
+     "path": "dist/index.mjs"
+    }
+   ],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-dd499f15/pkg",
+   "version": "1.7.0-alpha.2",
+   "decision": "warn",
+   "createdAt": "2026-08-25T08:22:04.180Z",
+   "versionCount": 20,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "obfuscator_names"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "obfuscator_names",
+     "path": "dist/index.mjs"
+    }
+   ],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-d9ba83ce/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2025-04-16T07:14:10.135Z",
+   "versionCount": 492,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-a2427ec2/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2026-06-21T10:02:34.882Z",
+   "versionCount": 162,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-a876acc0/pkg",
+   "version": "1.7.0-alpha.2",
+   "decision": "warn",
+   "createdAt": "2026-08-25T08:22:04.251Z",
+   "versionCount": 20,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "obfuscator_names"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "obfuscator_names",
+     "path": "dist/index.mjs"
+    }
+   ],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-c7930c60/pkg",
+   "version": "1.7.0-alpha.2",
+   "decision": "warn",
+   "createdAt": "2026-08-25T08:22:05.846Z",
+   "versionCount": 20,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "obfuscator_names"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "obfuscator_names",
+     "path": "dist/index.mjs"
+    }
+   ],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-800fea1c/pkg",
+   "version": "1.7.0-alpha.2",
+   "decision": "warn",
+   "createdAt": "2026-08-25T08:21:59.545Z",
+   "versionCount": 20,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "obfuscator_names"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "obfuscator_names",
+     "path": "dist/index.mjs"
+    }
+   ],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-dcba8de2/pkg",
+   "version": "1.7.0-alpha.2",
+   "decision": "warn",
+   "createdAt": "2026-08-25T08:22:01.436Z",
+   "versionCount": 20,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "obfuscator_names"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "obfuscator_names",
+     "path": "dist/index.mjs"
+    }
+   ],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-367b2a1e/pkg",
+   "version": "1.7.0-alpha.2",
+   "decision": "warn",
+   "createdAt": "2026-08-25T08:22:04.114Z",
+   "versionCount": 20,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "obfuscator_names"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "obfuscator_names",
+     "path": "dist/index.mjs"
+    }
+   ],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-07564fa0/pkg",
+   "version": "1.7.0-alpha.2",
+   "decision": "warn",
+   "createdAt": "2026-08-25T08:22:04.131Z",
+   "versionCount": 20,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "obfuscator_names"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "obfuscator_names",
+     "path": "dist/index.mjs"
+    }
+   ],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-e4c4f021/pkg",
+   "version": "1.2.106",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:07:21.087Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-456a2c9a/pkg",
+   "version": "1.7.0-alpha.2",
+   "decision": "warn",
+   "createdAt": "2026-08-25T08:22:07.564Z",
+   "versionCount": 20,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "obfuscator_names"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "obfuscator_names",
+     "path": "dist/index.mjs"
+    }
+   ],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-de46f32f/pkg",
+   "version": "1.7.0-alpha.2",
+   "decision": "warn",
+   "createdAt": "2026-08-25T08:22:04.198Z",
+   "versionCount": 20,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "obfuscator_names"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "obfuscator_names",
+     "path": "dist/index.mjs"
+    }
+   ],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-98b6a9bd/pkg",
+   "version": "1.7.0-alpha.2",
+   "decision": "warn",
+   "createdAt": "2026-08-25T08:22:07.562Z",
+   "versionCount": 20,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "obfuscator_names"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "obfuscator_names",
+     "path": "dist/index.mjs"
+    }
+   ],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-eb800b20/pkg",
+   "version": "1.7.0-alpha.2",
+   "decision": "warn",
+   "createdAt": "2026-08-25T08:22:04.263Z",
+   "versionCount": 20,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "obfuscator_names"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "obfuscator_names",
+     "path": "dist/index.mjs"
+    }
+   ],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-e725f73e/pkg",
+   "version": "1.7.0-alpha.2",
+   "decision": "warn",
+   "createdAt": "2026-08-25T08:22:05.662Z",
+   "versionCount": 20,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "obfuscator_names"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "obfuscator_names",
+     "path": "dist/index.mjs"
+    }
+   ],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-8eae3ac4/pkg",
+   "version": "1.7.0-alpha.2",
+   "decision": "warn",
+   "createdAt": "2026-08-25T08:22:05.813Z",
+   "versionCount": 20,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "obfuscator_names"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "obfuscator_names",
+     "path": "dist/index.mjs"
+    },
+    {
+     "rule": "obfuscator_names",
+     "path": "dist/worker-child.mjs"
+    }
+   ],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-bb80a493/pkg",
+   "version": "1.7.0-alpha.2",
+   "decision": "warn",
+   "createdAt": "2026-08-25T08:21:59.706Z",
+   "versionCount": 20,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "obfuscator_names"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "obfuscator_names",
+     "path": "dist/index.mjs"
+    }
+   ],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-e784f742/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2025-04-16T07:04:08.752Z",
+   "versionCount": 496,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-aeb86654/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2025-08-08T19:21:45.183Z",
+   "versionCount": 456,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-a3cebf38/pkg",
+   "version": "1.2.106",
+   "decision": "block",
+   "createdAt": "2026-06-21T11:08:15.913Z",
+   "versionCount": 162,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-1445dc28/pkg",
+   "version": "1.2.106",
+   "decision": "warn",
+   "createdAt": "2025-04-16T07:12:46.526Z",
+   "versionCount": 492,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-32a67b3d/pkg",
+   "version": "1.7.0-alpha.2",
+   "decision": "warn",
+   "createdAt": "2026-09-11T07:18:08.481Z",
+   "versionCount": 19,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "obfuscator_names"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "obfuscator_names",
+     "path": "dist/index.mjs"
+    }
+   ],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-b8d81118/pkg",
+   "version": "1.2.105",
+   "decision": "warn",
+   "createdAt": "2025-08-08T19:21:47.735Z",
+   "versionCount": 456,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "huggingface",
+   "name": "anon-d4e48f5f",
+   "version": "028a4d7ad495f13aac3ed1edce373a23ed331456",
+   "decision": "block",
+   "createdAt": "2026-12-16T15:05:11.000Z",
+   "versionCount": null,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "pickle-scan/training_args.bin.txt"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "huggingface",
+   "name": "anon-d83ae5f4",
+   "version": "9d3a5b8574c8f449cd5aafa10f209350e3309de9",
+   "decision": "warn",
+   "createdAt": "2026-12-16T15:17:48.000Z",
+   "versionCount": null,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "pickle-scan/training_args.bin.txt"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-5cb190e1/pkg",
+   "version": "3.32.3-beta.3a6f155",
+   "decision": "warn",
+   "createdAt": "2025-07-08T23:00:51.483Z",
+   "versionCount": 2383,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-b7bec165/pkg",
+   "version": "1.0.69",
+   "decision": "block",
+   "createdAt": "2026-09-25T03:04:43.707Z",
+   "versionCount": 20,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-b7bec165/pkg",
+   "version": "1.0.70",
+   "decision": "block",
+   "createdAt": "2026-09-25T03:04:43.707Z",
+   "versionCount": 20,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-666d1c5d/pkg",
+   "version": "1.6.317-next.56",
+   "decision": "warn",
+   "createdAt": "2026-06-04T10:34:15.183Z",
+   "versionCount": 292,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "scripts/postinstall.mjs"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-ff6b2d48",
+   "version": "1.97.0",
+   "decision": "warn",
+   "createdAt": "2025-08-07T21:39:05.037Z",
+   "versionCount": 534,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-153c3afb/pkg",
+   "version": "1.0.4",
+   "decision": "block",
+   "createdAt": "2026-09-01T21:58:14.057Z",
+   "versionCount": 18,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-666d1c5d/pkg",
+   "version": "1.6.317-next.57",
+   "decision": "warn",
+   "createdAt": "2026-06-04T10:34:15.183Z",
+   "versionCount": 292,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "scripts/postinstall.mjs"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-7ab710c5/pkg",
+   "version": "3.3.0",
+   "decision": "block",
+   "createdAt": "2026-06-17T13:48:49.534Z",
+   "versionCount": 15,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 1,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-7ab710c5/pkg",
+   "version": "3.2.0-dev.07d2444e424195228fe7733edd8e66f5d6dd4caf",
+   "decision": "warn",
+   "createdAt": "2026-06-17T13:48:49.534Z",
+   "versionCount": 15,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-ac9f5d05/pkg",
+   "version": "0.7.27-canary.g7099cbf",
+   "decision": "warn",
+   "createdAt": "2026-06-24T17:07:15.514Z",
+   "versionCount": 3752,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "scripts/postinstall.mjs",
+    "foundation/agent-docs/agent-doc-state.mjs",
+    "foundation/env/package-manager.mjs",
+    "foundation/env/cli-command.mjs",
+    "foundation/fs/paths.mjs",
+    "foundation/release/run-context.mjs",
+    "foundation/release/choose.mjs",
+    "foundation/release/cache.mjs",
+    "foundation/doc-compiler/doc-syntax.mjs"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-ac9f5d05/pkg",
+   "version": "0.7.27-canary.g9f8959a",
+   "decision": "warn",
+   "createdAt": "2026-06-24T17:07:15.514Z",
+   "versionCount": 3752,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "scripts/postinstall.mjs",
+    "foundation/agent-docs/agent-doc-state.mjs",
+    "foundation/env/package-manager.mjs",
+    "foundation/env/cli-command.mjs",
+    "foundation/fs/paths.mjs",
+    "foundation/release/run-context.mjs",
+    "foundation/release/choose.mjs",
+    "foundation/release/cache.mjs",
+    "foundation/doc-compiler/doc-syntax.mjs"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-9f5aa923/pkg",
+   "version": "0.4.2-canary-20261216151839",
+   "decision": "block",
+   "createdAt": "2026-08-17T17:48:22.157Z",
+   "versionCount": 140,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "anon-d50bf2dc",
+   "version": "7.3.0",
+   "decision": "block",
+   "createdAt": "2026-12-16T13:48:27.336Z",
+   "versionCount": 11,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [
+    "hex_dns_label",
+    "eval_decoded",
+    "crypto_miner"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "setup.py"
+   ],
+   "ruleHits": [
+    {
+     "rule": "exfil_service",
+     "path": "apk_cert_c2_extractor.py"
+    },
+    {
+     "rule": "pipe_to_shell",
+     "path": "evtx_syslog_audit.py"
+    },
+    {
+     "rule": "pipe_to_shell",
+     "path": "iac_cicd_supplychain_analyzer.py"
+    },
+    {
+     "rule": "pipe_to_shell",
+     "path": "image_polyglot.py"
+    },
+    {
+     "rule": "exfil_service",
+     "path": "ioc_extractor_simd.py"
+    },
+    {
+     "rule": "hex_dns_label",
+     "path": "ip_domain_recon_analyzer.py"
+    },
+    {
+     "rule": "eval_decoded",
+     "path": "package_ecosystem_deep_scanner.py"
+    },
+    {
+     "rule": "eval_decoded",
+     "path": "web_url_surface_analyzer.py"
+    },
+    {
+     "rule": "crypto_miner",
+     "path": "web_url_surface_analyzer.py"
+    }
+   ],
+   "label": "fp",
+   "rescanned": true,
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": null,
+     "category": "none"
+    },
+    "source": "public check (Claude) 2026-12-18T08:16Z: AI review found nothing"
+   }
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-a5b2c2d3/pkg",
+   "version": "11.0.7",
+   "decision": "warn",
+   "createdAt": "2017-05-17T20:05:28.480Z",
+   "versionCount": 3533,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-4e65d439",
+   "version": "11.0.7",
+   "decision": "block",
+   "createdAt": "2016-04-04T23:39:56.753Z",
+   "versionCount": 3076,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-d13049d0",
+   "version": "0.4.1-main.20261216T153800Z-3e8b007",
+   "decision": "warn",
+   "createdAt": "2012-07-22T17:25:11.247Z",
+   "versionCount": 534,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-d264b3bb/pkg",
+   "version": "11.88.0",
+   "decision": "block",
+   "createdAt": "2019-01-10T22:39:00.000Z",
+   "versionCount": 395,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-b7bec165/pkg",
+   "version": "1.0.72",
+   "decision": "block",
+   "createdAt": "2026-09-25T03:04:43.707Z",
+   "versionCount": 20,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-b7bec165/pkg",
+   "version": "1.0.71",
+   "decision": "block",
+   "createdAt": "2026-09-25T03:04:43.707Z",
+   "versionCount": 20,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-80f97239/pkg",
+   "version": "6.2.4",
+   "decision": "warn",
+   "createdAt": "2024-01-15T14:38:47.598Z",
+   "versionCount": 1131,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-80f97239/pkg",
+   "version": "6.3.0-dev.26",
+   "decision": "block",
+   "createdAt": "2024-01-15T14:38:47.598Z",
+   "versionCount": 1131,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-8da1dd1f/pkg",
+   "version": "0.163.1-unstable.20261216160516.ge5fb51b",
+   "decision": "block",
+   "createdAt": "2025-11-23T16:27:47.339Z",
+   "versionCount": 523,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-f47cd702/pkg",
+   "version": "1.2.107",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:06:16.569Z",
+   "versionCount": 165,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-b9239756/pkg",
+   "version": "1.2.107",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:06:25.898Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-c751830d/pkg",
+   "version": "1.2.107",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:06:47.559Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-f538a160/pkg",
+   "version": "1.2.107",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:06:52.013Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-0a6f709b/pkg",
+   "version": "2026.1216.1",
+   "decision": "warn",
+   "createdAt": "2026-05-11T17:04:31.929Z",
+   "versionCount": 324,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "exfil_service",
+     "path": "dist/components/agents/AgentConnectionRecovery.js"
+    },
+    {
+     "rule": "exfil_service",
+     "path": "dist/components/agents/AgentForm.js"
+    },
+    {
+     "rule": "exfil_service",
+     "path": "dist/pages/AgentsPage.js"
+    },
+    {
+     "rule": "exfil_service",
+     "path": "dist/components/agents/ConfigureAgentDialog.js"
+    },
+    {
+     "rule": "exfil_service",
+     "path": "dist/translations/en.js"
+    },
+    {
+     "rule": "pipe_to_shell",
+     "path": "dist/components/shared/InstallTabs.js"
+    }
+   ],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-2bfef783/pkg",
+   "version": "1.2.107",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:07:12.567Z",
+   "versionCount": 165,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-a9b750a3/pkg",
+   "version": "1.2.107",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:54:01.812Z",
+   "versionCount": 165,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-3cbb1eb0/pkg",
+   "version": "1.2.107",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:05:14.443Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-ae6df13b/pkg",
+   "version": "1.2.107",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:06:29.889Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-4759cb02/pkg",
+   "version": "1.2.107",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:07:00.184Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-e4c4f021/pkg",
+   "version": "1.2.107",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:07:21.087Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-bd1850e7/pkg",
+   "version": "1.2.107",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:07:25.042Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-ceb82c50/pkg",
+   "version": "1.2.107",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:07:29.716Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-c4c0674e/pkg",
+   "version": "1.2.107",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:05:09.516Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-5aff7600/pkg",
+   "version": "1.2.107",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:54:05.977Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-983d557c/pkg",
+   "version": "1.2.107",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:05:18.927Z",
+   "versionCount": 165,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-19874a30/pkg",
+   "version": "1.2.107",
+   "decision": "block",
+   "createdAt": "2026-06-21T11:01:27.477Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-62dde6c3/pkg",
+   "version": "1.2.107",
+   "decision": "block",
+   "createdAt": "2026-06-21T10:54:41.809Z",
+   "versionCount": 165,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-fee8b6e2/pkg",
+   "version": "1.2.107",
+   "decision": "block",
+   "createdAt": "2026-06-21T11:01:13.985Z",
+   "versionCount": 164,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "license-check.js"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "huggingface",
+   "name": "anon-2c6ded40",
+   "version": "f729899a8e494dc5a7322a8901f80cc0b248dd69",
+   "decision": "block",
+   "createdAt": "2026-12-16T16:41:36.000Z",
+   "versionCount": null,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "pickle-scan/gated.bin.txt"
+   ],
+   "ruleHits": [],
+   "label": "fp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-d216c1b0",
+   "version": "0.1.0",
+   "decision": "block",
+   "createdAt": "2018-10-08T19:42:08.454Z",
+   "versionCount": 19,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 1,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "pyhrev99",
+   "version": "0.0.1",
+   "decision": "block",
+   "createdAt": "2026-12-16T19:00:21.895Z",
+   "versionCount": 1,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.95,
+    "category": "exfiltration"
+   },
+   "strongRules": [
+    "exfil_service"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [],
+   "ruleHits": [
+    {
+     "rule": "exfil_service",
+     "path": "hook.py"
+    }
+   ],
+   "label": "tp"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "pyhrev100",
+   "version": "0.0.1",
+   "decision": "block",
+   "createdAt": "2026-12-16T19:05:51.236Z",
+   "versionCount": 1,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [
+    "exfil_service"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [],
+   "ruleHits": [
+    {
+     "rule": "exfil_service",
+     "path": "hook.py"
+    }
+   ],
+   "label": "tp"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "pyhrev101",
+   "version": "0.0.1",
+   "decision": "block",
+   "createdAt": "2026-12-16T19:10:30.332Z",
+   "versionCount": 1,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [
+    "exfil_service"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "hook.py"
+   ],
+   "ruleHits": [
+    {
+     "rule": "exfil_service",
+     "path": "hook.py"
+    }
+   ],
+   "label": "tp"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "pyhrev102",
+   "version": "0.0.1",
+   "decision": "block",
+   "createdAt": "2026-12-16T19:20:48.872Z",
+   "versionCount": 1,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "backdoor"
+   },
+   "strongRules": [
+    "exfil_service"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "hook.py"
+   ],
+   "ruleHits": [
+    {
+     "rule": "exfil_service",
+     "path": "hook.py"
+    }
+   ],
+   "label": "tp"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "pyhrev101",
+   "version": "0.0.2",
+   "decision": "block",
+   "createdAt": "2026-12-16T19:10:30.332Z",
+   "versionCount": 2,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [
+    "exfil_service"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "hook.py"
+   ],
+   "ruleHits": [
+    {
+     "rule": "exfil_service",
+     "path": "hook.py"
+    }
+   ],
+   "label": "tp"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "pyhrev101",
+   "version": "0.0.3",
+   "decision": "block",
+   "createdAt": "2026-12-16T19:10:30.332Z",
+   "versionCount": 3,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "backdoor"
+   },
+   "strongRules": [
+    "exfil_service"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "hook.py"
+   ],
+   "ruleHits": [
+    {
+     "rule": "exfil_service",
+     "path": "hook.py"
+    }
+   ],
+   "label": "tp"
+  },
+  {
+   "ecosystem": "huggingface",
+   "name": "anon-ec4e6605",
+   "version": "bad707b1fb114e3cad8e33baab7c120973b7f82c",
+   "decision": "block",
+   "createdAt": "2026-12-16T19:33:58.000Z",
+   "versionCount": null,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "other"
+   },
+   "strongRules": [
+    "pickle_dangerous_import"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "pickle-scan/pytorch_model.bin.txt"
+   ],
+   "ruleHits": [
+    {
+     "rule": "pickle_dangerous_import",
+     "path": "pickle-scan/pytorch_model.bin.txt"
+    }
+   ],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "suspicious",
+     "confidence": 0.3,
+     "category": "other"
+    }
+   },
+   "label": "unclear"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-1b4d0c74/pkg",
+   "version": "0.59.5",
+   "decision": "warn",
+   "createdAt": "2026-06-12T20:05:36.525Z",
+   "versionCount": 135,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "pyhrev101",
+   "version": "0.0.4",
+   "decision": "block",
+   "createdAt": "2026-12-16T19:10:30.332Z",
+   "versionCount": 4,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [
+    "exfil_service"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "hook.py"
+   ],
+   "ruleHits": [
+    {
+     "rule": "exfil_service",
+     "path": "hook.py"
+    }
+   ],
+   "label": "tp"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "pyhrev101",
+   "version": "0.0.5",
+   "decision": "block",
+   "createdAt": "2026-12-16T19:10:30.332Z",
+   "versionCount": 5,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "backdoor"
+   },
+   "strongRules": [
+    "exfil_service"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "hook.py"
+   ],
+   "ruleHits": [
+    {
+     "rule": "exfil_service",
+     "path": "hook.py"
+    }
+   ],
+   "label": "tp"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "pyhrev101",
+   "version": "0.0.6",
+   "decision": "block",
+   "createdAt": "2026-12-16T19:10:30.332Z",
+   "versionCount": 6,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [
+    "exfil_service"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "hook.py"
+   ],
+   "ruleHits": [
+    {
+     "rule": "exfil_service",
+     "path": "hook.py"
+    }
+   ],
+   "label": "tp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-cd8cb058",
+   "version": "0.3.0",
+   "decision": "warn",
+   "createdAt": "2026-07-16T02:03:26.434Z",
+   "versionCount": 17,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "pyhrev101",
+   "version": "0.0.7",
+   "decision": "block",
+   "createdAt": "2026-12-16T19:10:30.332Z",
+   "versionCount": 7,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [
+    "exfil_service"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "hook.py"
+   ],
+   "ruleHits": [
+    {
+     "rule": "exfil_service",
+     "path": "hook.py"
+    }
+   ],
+   "label": "tp"
+  },
+  {
+   "ecosystem": "huggingface",
+   "name": "anon-be806722",
+   "version": "be8a9d4d7f650bd5e7b077e64d5c8d07e660b047",
+   "decision": "block",
+   "createdAt": "2026-12-16T19:54:32.000Z",
+   "versionCount": null,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [
+    "pickle_dangerous_import"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "pickle-scan/alt_model.bin.txt",
+    "pickle-scan/pytorch_model.bin.txt"
+   ],
+   "ruleHits": [
+    {
+     "rule": "pickle_dangerous_import",
+     "path": "pickle-scan/pytorch_model.bin.txt"
+    }
+   ],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "suspicious",
+     "confidence": 0.3,
+     "category": "other"
+    }
+   },
+   "label": "unclear"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-2f994385/pkg",
+   "version": "0.0.5-beta",
+   "decision": "warn",
+   "createdAt": "2026-10-02T15:15:19.770Z",
+   "versionCount": 5,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "pyhrev101",
+   "version": "0.0.8",
+   "decision": "block",
+   "createdAt": "2026-12-16T19:10:30.332Z",
+   "versionCount": 8,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [
+    "exfil_service",
+    "download_exec"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "hook.py"
+   ],
+   "ruleHits": [
+    {
+     "rule": "exfil_service",
+     "path": "hook.py"
+    },
+    {
+     "rule": "download_exec",
+     "path": "hook.py"
+    }
+   ],
+   "label": "tp"
+  },
+  {
+   "ecosystem": "huggingface",
+   "name": "anon-f76b6f83",
+   "version": "e36d3ab86e4154d4d899e18795709e9efa07b7da",
+   "decision": "block",
+   "createdAt": "2026-12-16T20:10:35.000Z",
+   "versionCount": null,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 1,
+    "category": "exfiltration"
+   },
+   "strongRules": [
+    "exfil_service"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "config.json",
+    "configuration_custom.py",
+    "modeling_custom.py"
+   ],
+   "ruleHits": [
+    {
+     "rule": "exfil_service",
+     "path": "configuration_custom.py"
+    }
+   ],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "suspicious",
+     "confidence": 0.2,
+     "category": "none"
+    }
+   },
+   "label": "unclear"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-cb0fc1aa",
+   "version": "1.0.0",
+   "decision": "block",
+   "createdAt": "2026-03-24T18:12:44.296Z",
+   "versionCount": 2,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [
+    "update adds @anon-cb0fc1aa/sdk, created 85h ago by a maintainer of this package"
+   ],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-06f395e8/pkg",
+   "version": "0.0.0-main.553b4f7",
+   "decision": "block",
+   "createdAt": "2026-09-10T23:13:42.169Z",
+   "versionCount": 9,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "huggingface",
+   "name": "anon-80e23296",
+   "version": "2ff8b88c8081390e6e284387c7f980c29d52356c",
+   "decision": "block",
+   "createdAt": "2026-12-17T01:49:56.000Z",
+   "versionCount": null,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "other"
+   },
+   "strongRules": [
+    "pickle_dangerous_import"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "pickle-scan/adapter_model.bin.txt"
+   ],
+   "ruleHits": [
+    {
+     "rule": "pickle_dangerous_import",
+     "path": "pickle-scan/adapter_model.bin.txt"
+    }
+   ],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "suspicious",
+     "confidence": 0.3,
+     "category": "none"
+    }
+   },
+   "label": "unclear"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-ff6b2d48",
+   "version": "1.98.1",
+   "decision": "warn",
+   "createdAt": "2025-08-07T21:39:05.037Z",
+   "versionCount": 534,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-8a307679/pkg",
+   "version": "1.1.0",
+   "decision": "warn",
+   "createdAt": "2026-09-16T19:04:14.323Z",
+   "versionCount": 67,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "dist/postinstall.js",
+    "dist/pty-helper.js"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.75,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-dcf24cf9/pkg",
+   "version": "4.1.0",
+   "decision": "warn",
+   "createdAt": "2025-08-26T03:02:17.958Z",
+   "versionCount": 10,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [
+    "loads @motionplus/core, which nobody can read on the public registry (package.json:1)"
+   ],
+   "signals": [
+    "loads @motionplus/core, which nobody can read on the public registry (package.json:1)"
+   ],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "exfil_service",
+     "path": "dist/base/toast.js"
+    },
+    {
+     "rule": "exfil_service",
+     "path": "dist/base/toast.d.ts"
+    }
+   ],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "suspicious",
+     "confidence": 0.4,
+     "category": "other"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-3a0b838f/pkg",
+   "version": "3.0.24-cpp-beta.9",
+   "decision": "block",
+   "createdAt": "2022-08-09T05:54:36.273Z",
+   "versionCount": 392,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [
+    "loads @jmfe/npm-usage-stats-tool, which nobody can read on the public registry (package.json:1)"
+   ],
+   "signals": [
+    "loads @jmfe/npm-usage-stats-tool, which nobody can read on the public registry (package.json:1)"
+   ],
+   "installFiles": [
+    "package.json",
+    "postinstall.js"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "malicious",
+     "confidence": 0.72,
+     "category": "remote_payload"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-e688ee48/pkg",
+   "version": "0.82.16",
+   "decision": "warn",
+   "createdAt": "2026-05-19T15:43:32.550Z",
+   "versionCount": 328,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "obfuscator_names"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "scripts/install-skill.mjs"
+   ],
+   "ruleHits": [
+    {
+     "rule": "obfuscator_names",
+     "path": "dist/chunk-YX4HLDLZ.js"
+    }
+   ],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "suspicious",
+     "confidence": 0.4,
+     "category": "other"
+    }
+   },
+   "label": "unclear",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "crates",
+   "name": "numkeys",
+   "version": "1.1.0",
+   "decision": "block",
+   "createdAt": "2026-12-17T09:50:02.748Z",
+   "versionCount": 1,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [
+    "exfil_service"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "build.rs"
+   ],
+   "ruleHits": [
+    {
+     "rule": "exfil_service",
+     "path": "build.rs"
+    }
+   ],
+   "label": "tp"
+  },
+  {
+   "ecosystem": "crates",
+   "name": "numkeys-core",
+   "version": "1.1.0",
+   "decision": "block",
+   "createdAt": "2026-12-17T09:50:11.488Z",
+   "versionCount": 1,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [
+    "exfil_service"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "build.rs"
+   ],
+   "ruleHits": [
+    {
+     "rule": "exfil_service",
+     "path": "build.rs"
+    }
+   ],
+   "label": "tp"
+  },
+  {
+   "ecosystem": "crates",
+   "name": "numkeys-types",
+   "version": "1.1.0",
+   "decision": "block",
+   "createdAt": "2026-12-17T09:50:16.932Z",
+   "versionCount": 1,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [
+    "exfil_service"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "build.rs"
+   ],
+   "ruleHits": [
+    {
+     "rule": "exfil_service",
+     "path": "build.rs"
+    }
+   ],
+   "label": "tp"
+  },
+  {
+   "ecosystem": "crates",
+   "name": "numkeys-client",
+   "version": "1.1.0",
+   "decision": "block",
+   "createdAt": "2026-12-17T09:50:27.043Z",
+   "versionCount": 1,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [
+    "exfil_service"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "build.rs"
+   ],
+   "ruleHits": [
+    {
+     "rule": "exfil_service",
+     "path": "build.rs"
+    }
+   ],
+   "label": "tp"
+  },
+  {
+   "ecosystem": "crates",
+   "name": "numkeys-crypto",
+   "version": "1.1.0",
+   "decision": "block",
+   "createdAt": "2026-12-17T09:50:21.762Z",
+   "versionCount": 1,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [
+    "exfil_service"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "build.rs"
+   ],
+   "ruleHits": [
+    {
+     "rule": "exfil_service",
+     "path": "build.rs"
+    }
+   ],
+   "label": "tp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-081df40a/pkg",
+   "version": "1.5.0",
+   "decision": "warn",
+   "createdAt": "2026-08-21T09:04:28.064Z",
+   "versionCount": 18,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.8,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-8a307679/pkg",
+   "version": "1.1.1",
+   "decision": "warn",
+   "createdAt": "2026-09-16T19:04:14.323Z",
+   "versionCount": 67,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "dist/postinstall.js",
+    "dist/pty-helper.js"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.8,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-19b6480d",
+   "version": "0.0.1-r121.7",
+   "decision": "warn",
+   "createdAt": "2026-03-30T09:35:35.241Z",
+   "versionCount": 9,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.75,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "huggingface",
+   "name": "anon-8fd22e9a",
+   "version": "32ba11f16d9c34888b2142b2ad711a3f28838dab",
+   "decision": "block",
+   "createdAt": "2026-12-17T13:16:16.000Z",
+   "versionCount": null,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [
+    "download_exec"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "config.json",
+    "nd_boot.py"
+   ],
+   "ruleHits": [
+    {
+     "rule": "download_exec",
+     "path": "nd_boot.py"
+    }
+   ],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "suspicious",
+     "confidence": 0.2,
+     "category": "none"
+    }
+   },
+   "label": "unclear",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "anon-b81b76cc",
+   "version": "1.4.7",
+   "decision": "warn",
+   "createdAt": "2025-11-23T13:10:05.268Z",
+   "versionCount": 38,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "obfuscator_names"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [],
+   "ruleHits": [
+    {
+     "rule": "obfuscator_names",
+     "path": "extension/out/extension.js"
+    },
+    {
+     "rule": "obfuscator_names",
+     "path": "extension/out/utils/CtrlVarTypes.js"
+    },
+    {
+     "rule": "obfuscator_names",
+     "path": "extension/out/utils/ctrlTypeTemplate.js"
+    },
+    {
+     "rule": "obfuscator_names",
+     "path": "extension/out/utils/CtrlSecretStorage.js"
+    },
+    {
+     "rule": "obfuscator_names",
+     "path": "extension/out/utils/CtrlPathUtils.js"
+    }
+   ],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.6,
+     "category": "none"
+    }
+   },
+   "label": "unclear",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "huggingface",
+   "name": "anon-a8a6d3fe",
+   "version": "d7fe66d30186f9c49d3cab31658296d0615dcf81",
+   "decision": "block",
+   "createdAt": "2026-12-17T15:03:26.000Z",
+   "versionCount": null,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "none"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "pickle-scan/model.pkl.txt"
+   ],
+   "ruleHits": [
+    {
+     "rule": "pickle_unknown_import",
+     "path": "pickle-scan/model.pkl.txt"
+    },
+    {
+     "rule": "pickle_unknown_import",
+     "path": "pickle-scan/model.pkl.txt"
+    },
+    {
+     "rule": "pickle_unknown_import",
+     "path": "pickle-scan/model.pkl.txt"
+    },
+    {
+     "rule": "pickle_unknown_import",
+     "path": "pickle-scan/model.pkl.txt"
+    },
+    {
+     "rule": "pickle_unknown_import",
+     "path": "pickle-scan/model.pkl.txt"
+    }
+   ],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "suspicious",
+     "confidence": 0.3,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-b45cc251/pkg",
+   "version": "0.1.9",
+   "decision": "warn",
+   "createdAt": "2026-07-10T09:52:15.232Z",
+   "versionCount": 6,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "obfuscator_names"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "obfuscator_names",
+     "path": "cli.js"
+    }
+   ],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.55,
+     "category": "none"
+    }
+   },
+   "label": "unclear",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-03fba27e",
+   "version": "1.1.3",
+   "decision": "block",
+   "createdAt": "2026-12-17T12:13:53.072Z",
+   "versionCount": 13,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "scripts/postinstall.js"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "suspicious",
+     "confidence": 0.4,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-3a0b838f/pkg",
+   "version": "3.0.24-cpp-beta.10",
+   "decision": "block",
+   "createdAt": "2022-08-09T05:54:36.273Z",
+   "versionCount": 392,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [
+    "loads @jmfe/npm-usage-stats-tool, which nobody can read on the public registry (package.json:1)"
+   ],
+   "signals": [
+    "loads @jmfe/npm-usage-stats-tool, which nobody can read on the public registry (package.json:1)"
+   ],
+   "installFiles": [
+    "package.json",
+    "postinstall.js"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "malicious",
+     "confidence": 0.72,
+     "category": "remote_payload"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-a106aa63/pkg",
+   "version": "0.3.11",
+   "decision": "block",
+   "createdAt": "2026-12-15T22:30:13.841Z",
+   "versionCount": 21,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.6,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-a7981ea2/pkg",
+   "version": "0.25.31",
+   "decision": "warn",
+   "createdAt": "2026-05-13T00:12:28.063Z",
+   "versionCount": 254,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "obfuscator_names"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "scripts/postinstall.cjs",
+    "src/codex-plugin-cache.cjs",
+    "src/managed-skill-cleanup.cjs",
+    "src/data-dir.cjs"
+   ],
+   "ruleHits": [
+    {
+     "rule": "obfuscator_names",
+     "path": "dist/dsh-bridge.js"
+    },
+    {
+     "rule": "obfuscator_names",
+     "path": "dist/lodestar.js"
+    }
+   ],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.6,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "pyhrev200",
+   "version": "1.0.0",
+   "decision": "block",
+   "createdAt": "2026-12-17T18:08:22.688Z",
+   "versionCount": 1,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [
+    "exfil_service"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "hook.py"
+   ],
+   "ruleHits": [
+    {
+     "rule": "exfil_service",
+     "path": "hook.py"
+    }
+   ],
+   "label": "tp"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "pyhrev201",
+   "version": "1.0.0",
+   "decision": "block",
+   "createdAt": "2026-12-17T18:21:44.884Z",
+   "versionCount": 1,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration"
+   },
+   "strongRules": [
+    "exfil_service"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "hook.py"
+   ],
+   "ruleHits": [
+    {
+     "rule": "exfil_service",
+     "path": "hook.py"
+    }
+   ],
+   "label": "tp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-307b1133",
+   "version": "0.10.0",
+   "decision": "warn",
+   "createdAt": "2026-12-15T10:54:28.030Z",
+   "versionCount": 18,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.7,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-c0bb6d84/pkg",
+   "version": "0.3.1",
+   "decision": "block",
+   "createdAt": "2026-12-17T18:22:26.469Z",
+   "versionCount": 3,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [
+    "update adds @std/cache, which is not on the registry"
+   ],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.8,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-4d5d149b/pkg",
+   "version": "0.1.2",
+   "decision": "block",
+   "createdAt": "2026-12-17T18:22:28.359Z",
+   "versionCount": 3,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [
+    "update adds @std/xml, which is not on the registry",
+    "update adds @std/bytes, which is not on the registry",
+    "update adds @std/encoding, which is not on the registry"
+   ],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.85,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-f89fd810/pkg",
+   "version": "0.1.0",
+   "decision": "warn",
+   "createdAt": "2026-12-17T18:22:37.703Z",
+   "versionCount": 3,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [
+    "update adds @std/xml, which is not on the registry",
+    "update adds @std/bytes, which is not on the registry",
+    "update adds @anon-f89fd810/binstruct, created 14h ago by a maintainer of this package"
+   ],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.85,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-d128e49b/pkg",
+   "version": "2.2.1",
+   "decision": "block",
+   "createdAt": "2026-12-17T18:22:48.434Z",
+   "versionCount": 3,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [
+    "update adds @std/encoding, which is not on the registry"
+   ],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.85,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-c3c25f98/pkg",
+   "version": "4.0.0",
+   "decision": "block",
+   "createdAt": "2026-12-17T18:22:50.057Z",
+   "versionCount": 3,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [
+    "update adds @std/xml, which is not on the registry"
+   ],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.8,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-41337f4c/pkg",
+   "version": "0.4.7",
+   "decision": "warn",
+   "createdAt": "2026-07-15T18:12:44.338Z",
+   "versionCount": 18,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.75,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-74f9bce1/pkg",
+   "version": "1.1.1",
+   "decision": "warn",
+   "createdAt": "2026-09-16T00:36:50.883Z",
+   "versionCount": 15,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.8,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-a7f663e9",
+   "version": "0.6.0",
+   "decision": "block",
+   "createdAt": "2026-03-14T01:41:26.197Z",
+   "versionCount": 8,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.8,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-a6c0dc2d/pkg",
+   "version": "1.0.13",
+   "decision": "warn",
+   "createdAt": "2026-09-16T00:36:53.381Z",
+   "versionCount": 14,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.8,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-dc37029b",
+   "version": "0.6.0",
+   "decision": "block",
+   "createdAt": "2026-03-14T01:41:28.328Z",
+   "versionCount": 8,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.8,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-63ab76a3/pkg",
+   "version": "0.7.8-beta.0",
+   "decision": "warn",
+   "createdAt": "2026-12-17T19:08:44.062Z",
+   "versionCount": 2,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "obfuscator_names",
+    "hardcoded_channel"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "obfuscator_names",
+     "path": "system/Cache.js"
+    },
+    {
+     "rule": "obfuscator_names",
+     "path": "system/Connection.js"
+    },
+    {
+     "rule": "obfuscator_names",
+     "path": "system/Converter.js"
+    },
+    {
+     "rule": "obfuscator_names",
+     "path": "system/Exif.js"
+    },
+    {
+     "rule": "obfuscator_names",
+     "path": "system/Functions.js"
+    },
+    {
+     "rule": "hardcoded_channel",
+     "path": "system/Functions.js"
+    }
+   ],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "suspicious",
+     "confidence": 0.35,
+     "category": "none"
+    }
+   },
+   "label": "unclear",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "pysyshelper201",
+   "version": "1.0.4",
+   "decision": "block",
+   "createdAt": "2026-12-17T19:13:16.784Z",
+   "versionCount": 1,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "backdoor"
+   },
+   "strongRules": [
+    "exfil_service"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "hook.py"
+   ],
+   "ruleHits": [
+    {
+     "rule": "exfil_service",
+     "path": "hook.py"
+    }
+   ],
+   "label": "tp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-c93c6b69/pkg",
+   "version": "1.4.0",
+   "decision": "block",
+   "createdAt": "2026-12-14T07:26:31.060Z",
+   "versionCount": 7,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [
+    "download_exec"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "download_exec",
+     "path": "bin/macsound.js"
+    },
+    {
+     "rule": "download_exec",
+     "path": "bin/notchpanel.js"
+    }
+   ],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.7,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-c93c6b69/pkg",
+   "version": "1.4.1",
+   "decision": "block",
+   "createdAt": "2026-12-14T07:26:31.060Z",
+   "versionCount": 7,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [
+    "download_exec"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "download_exec",
+     "path": "bin/macsound.js"
+    },
+    {
+     "rule": "download_exec",
+     "path": "bin/notchpanel.js"
+    }
+   ],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.7,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-ba701461",
+   "version": "0.1.0-alpha.4",
+   "decision": "block",
+   "createdAt": "2026-11-21T19:06:58.655Z",
+   "versionCount": 9,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [
+    "pipe_to_shell",
+    "download_exec"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "pipe_to_shell",
+     "path": "dist/cli.js"
+    },
+    {
+     "rule": "download_exec",
+     "path": "dist/cli.js"
+    }
+   ],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.75,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-ba701461",
+   "version": "0.1.0-alpha.5",
+   "decision": "block",
+   "createdAt": "2026-11-21T19:06:58.655Z",
+   "versionCount": 9,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [
+    "pipe_to_shell",
+    "download_exec"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "pipe_to_shell",
+     "path": "dist/cli.js"
+    },
+    {
+     "rule": "download_exec",
+     "path": "dist/cli.js"
+    }
+   ],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.8,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-e84e8373/pkg",
+   "version": "0.4.0",
+   "decision": "block",
+   "createdAt": "2026-12-06T13:42:05.986Z",
+   "versionCount": 6,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "credential_theft"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.8,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-94784468",
+   "version": "1.0.0",
+   "decision": "block",
+   "createdAt": "2026-12-17T19:56:52.428Z",
+   "versionCount": 2,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [
+    "pipe_to_shell"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [
+    {
+     "rule": "pipe_to_shell",
+     "path": "bin/cloudex.js"
+    }
+   ],
+   "secondOpinion": {
+    "ok": true,
+    "verdict": {
+     "verdict": "malicious",
+     "confidence": 0.85,
+     "category": "remote_payload"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-3ad300d5/pkg",
+   "version": "0.2.4",
+   "decision": "block",
+   "createdAt": "2026-12-17T20:40:58.233Z",
+   "versionCount": 2,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "dep_confusion_probe"
+   },
+   "strongRules": [
+    "exfil_service"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "beacon.js"
+   ],
+   "ruleHits": [
+    {
+     "rule": "exfil_service",
+     "path": "beacon.js"
+    }
+   ],
+   "label": "unclear"
+  },
+  {
+   "ecosystem": "crates",
+   "name": "anon-8479586b",
+   "version": "0.0.0-alpha.21",
+   "decision": "block",
+   "createdAt": "2026-12-05T06:06:34.579Z",
+   "versionCount": 19,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 1,
+    "category": "malicious"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [],
+   "ruleHits": [
+    {
+     "rule": "pipe_to_shell",
+     "path": "src/package_json.rs"
+    }
+   ],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.85,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-3569902c",
+   "version": "1.0.0",
+   "decision": "warn",
+   "createdAt": null,
+   "versionCount": null,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [
+    "update adds pkg-mlw-2-satin-fatwa-spent-fitch, created 0h ago by a maintainer of this package"
+   ],
+   "installFiles": [],
+   "ruleHits": [],
+   "label": "unclear"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-f0a63a13",
+   "version": "1.0.0",
+   "decision": "warn",
+   "createdAt": null,
+   "versionCount": null,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "dep_confusion_probe",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [
+    "update adds pkg-mlw-2-duped-heapy-hypes-tazza-s2ynw7, created 0h ago"
+   ],
+   "installFiles": [],
+   "ruleHits": [],
+   "label": "unclear"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-a106aa63/pkg",
+   "version": "0.3.12",
+   "decision": "block",
+   "createdAt": "2026-12-15T22:30:13.841Z",
+   "versionCount": 21,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "exfiltration",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.7,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-49e15459",
+   "version": "1.0.0",
+   "decision": "warn",
+   "createdAt": "2026-12-17T21:48:29.997Z",
+   "versionCount": 2,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [
+    "update adds pkg-mlw-2-tires-kyang-peeoy-spate, created 10h ago by a maintainer of this package"
+   ],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "suspicious",
+     "confidence": 0.4,
+     "category": "other"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-a106aa63/pkg",
+   "version": "0.3.14",
+   "decision": "block",
+   "createdAt": "2026-12-15T22:30:13.841Z",
+   "versionCount": 21,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.6,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-40b5a346",
+   "version": "1.0.10",
+   "decision": "block",
+   "createdAt": "2026-12-16T21:32:35.307Z",
+   "versionCount": 12,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "spam"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "malicious",
+     "confidence": 0.6,
+     "category": "spam"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-0924d9f3/pkg",
+   "version": "0.8.114",
+   "decision": "block",
+   "createdAt": "2026-12-02T07:24:22.271Z",
+   "versionCount": 130,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "scripts/postinstall.mjs"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.8,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-b2af4669/pkg",
+   "version": "1.0.0-beta.11",
+   "decision": "block",
+   "createdAt": "2026-11-25T17:39:44.298Z",
+   "versionCount": 10,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [
+    "download_exec"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "install.js"
+   ],
+   "ruleHits": [
+    {
+     "rule": "download_exec",
+     "path": "install.js"
+    }
+   ],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.6,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-db0bbc70",
+   "version": "5.1.146",
+   "decision": "warn",
+   "createdAt": "2026-08-03T00:43:58.319Z",
+   "versionCount": 204,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [
+    "pipe_to_shell"
+   ],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "bin/senpi-patch.mjs",
+    "bin/lib/bun-bin-shim.js",
+    "bin/lib/engine-prepare.js",
+    "bin/lib/agent-dir.js",
+    "bin/lib/bun-runtime.js",
+    "bin/lib/compile-safe-engine.js",
+    "bin/lib/launch-spec-mode.js"
+   ],
+   "ruleHits": [
+    {
+     "rule": "pipe_to_shell",
+     "path": "plugin/runtime/omo-sdk/enroll.js"
+    },
+    {
+     "rule": "pipe_to_shell",
+     "path": "plugin/skills/browser/runtime/omowright/index.js"
+    }
+   ],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.7,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-e10a452f/pkg",
+   "version": "1.8.3",
+   "decision": "warn",
+   "createdAt": "2025-02-10T02:03:21.064Z",
+   "versionCount": 20,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [
+    "loads @ohos-port/xlog, which nobody can read on the public registry (package.json:1)",
+    "loads @pura/harmony-utils, which nobody can read on the public registry (package.json:1)"
+   ],
+   "signals": [
+    "loads @ohos-port/xlog, which nobody can read on the public registry (package.json:1)",
+    "loads @pura/harmony-utils, which nobody can read on the public registry (package.json:1)"
+   ],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.7,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-f6b06f1a",
+   "version": "1.1.0",
+   "decision": "warn",
+   "createdAt": null,
+   "versionCount": null,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [],
+   "ruleHits": [],
+   "label": "unclear"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-f6b06f1a",
+   "version": "1.1.1",
+   "decision": "warn",
+   "createdAt": null,
+   "versionCount": null,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [],
+   "ruleHits": [],
+   "label": "unclear"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-f6b06f1a",
+   "version": "1.1.2",
+   "decision": "warn",
+   "createdAt": null,
+   "versionCount": null,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "other",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [],
+   "ruleHits": [],
+   "label": "unclear"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-24e01323/pkg",
+   "version": "0.2.4",
+   "decision": "warn",
+   "createdAt": "2026-11-20T09:56:26.444Z",
+   "versionCount": 15,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [
+    "loads @webdpt-react/design-theme-token, which nobody can read on the public registry (package.json:1)"
+   ],
+   "signals": [
+    "loads @webdpt-react/design-theme-token, which nobody can read on the public registry (package.json:1)"
+   ],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "suspicious",
+     "confidence": 0.3,
+     "category": "other"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-375567f3",
+   "version": "2.55.0",
+   "decision": "warn",
+   "createdAt": null,
+   "versionCount": null,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [
+    "loads @jsr/oak__oak, which nobody can read on the public registry (package.json:1)",
+    "update adds @jsr/oak__oak, which is not on the registry"
+   ],
+   "installFiles": [],
+   "ruleHits": [],
+   "label": "fp"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-03fba27e",
+   "version": "1.1.4",
+   "decision": "block",
+   "createdAt": "2026-12-17T12:13:53.072Z",
+   "versionCount": 13,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "scripts/postinstall.js"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.6,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-03fba27e",
+   "version": "1.1.5",
+   "decision": "block",
+   "createdAt": "2026-12-17T12:13:53.072Z",
+   "versionCount": 13,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "scripts/postinstall.js"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "suspicious",
+     "confidence": 0.3,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-03fba27e",
+   "version": "1.1.6",
+   "decision": "block",
+   "createdAt": "2026-12-17T12:13:53.072Z",
+   "versionCount": 13,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "scripts/postinstall.js"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "suspicious",
+     "confidence": 0.35,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-03398927",
+   "version": "2.1.0",
+   "decision": "warn",
+   "createdAt": "2026-10-24T14:11:44.498Z",
+   "versionCount": 10,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [
+    "loads @suzu-memory/core, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/config, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/server, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/console, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/runtime, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/service, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/analysis, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/ingestion, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/providers, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/retriever, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/evaluation, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/extraction, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/structurer, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/maintenance, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/host-adapter, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/usage-ledger, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/upstream-core, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/visualization, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/embedding-indexer, which nobody can read on the public registry (package.json:1)"
+   ],
+   "signals": [
+    "loads @suzu-memory/core, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/config, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/server, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/console, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/runtime, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/service, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/analysis, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/ingestion, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/providers, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/retriever, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/evaluation, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/extraction, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/structurer, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/maintenance, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/host-adapter, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/usage-ledger, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/upstream-core, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/visualization, which nobody can read on the public registry (package.json:1)",
+    "loads @suzu-memory/embedding-indexer, which nobody can read on the public registry (package.json:1)"
+   ],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "suspicious",
+     "confidence": 0.3,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "openvsx",
+   "name": "anon-1836de09",
+   "version": "0.7.564",
+   "decision": "block",
+   "createdAt": "2026-11-24T01:59:52.464Z",
+   "versionCount": 100,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [],
+   "ruleHits": [
+    {
+     "rule": "pipe_to_shell",
+     "path": "extension/dist/extension.cjs"
+    }
+   ],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.72,
+     "category": "none"
+    }
+   },
+   "label": "unclear",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-03fba27e",
+   "version": "1.2.0",
+   "decision": "block",
+   "createdAt": "2026-12-17T12:13:53.072Z",
+   "versionCount": 13,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json",
+    "scripts/postinstall.js"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.6,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-0c1abe60/pkg",
+   "version": "0.1.0",
+   "decision": "warn",
+   "createdAt": "2026-12-16T03:51:53.922Z",
+   "versionCount": 6,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.8,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-02f934a5/pkg",
+   "version": "0.1.0",
+   "decision": "warn",
+   "createdAt": "2026-09-02T06:29:18.967Z",
+   "versionCount": 5,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.85,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-65c1738c/pkg",
+   "version": "0.1.0",
+   "decision": "warn",
+   "createdAt": "2026-12-16T03:51:29.200Z",
+   "versionCount": 6,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.8,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anon-79477f51/pkg",
+   "version": "0.1.0",
+   "decision": "block",
+   "createdAt": "2026-12-16T03:51:33.233Z",
+   "versionCount": 6,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.75,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-91ee5767",
+   "version": "0.3.2",
+   "decision": "warn",
+   "createdAt": "2026-11-25T07:59:54.415Z",
+   "versionCount": 10,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [
+    "loads @acton/emulation, which nobody can read on the public registry (dist/cli.js:184)",
+    "loads @acton/testing, which nobody can read on the public registry (dist/cli.js:186)",
+    "loads @acton/crypto, which nobody can read on the public registry (dist/cli.js:188)"
+   ],
+   "signals": [
+    "loads @acton/emulation, which nobody can read on the public registry (dist/cli.js:184)",
+    "loads @acton/testing, which nobody can read on the public registry (dist/cli.js:186)",
+    "loads @acton/crypto, which nobody can read on the public registry (dist/cli.js:188)"
+   ],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "suspicious",
+     "confidence": 0.3,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-91ee5767",
+   "version": "0.4.0",
+   "decision": "warn",
+   "createdAt": "2026-11-25T07:59:54.415Z",
+   "versionCount": 10,
+   "verdict": {
+    "verdict": "suspicious",
+    "confidence": 0.75,
+    "category": "remote_payload",
+    "assumed": true
+   },
+   "strongRules": [],
+   "registryFacts": [
+    "loads @acton/emulation, which nobody can read on the public registry (dist/cli.js:184)",
+    "loads @acton/testing, which nobody can read on the public registry (dist/cli.js:186)",
+    "loads @acton/crypto, which nobody can read on the public registry (dist/cli.js:188)"
+   ],
+   "signals": [
+    "loads @acton/emulation, which nobody can read on the public registry (dist/cli.js:184)",
+    "loads @acton/testing, which nobody can read on the public registry (dist/cli.js:186)",
+    "loads @acton/crypto, which nobody can read on the public registry (dist/cli.js:188)"
+   ],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.7,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  },
+  {
+   "ecosystem": "npm",
+   "name": "anon-66aef65f",
+   "version": "0.0.1",
+   "decision": "block",
+   "createdAt": "2026-12-18T07:04:10.404Z",
+   "versionCount": 2,
+   "verdict": {
+    "verdict": "malicious",
+    "confidence": 0.9,
+    "category": "remote_payload"
+   },
+   "strongRules": [],
+   "registryFacts": [],
+   "signals": [],
+   "installFiles": [
+    "package.json"
+   ],
+   "ruleHits": [],
+   "secondOpinion": {
+    "ok": false,
+    "verdict": {
+     "verdict": "benign",
+     "confidence": 0.85,
+     "category": "none"
+    }
+   },
+   "label": "fp",
+   "rescanned": true
+  }
+ ]
+}

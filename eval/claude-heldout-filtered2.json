@@ -1,0 +1,103 @@
+{
+ "at": "2026-12-17T10:06:31.574Z",
+ "summary": {
+  "npm/malicious/malicious_intent": {
+   "n": 1,
+   "routed": 1,
+   "hardFact": 1,
+   "staticWarn": 1,
+   "judged": 1,
+   "modelFlag": 1,
+   "modelBlock": 0,
+   "pipeFlag": 1,
+   "pipeBlock": 0,
+   "floorFlag": 1
+  },
+  "pypi/malicious/malicious_intent": {
+   "n": 1,
+   "routed": 1,
+   "hardFact": 0,
+   "staticWarn": 1,
+   "judged": 1,
+   "modelFlag": 1,
+   "modelBlock": 1,
+   "pipeFlag": 1,
+   "pipeBlock": 1,
+   "floorFlag": 1
+  }
+ },
+ "rows": [
+  {
+   "ecosystem": "npm",
+   "name": "safe-settings",
+   "version": "99.99.1",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2025,
+   "group": null,
+   "triageScore": 28,
+   "installFact": true,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "suspicious",
+    "confidence": 0.98,
+    "category": "dep_confusion_probe",
+    "ok": true,
+    "flagged": true,
+    "block": false,
+    "summary": "The postinstall script sends the full environment to an oastify.com out-of-band callback host. The version is 99.99.1, which fits a dependency-confusion probe. It leaks secrets at install time."
+   },
+   "rules": [
+    "exfil_service",
+    "hook_exfil"
+   ],
+   "prevNote": null,
+   "signals": [
+    "install hook: postinstall",
+    "no repository link",
+    "very high version number (dependency-confusion pattern)"
+   ],
+   "routed": true,
+   "hardFact": true,
+   "staticWarn": true,
+   "strongRules": [
+    "exfil_service",
+    "hook_exfil"
+   ]
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "a1rn",
+   "version": "0.1.4",
+   "label": "malicious",
+   "kind": "malicious_intent",
+   "year": 2023,
+   "group": null,
+   "triageScore": 12,
+   "installFact": false,
+   "diffFiles": 0,
+   "judged": {
+    "verdict": "malicious",
+    "confidence": 0.95,
+    "category": "exfiltration",
+    "ok": true,
+    "flagged": true,
+    "block": true,
+    "summary": ""
+   },
+   "rules": [
+    "py_install_class",
+    "py_subprocess"
+   ],
+   "prevNote": null,
+   "signals": [
+    "no repository link",
+    "source-only release (setup.py runs at install)"
+   ],
+   "routed": true,
+   "hardFact": false,
+   "staticWarn": true,
+   "strongRules": []
+  }
+ ]
+}
